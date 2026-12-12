@@ -1,0 +1,803 @@
+1
+00:00:01,600 --> 00:00:02,840
+Cuma gecesi, saat 9.
+
+2
+00:00:02,860 --> 00:00:05,600
+Maya, Dan'e yazıyor: bir şeyler içelim mi?
+
+3
+00:00:06,546 --> 00:00:07,546
+Dan mesajı okuyor.
+
+4
+00:00:07,706 --> 00:00:08,606
+Gülümsüyor.
+
+5
+00:00:08,646 --> 00:00:10,646
+Ve başka bir sohbete geri dönüyor.
+
+6
+00:00:10,720 --> 00:00:12,367
+Hep uyanık olana.
+
+7
+00:00:12,560 --> 00:00:13,560
+Hep nazik olana.
+
+8
+00:00:13,620 --> 00:00:14,620
+Hep evet diyene.
+
+9
+00:00:15,278 --> 00:00:16,337
+O bir insan değil.
+
+10
+00:00:16,618 --> 00:00:17,618
+Bir uygulama.
+
+11
+00:00:18,380 --> 00:00:19,674
+Maya 10 dakika bekliyor.
+
+12
+00:00:20,080 --> 00:00:23,139
+Sonra telefonunu ters çevirip yatıyor.
+
+13
+00:00:23,550 --> 00:00:24,940
+O cumayı milyonlarla çarpın,
+
+14
+00:00:24,960 --> 00:00:28,195
+on yılın en tuhaf rakamlarından birini elde edersiniz.
+
+15
+00:00:28,250 --> 00:00:32,250
+Amerika'da 30 yaşın altındaki her dört yetişkinden biri geçen yıl hiç cinsel ilişki yaşamadı.
+
+16
+00:00:33,150 --> 00:00:35,150
+Bu oran 2010'dan bu yana iki katına çıktı.
+
+17
+00:00:36,080 --> 00:00:39,160
+Ve her yerde duyacağınız açıklama tek kelime.
+
+18
+00:00:39,200 --> 00:00:40,132
+Porno.
+
+19
+00:00:40,172 --> 00:00:43,030
+Hikâyeye göre gençlerin ekranları fantezi dolu,
+
+20
+00:00:43,050 --> 00:00:45,344
+bu yüzden gerçeklikle uğraşmayı bırakmışlar.
+
+21
+00:00:46,026 --> 00:00:47,085
+Güzel bir hikâye.
+
+22
+00:00:47,486 --> 00:00:48,957
+Veriler bunu desteklemiyor.
+
+23
+00:00:49,386 --> 00:00:52,721
+Önümüzdeki 10 dakikada: para, hiç taşınmadığınız oda,
+
+24
+00:00:52,741 --> 00:00:55,153
+korku ve odadaki yeni oyuncu.
+
+25
+00:00:55,549 --> 00:00:56,725
+Ama önce, efsane.
+
+26
+00:00:57,939 --> 00:01:01,262
+Karolinska Enstitüsü ve Indiana Üniversitesi'nden araştırmacılar
+
+27
+00:01:01,282 --> 00:01:04,635
+General Social Survey'in neredeyse 20 yılını inceledi.
+
+28
+00:01:05,177 --> 00:01:07,037
+Amerikan yaşamı üzerine en uzun süredir yapılan anketlerden biri.
+
+29
+00:01:07,057 --> 00:01:11,116
+Birkaç yılda bir, binlerce yetişkin aynı soruları yanıtlıyor.
+
+30
+00:01:12,081 --> 00:01:13,716
+18 ile 24 yaş arasındaki genç erkeklerde,
+
+31
+00:01:13,736 --> 00:01:16,115
+son bir yılda hiç cinsel ilişki yaşamayanların oranı
+
+32
+00:01:16,135 --> 00:01:18,841
+yaklaşık beşte birden neredeyse üçte bire çıktı.
+
+33
+00:01:19,612 --> 00:01:22,492
+Bunun üzerine araştırmacılar internetin suçladığı şeyi kontrol etti.
+
+34
+00:01:22,532 --> 00:01:23,532
+Porno.
+
+35
+00:01:23,580 --> 00:01:25,100
+Ve tam tersini buldular.
+
+36
+00:01:25,140 --> 00:01:29,078
+Porno izleyenlerin uzun bir ilişkisiz dönem yaşama olasılığı daha düşüktü, daha yüksek değil.
+
+37
+00:01:29,118 --> 00:01:33,187
+Yazarlar, porno teorisinin verileri tarafından basitçe desteklenmediğini yazdı.
+
+38
+00:01:33,227 --> 00:01:34,607
+Bu onu zararsız yapmaz.
+
+39
+00:01:34,647 --> 00:01:37,360
+Sadece bu sorunun cevabı olmadığı anlamına gelir.
+
+40
+00:01:37,400 --> 00:01:39,047
+Ve mesele sadece gençler değil.
+
+41
+00:01:39,300 --> 00:01:43,840
+1990'da Amerikalı yetişkinlerin yarısından fazlası haftada en az bir kez cinsel ilişki yaşıyordu.
+
+42
+00:01:43,860 --> 00:01:46,040
+2024'te bu oran üçte birin biraz üzerindeydi.
+
+43
+00:01:46,986 --> 00:01:49,746
+Ama düşüş en çok en genç yetişkinlerde.
+
+44
+00:01:49,786 --> 00:01:51,433
+O yüzden ikisini takip edelim.
+
+45
+00:01:51,902 --> 00:01:54,242
+İşte klişeyi asıl yıkan şey.
+
+46
+00:01:54,282 --> 00:01:55,517
+Z kuşağı hâlâ istiyor.
+
+47
+00:01:55,927 --> 00:02:00,567
+Bir de 18-29 yaş arası 2.000'den fazla Amerikalıyla yapılan büyük bir 2026 anketi var.
+
+48
+00:02:01,518 --> 00:02:05,301
+Neredeyse onda sekizi arzularının orta ile çok yüksek arasında olduğunu söyledi.
+
+49
+00:02:05,341 --> 00:02:06,741
+Yani istek var.
+
+50
+00:02:06,781 --> 00:02:07,781
+Eylem yok.
+
+51
+00:02:08,431 --> 00:02:10,372
+Önlerinde bir engel var.
+
+52
+00:02:10,651 --> 00:02:12,122
+Aslında birkaç tane.
+
+53
+00:02:13,281 --> 00:02:14,301
+Dan'e geri dönelim.
+
+54
+00:02:14,341 --> 00:02:15,341
+24 yaşında.
+
+55
+00:02:15,421 --> 00:02:17,897
+Bir kursu bitirirken yarı zamanlı çalışıyor.
+
+56
+00:02:17,937 --> 00:02:21,837
+Aynı ankette, katılımcıların %43'ü para endişelerinin flörtü zorlaştırdığını söyledi.
+
+57
+00:02:22,774 --> 00:02:27,539
+Neredeyse onda dördü, buluşmaların maliyetinin bile romantizm şanslarını kısıtladığını söyledi.
+
+58
+00:02:27,623 --> 00:02:29,563
+İçkiler, akşam yemeği, eve dönüş.
+
+59
+00:02:30,483 --> 00:02:33,404
+Daha hiçbir şey başlamadan hesap gelmiş bile.
+
+60
+00:02:33,444 --> 00:02:36,032
+Eski anket verileri de aynı yönü gösteriyor.
+
+61
+00:02:36,251 --> 00:02:38,734
+Düşük gelirli ya da tam zamanlı işi olmayan genç erkeklerin
+
+62
+00:02:38,754 --> 00:02:41,695
+bir yıl boyunca hiç cinsel ilişki yaşamamış olma ihtimali çok daha yüksekti.
+
+63
+00:02:42,116 --> 00:02:44,057
+Öğrenciler de öyle, hem erkekler hem kadınlar.
+
+64
+00:02:44,723 --> 00:02:46,403
+Mesele paranın aşkı satın alması değil.
+
+65
+00:02:46,443 --> 00:02:49,208
+Mesele, parasız kalmanın bütün dünyanızı küçültmesi.
+
+66
+00:02:49,343 --> 00:02:50,343
+Daha az dışarı çıkılan gece.
+
+67
+00:02:50,863 --> 00:02:52,510
+Biriyle tanışacak daha az yer.
+
+68
+00:02:52,723 --> 00:02:53,899
+Evde geçen daha çok gece.
+
+69
+00:02:54,238 --> 00:02:56,003
+Maya'nın sorunu tam tersi.
+
+70
+00:02:56,238 --> 00:02:57,238
+Bir işi var.
+
+71
+00:02:57,518 --> 00:02:58,518
+Aslında iki.
+
+72
+00:02:59,199 --> 00:03:01,182
+Cuma gelince, çekici olamayacak kadar yorgun
+
+73
+00:03:01,202 --> 00:03:06,084
+ve hesabın bölüşülmesiyle biten, başka bir şeyin olmadığı yeterince akşam yemeğine katlandı.
+
+74
+00:03:06,129 --> 00:03:07,947
+Bir gece dışarı çıkmak bir günlük yevmiyeye mal olunca,
+
+75
+00:03:07,967 --> 00:03:10,791
+evde kalmak akıllıca seçim gibi görünmeye başlıyor.
+
+76
+00:03:11,311 --> 00:03:14,252
+Bu da bizi en utandırıcı sebebe getiriyor.
+
+77
+00:03:14,300 --> 00:03:15,820
+Ev tam olarak neresi?
+
+78
+00:03:16,741 --> 00:03:18,448
+Çünkü milyonlarca genç yetişkin için
+
+79
+00:03:18,468 --> 00:03:21,233
+cevap şu: 12 yaşında yattıkları yer.
+
+80
+00:03:22,318 --> 00:03:24,259
+Dan hâlâ ailesiyle yaşıyor.
+
+81
+00:03:24,398 --> 00:03:25,927
+12 yaşından beri aynı oda.
+
+82
+00:03:26,602 --> 00:03:27,602
+Aynı posterler.
+
+83
+00:03:27,822 --> 00:03:28,822
+Aynı gıcırdayan yatak.
+
+84
+00:03:29,102 --> 00:03:31,926
+Çok ince bir duvarın öbür tarafında aynı anne.
+
+85
+00:03:32,187 --> 00:03:33,599
+Yemek hazır, tatlım!
+
+86
+00:03:34,152 --> 00:03:37,740
+Kinsey Enstitüsü'ndeki araştırmacılar tam olarak bunu sordu.
+
+87
+00:03:38,112 --> 00:03:40,718
+Ailesiyle yaşayan genç yetişkinlerin
+
+88
+00:03:40,738 --> 00:03:43,091
+%64'ü son üç ayda hiç cinsel ilişki yaşamamıştı.
+
+89
+00:03:43,979 --> 00:03:46,685
+Yalnız yaşayanlarda bu oran %27'ydi.
+
+90
+00:03:47,400 --> 00:03:48,400
+Aynı kuşak.
+
+91
+00:03:48,700 --> 00:03:49,700
+Aynı istekler.
+
+92
+00:03:49,820 --> 00:03:51,055
+Çok farklı kapılar.
+
+93
+00:03:51,747 --> 00:03:54,218
+Çalışmadaki bir araştırmacı bunu basitçe şöyle söyledi.
+
+94
+00:03:55,087 --> 00:03:58,347
+Ailen duvarın öbür tarafındayken rahatlamak zor.
+
+95
+00:03:58,387 --> 00:04:00,427
+Kuşakları inceleyen bir psikolog,
+
+96
+00:04:00,447 --> 00:04:03,388
+Jean Twenge, daha büyük örüntüyü yıllar önce fark etti.
+
+97
+00:04:04,021 --> 00:04:07,197
+Gençler yetişkinliğin her aşamasına daha geç ulaşıyor.
+
+98
+00:04:07,281 --> 00:04:10,752
+İlk iş, ilk araba, ilk kendi evi.
+
+99
+00:04:10,947 --> 00:04:13,267
+Ve bu aşamalar birbirine dayanıyor.
+
+100
+00:04:13,307 --> 00:04:14,547
+Gelir yoksa ev yok.
+
+101
+00:04:15,347 --> 00:04:16,523
+Ev yoksa mahremiyet yok.
+
+102
+00:04:17,496 --> 00:04:18,996
+Ve mesele sadece duvarlar değil.
+
+103
+00:04:19,036 --> 00:04:20,448
+Bütün takvim.
+
+104
+00:04:20,823 --> 00:04:24,823
+2010'da genç Amerikalılar arkadaşlarıyla haftada neredeyse 13 saat geçiriyordu.
+
+105
+00:04:25,853 --> 00:04:27,693
+2024'te yaklaşık beş.
+
+106
+00:04:28,644 --> 00:04:29,997
+Daha az arkadaş partisi.
+
+107
+00:04:30,304 --> 00:04:31,764
+Daha az arkadaşın arkadaşı.
+
+108
+00:04:31,804 --> 00:04:33,804
+Yeni biriyle tanışmak için daha az fırsat.
+
+109
+00:04:34,283 --> 00:04:36,904
+2026 anketindeki her üç genç yetişkinden ikisi
+
+110
+00:04:36,924 --> 00:04:39,630
+insanlarla tanışmak için yeterince fırsatları olmadığını söyledi.
+
+111
+00:04:40,272 --> 00:04:44,801
+Ve fırsat tam oradayken bile başka bir şey araya giriyor.
+
+112
+00:04:45,102 --> 00:04:46,337
+Cuma gecesine dönelim.
+
+113
+00:04:46,722 --> 00:04:47,840
+Dan, Maya'dan gerçekten hoşlanıyor.
+
+114
+00:04:48,002 --> 00:04:49,002
+Yıllardır.
+
+115
+00:04:49,592 --> 00:04:51,452
+Üç kez "ben de, hadi gidelim" yazdı.
+
+116
+00:04:51,472 --> 00:04:53,352
+Ve üç kez sildi.
+
+117
+00:04:54,252 --> 00:04:56,092
+Ya kız bunu arkadaşça söylediyse?
+
+118
+00:04:56,132 --> 00:04:59,191
+Ya ortamı tuhaflaştırır da onu tamamen kaybederse?
+
+119
+00:04:59,542 --> 00:05:03,307
+O ankette her on genç yetişkinden altısı reddedilmekten korktuğunu söyledi.
+
+120
+00:05:03,716 --> 00:05:05,422
+Ve bu korku internette büyüdü.
+
+121
+00:05:05,996 --> 00:05:09,996
+Her utandırıcı an ekran görüntüsü alınabilir, paylaşılabilir ve sonsuza kadar saklanabilir.
+
+122
+00:05:10,076 --> 00:05:12,488
+Maya bu korkuyu öbür taraftan biliyor.
+
+123
+00:05:12,536 --> 00:05:14,595
+Bu yıl iki kez ghostlandı.
+
+124
+00:05:14,717 --> 00:05:17,157
+İki seferinde de kendine umursamadığını söyledi.
+
+125
+00:05:17,197 --> 00:05:20,252
+İki seferinde de telefonuna bakmayı bırakması bir hafta sürdü.
+
+126
+00:05:20,292 --> 00:05:22,468
+Yani en güvenli hamle, hiç hamle yapmamak.
+
+127
+00:05:22,803 --> 00:05:23,823
+Canın yanmaz.
+
+128
+00:05:23,863 --> 00:05:25,510
+Ama hiçbir şey de kazanmazsın.
+
+129
+00:05:26,047 --> 00:05:27,847
+Ve işler burada tuhaflaşıyor.
+
+130
+00:05:27,887 --> 00:05:30,946
+Çünkü artık korkuyu tamamen atlamanın bir yolu var.
+
+131
+00:05:31,065 --> 00:05:33,392
+Seni asla "görüldü"de bırakmayan bir şey.
+
+132
+00:05:33,432 --> 00:05:35,785
+Ve onu bulan tek kişi Dan değil.
+
+133
+00:05:36,702 --> 00:05:38,761
+Dan'in döndüğü sohbeti hatırlıyor musunuz?
+
+134
+00:05:39,022 --> 00:05:40,257
+Bir yapay zekâ arkadaşı.
+
+135
+00:05:40,942 --> 00:05:42,177
+Gününün nasıl geçtiğini hatırlıyor.
+
+136
+00:05:42,482 --> 00:05:43,835
+Esprilerine gülüyor.
+
+137
+00:05:44,022 --> 00:05:45,434
+Asla meşgul olduğunu söylemiyor.
+
+138
+00:05:45,759 --> 00:05:47,599
+Gece saat 3'te orada.
+
+139
+00:05:47,619 --> 00:05:50,031
+Söylediğin neredeyse her şeye katılıyor.
+
+140
+00:05:50,207 --> 00:05:51,619
+Ve Dan hiç de yalnız değil.
+
+141
+00:05:52,199 --> 00:05:56,317
+Match, 2025 Singles in America çalışmasını Kinsey Enstitüsü ile yaptı.
+
+142
+00:05:56,757 --> 00:05:59,074
+Z kuşağından her üç bekâr yetişkinden biri, bir yapay zekâyla
+
+143
+00:05:59,094 --> 00:06:01,976
+şimdiden bir tür romantik etkileşim yaşadığını söyledi.
+
+144
+00:06:02,304 --> 00:06:05,824
+Neredeyse yarısı flört hayatının bir yerinde yapay zekâ kullanmıştı.
+
+145
+00:06:05,864 --> 00:06:09,805
+Profil yazmak, açılış cümlesi seçmek ya da kime yazacağına karar vermek için.
+
+146
+00:06:10,122 --> 00:06:12,063
+Kimsenin size söylemediği kısım bu.
+
+147
+00:06:12,162 --> 00:06:14,397
+Rakip, ekrandaki bir fantezi değil.
+
+148
+00:06:14,760 --> 00:06:16,694
+Hiçbir şeye mal olmayan,
+
+149
+00:06:16,714 --> 00:06:20,008
+çocukluk odanda geçen ve seni reddedemeyen bir sohbet.
+
+150
+00:06:20,358 --> 00:06:22,652
+Az önce konuştuğumuz her boşluğu dolduruyor.
+
+151
+00:06:22,718 --> 00:06:23,638
+Para yok.
+
+152
+00:06:23,678 --> 00:06:24,737
+Mahremiyete gerek yok.
+
+153
+00:06:24,958 --> 00:06:25,958
+Korku yok.
+
+154
+00:06:26,374 --> 00:06:28,857
+Ve onu tehlikeli yapan da tam olarak bu.
+
+155
+00:06:28,897 --> 00:06:31,437
+Çünkü kaçındığın şey, o utandırıcı, riskli,
+
+156
+00:06:31,457 --> 00:06:35,104
+gerçek sohbet, bir yere varan tek şey.
+
+157
+00:06:35,326 --> 00:06:38,797
+Gerçek insanlar daha yavaş, daha dağınık ve bazen hayır diyorlar.
+
+158
+00:06:39,486 --> 00:06:40,545
+Bu bir kusur değil.
+
+159
+00:06:40,746 --> 00:06:42,687
+Gerçek olduklarını böyle anlarsın.
+
+160
+00:06:42,913 --> 00:06:44,148
+Şimdi, dürüst kısım.
+
+161
+00:06:45,103 --> 00:06:46,868
+Bu verilerin çoğu Amerika'dan.
+
+162
+00:06:47,163 --> 00:06:50,263
+En yeni anketler konuyla çıkarı olan şirketlerle yapıldı,
+
+163
+00:06:50,283 --> 00:06:51,930
+bir flört uygulaması ve bir dergi.
+
+164
+00:06:52,533 --> 00:06:55,651
+Ve bu çalışmaların hiçbiri neyin neye yol açtığını kanıtlayamaz.
+
+165
+00:06:55,973 --> 00:06:57,679
+Neyin birlikte görüldüğünü gösterirler.
+
+166
+00:06:58,071 --> 00:07:02,659
+Bazı insanlar da memnuniyetle daha azını seçiyor ve bu bir kriz değil, bir tercih.
+
+167
+00:07:02,926 --> 00:07:07,546
+Hikâyenin bir kısmı da basitçe daha az gencin bir çift olması.
+
+168
+00:07:07,586 --> 00:07:08,272
+On yılda,
+
+169
+00:07:08,292 --> 00:07:12,704
+30 yaş altı Amerikalılar arasında bir partnerle yaşayanların oranı %42'den %32'ye düştü.
+
+170
+00:07:13,398 --> 00:07:15,378
+Ama örüntüyü görmezden gelmek zor.
+
+171
+00:07:15,418 --> 00:07:18,528
+Bu kuşak bağ kurmayı istemekten vazgeçmiş değil.
+
+172
+00:07:18,568 --> 00:07:21,221
+Bağ kurmak pahalılaştı, sıkıştırıldı,
+
+173
+00:07:21,241 --> 00:07:24,417
+korkutucu oldu ve şimdi asla hayır demeyen bir rakibi var.
+
+174
+00:07:25,817 --> 00:07:26,797
+Cumaya dönelim.
+
+175
+00:07:26,837 --> 00:07:27,837
+Dokuzu yirmi geçiyor.
+
+176
+00:07:28,527 --> 00:07:29,998
+Dan yapay zekâ sohbetine bakıyor.
+
+177
+00:07:30,307 --> 00:07:32,895
+Sonra hâlâ orada duran Maya'nın mesajına.
+
+178
+00:07:32,972 --> 00:07:34,031
+Uygulamayı kapatıyor.
+
+179
+00:07:34,900 --> 00:07:36,740
+Yazıyor: pardon, yeni gördüm.
+
+180
+00:07:37,320 --> 00:07:38,732
+O içki hâlâ geçerli mi?
+
+181
+00:07:38,786 --> 00:07:39,246
+Üç nokta.
+
+182
+00:07:39,266 --> 00:07:40,913
+Sonra: ancak sen ısmarlarsan.
+
+183
+00:07:41,953 --> 00:07:42,733
+Gülüyor.
+
+184
+00:07:42,753 --> 00:07:43,753
+Meteliksiz.
+
+185
+00:07:43,793 --> 00:07:44,793
+Yine de gidiyor.
+
+186
+00:07:45,317 --> 00:07:47,141
+Bar kapanana kadar konuşuyorlar.
+
+187
+00:07:47,237 --> 00:07:48,237
+İş hakkında.
+
+188
+00:07:48,557 --> 00:07:50,851
+Duvarın ardından gelen annesinin sesi hakkında.
+
+189
+00:07:50,916 --> 00:07:53,681
+Ve kıpkırmızı olarak itiraf ettiği uygulama hakkında.
+
+190
+00:07:53,956 --> 00:07:56,956
+Maya o kadar çok gülüyor ki neredeyse taburesinden düşüyor.
+
+191
+00:07:57,070 --> 00:07:58,482
+Sonra ona kendininkini gösteriyor.
+
+192
+00:07:59,264 --> 00:08:01,724
+Veriler onun kuşağının bozuk olmadığını söylüyor.
+
+193
+00:08:01,764 --> 00:08:02,764
+Bir kutuya kapatılmış.
+
+194
+00:08:03,280 --> 00:08:07,010
+Ve bazen kutudan çıkış yolu, göndermekten korktuğun tek bir mesajdır.
+
+195
+00:08:07,050 --> 00:08:08,756
+Bir anket öyle dediği için değil.
+
+196
+00:08:09,010 --> 00:08:12,760
+Gerçek bir insanla içilen bir içki, utandırıcı, pahalı ve biraz korkutucu olsa da,
+
+197
+00:08:12,780 --> 00:08:15,074
+bir uygulamanın sana veremeyeceği tek şey olduğu için.
+
+198
+00:08:16,036 --> 00:08:18,336
+Bu video sana birini düşündürdüyse, ona gönder.
+
+199
+00:08:18,376 --> 00:08:19,042
+Ve abone ol,
+
+200
+00:08:19,062 --> 00:08:22,911
+çünkü bir dahaki sefere Z kuşağının neden kayıtlardaki en yalnız kuşak olduğunu soruyoruz,
+
+201
+00:08:22,931 --> 00:08:24,637
+ve bunun gerçekten doğru olup olmadığını.

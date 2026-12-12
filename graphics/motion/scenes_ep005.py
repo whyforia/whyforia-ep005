@@ -1997,6 +1997,13 @@ def f5(ctx, t, d):
         if ai:
             glowc(ctx, x, 540, 260, PINK, 0.5)
             heart(ctx, x, 540, 1.2, WHITE)
+        else:
+            with screen_clip(ctx, x, 540, 0.8, 0.0):
+                for j, w in enumerate((200, 150, 220, 120)):
+                    side = -1 if j % 2 == 0 else 1
+                    bx = -130 if side < 0 else 130 - w
+                    rrect(ctx, bx, -200 + 110 * j, w, 70, 22)
+                    fillstroke(ctx, WHITE if side < 0 else hexc("C9F2DF"), 4)
     big(ctx, t, "1 IN 3", 960, 1000, 130, PINKL, 0.5)
 
 
