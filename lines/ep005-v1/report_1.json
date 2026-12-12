@@ -1,0 +1,197 @@
+[
+  {
+    "id": "a1",
+    "text": "Dan reads it. Smiles. And goes back to a different chat.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.8,
+        "words_heard": 1.0,
+        "heard": "Dan reads it smiles and goes back to a different chat",
+        "gen_s": 3.2
+      }
+    ]
+  },
+  {
+    "id": "a9",
+    "text": "It's a neat story. The data doesn't back it.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.13,
+        "words_heard": 1.0,
+        "heard": "It's a neat story. The data doesn't back it.",
+        "gen_s": 2.9
+      }
+    ]
+  },
+  {
+    "id": "b6",
+    "text": "The authors wrote that the porn theory simply wasn't supported by their data.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.87,
+        "words_heard": 1.0,
+        "heard": "The authors wrote that the porn theory simply wasn't supported by their data.",
+        "gen_s": 3.3
+      }
+    ]
+  },
+  {
+    "id": "b12",
+    "text": "Something is standing in the way. Actually, several things.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.73,
+        "words_heard": 1.0,
+        "heard": "Something is standing in the way.  Actually, several things.",
+        "gen_s": 3.2
+      }
+    ]
+  },
+  {
+    "id": "c8",
+    "text": "It's not that money buys love. It's that being broke shrinks your whole world.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.4,
+        "words_heard": 1.0,
+        "heard": "It's not that money buys love, it's that being broke shrinks your whole world.",
+        "gen_s": 3.7
+      }
+    ]
+  },
+  {
+    "id": "d1",
+    "text": "Dan still lives with his parents. Same room since he was twelve.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.87,
+        "words_heard": 0.917,
+        "heard": "Dan still lives with his parents. Same room since he was 12.",
+        "gen_s": 4.2
+      }
+    ]
+  },
+  {
+    "id": "d8b",
+    "text": "A psychologist who studies generations, Jean Twenge, spotted the bigger pattern years ago.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.93,
+        "words_heard": 1.0,
+        "heard": "A psychologist who studies generations, Jean Twenge, spotted the bigger pattern years ago.",
+        "gen_s": 4.3
+      }
+    ]
+  },
+  {
+    "id": "d14",
+    "text": "And even when the opportunity is right there, something else gets in the way.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.2,
+        "words_heard": 1.0,
+        "heard": "And even when the opportunity is right there, something else gets in the way.",
+        "gen_s": 3.4
+      }
+    ]
+  },
+  {
+    "id": "e6",
+    "text": "So the safest move is no move at all.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.8,
+        "words_heard": 1.0,
+        "heard": "So the safest move is no move at all.",
+        "gen_s": 2.7
+      }
+    ]
+  },
+  {
+    "id": "f3",
+    "text": "And he's far from alone.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 1.8,
+        "words_heard": 1.0,
+        "heard": "and he's far from alone.",
+        "gen_s": 2.2
+      }
+    ]
+  },
+  {
+    "id": "f10",
+    "text": "Because the thing you're avoiding, the awkward, risky, real conversation, is also the only thing that leads anywhere.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 6.73,
+        "words_heard": 1.0,
+        "heard": "Because the thing you're avoiding, the awkward, risky, real conversation, is also the only  thing that leads anywhere.",
+        "gen_s": 4.7
+      }
+    ]
+  },
+  {
+    "id": "f16",
+    "text": "It's that connection got expensive, crowded out, scary, and now it has a competitor that never says no.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 6.13,
+        "words_heard": 1.0,
+        "heard": "It's that connection got expensive, crowded out, scary.  And now it has a competitor that never says no.",
+        "gen_s": 4.4
+      }
+    ]
+  },
+  {
+    "id": "g6c",
+    "text": "And about the app, which he admits, bright red. Maya laughs so hard she nearly falls off her stool.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.67,
+        "words_heard": 1.0,
+        "heard": "and about the app which he admits bright red.  Maya laughs so hard she nearly falls off her stool.",
+        "gen_s": 4.2
+      }
+    ]
+  }
+]
