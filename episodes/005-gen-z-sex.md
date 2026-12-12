@@ -9,10 +9,10 @@ the word "porn" said only where the data answers it).
 
 ## Cold open
 
-- **a0** Friday, nine p.m. Maya texts Dan: want to grab a drink?
+- **a0** Friday night, nine o'clock. Maya texts Dan: want to grab a drink?
 - **a1** Dan reads it. Smiles. And goes back to a different chat.
 - **a2** The one that's always awake. Always kind. Always says yes.
-- **a3** It's an app.
+- **a3** It isn't a person. It's an app.
 - **a4** Maya waits ten minutes. Then she puts her phone face down and goes to sleep.
 - **a5** Multiply that Friday by millions, and you get one of the strangest numbers of the decade.
 - **a6** In America, one in four adults under thirty had no sex at all last year. That share has doubled since twenty ten.
@@ -117,7 +117,7 @@ the word "porn" said only where the data answers it).
 
 ## 6. Friday, again
 
-- **g1** Back to Friday. Nine twenty p.m.
+- **g1** Back to Friday. Twenty past nine.
 - **g2** Dan looks at the AI chat. Then at Maya's message, still sitting there.
 - **g3** He closes the app.
 - **g4** He types: sorry, just saw this. Still up for that drink?
