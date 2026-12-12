@@ -1,0 +1,261 @@
+[
+  {
+    "id": "a6",
+    "text": "In America, one in four adults under thirty had no sex at all last year. That share has doubled since twenty ten.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 7.47,
+        "words_heard": 0.773,
+        "heard": "In America, 1 in 4 adults under 30 had no sex at all last year.  That share has doubled since 2010.",
+        "gen_s": 3.7
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 6.73,
+        "words_heard": 0.773,
+        "heard": "In America, 1 in 4 adults under 30 had no sex at all last year.  That share has doubled since 2010.",
+        "gen_s": 3.5
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 7.2,
+        "words_heard": 0.773,
+        "heard": "In America, 1 in 4 adults under 30 had no sex at all last year.  That share has doubled since 2010.",
+        "gen_s": 3.6
+      }
+    ]
+  },
+  {
+    "id": "b3",
+    "text": "Among young men aged eighteen to twenty-four, the share with no sex in the past year went from about one in five to almost one in three.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 7.47,
+        "words_heard": 0.893,
+        "heard": "Among young men aged 18 to 24 the share with no sex in the past year went from about one in five to almost one in three",
+        "gen_s": 3.8
+      }
+    ]
+  },
+  {
+    "id": "b9",
+    "text": "In a big twenty twenty-six survey of more than two thousand Americans aged eighteen to twenty-nine,.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 5.53,
+        "words_heard": 0.556,
+        "heard": "In a big 2026 survey of more than 2,000 Americans aged 18 to 29,",
+        "gen_s": 3.1
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 5.8,
+        "words_heard": 0.556,
+        "heard": "In a big 2026 survey of more than 2,000 Americans aged 18 to 29",
+        "gen_s": 3.1
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 5.33,
+        "words_heard": 0.556,
+        "heard": "in a big 2026 survey of more than 2,000 Americans aged 18 to 29",
+        "gen_s": 3.0
+      }
+    ]
+  },
+  {
+    "id": "c5",
+    "text": "And the old survey data points the same way.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.73,
+        "words_heard": 1.0,
+        "heard": "And the old survey data points the same way.",
+        "gen_s": 2.2
+      }
+    ]
+  },
+  {
+    "id": "c10",
+    "text": "Which brings us to the most awkward reason of all.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.0,
+        "words_heard": 1.0,
+        "heard": "which brings us to the most awkward reason of all.",
+        "gen_s": 2.2
+      }
+    ]
+  },
+  {
+    "id": "d6",
+    "text": "Among those who live on their own, it was twenty-seven.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 3.13,
+        "words_heard": 0.818,
+        "heard": "Among those who live on their own, it was 27.",
+        "gen_s": 2.2
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 3.53,
+        "words_heard": 0.818,
+        "heard": "Among those who live on their own, it was 27.",
+        "gen_s": 2.4
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 3.53,
+        "words_heard": 0.818,
+        "heard": "Among those who live on their own, it was 27.",
+        "gen_s": 2.4
+      }
+    ]
+  },
+  {
+    "id": "d11",
+    "text": "By twenty twenty-four, it was about five.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 2.8,
+        "words_heard": 0.625,
+        "heard": "By 2024, it was about five.",
+        "gen_s": 2.1
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 3.13,
+        "words_heard": 0.625,
+        "heard": "By 2024, it was about five.",
+        "gen_s": 2.3
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 3.0,
+        "words_heard": 0.5,
+        "heard": "By 2024, it was about 5.",
+        "gen_s": 2.2
+      }
+    ]
+  },
+  {
+    "id": "e5",
+    "text": "And that fear grew up online. Every awkward moment can be screenshotted, shared, and kept forever.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 6.07,
+        "words_heard": 1.0,
+        "heard": "And that fear grew up online.  Every awkward moment can be screenshotted, shared and kept forever.",
+        "gen_s": 3.3
+      }
+    ]
+  },
+  {
+    "id": "f1",
+    "text": "Remember the chat Dan went back to? It's an AI companion.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.87,
+        "words_heard": 1.0,
+        "heard": "Remember the chat Dan went back to?  It's an AI companion.",
+        "gen_s": 2.5
+      }
+    ]
+  },
+  {
+    "id": "f7",
+    "text": "It's a conversation that costs nothing, happens in your childhood bedroom, and can't reject you.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.53,
+        "words_heard": 1.0,
+        "heard": "It's a conversation that costs nothing, happens in your childhood bedroom and can't reject you.",
+        "gen_s": 3.1
+      }
+    ]
+  },
+  {
+    "id": "f14",
+    "text": "Some people are also happily choosing less, and that's a choice, not a crisis.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.6,
+        "words_heard": 1.0,
+        "heard": "Some people are also happily choosing less, and that's a choice, not a crisis.",
+        "gen_s": 2.7
+      }
+    ]
+  },
+  {
+    "id": "g5",
+    "text": "Three dots. Then: only if you're buying.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.6,
+        "words_heard": 1.0,
+        "heard": "Three dots then, only if you're buying.",
+        "gen_s": 2.0
+      }
+    ]
+  },
+  {
+    "id": "g9",
+    "text": "If this made you think of someone, send it to them. And subscribe, because next time we're asking why Gen Zee is the loneliest generation on record, and whether that's even true.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 9.07,
+        "words_heard": 0.969,
+        "heard": "If this made you think of someone, send it to them.  And subscribe, because next time we're asking why Gen Z is the loneliest generation on record,  and whether that's even true.",
+        "gen_s": 4.3
+      }
+    ]
+  }
+]
