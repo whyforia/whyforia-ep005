@@ -1,22 +1,27 @@
 [
  {
   "id": "a0",
-  "text": "Friday night, nine o'clock. Maya texts Dan: want to grab a drink?"
+  "text": "Friday night, nine o'clock. Maya texts Dan: want to grab a drink?",
+  "seed": 37
  },
  {
   "id": "a3",
-  "text": "It isn't a person. It's an app."
+  "text": "It isn't a person. It's an app.",
+  "seed": 37
  },
  {
   "id": "b4",
-  "text": "So the researchers checked what the internet blames. Porn."
+  "text": "So the researchers checked what the internet blames. Porn.",
+  "seed": 37
  },
  {
   "id": "e9",
-  "text": "Something that never leaves you on read."
+  "text": "Something that never leaves you on read.",
+  "seed": 37
  },
  {
   "id": "g1",
-  "text": "Back to Friday. Twenty past nine."
+  "text": "Back to Friday. Twenty past nine.",
+  "seed": 37
  }
 ]
