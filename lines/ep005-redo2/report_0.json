@@ -1,0 +1,109 @@
+[
+  {
+    "id": "a0",
+    "text": "Friday night, nine o'clock. Maya texts Dan: want to grab a drink?",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 4.47,
+        "words_heard": 0.917,
+        "heard": "Friday night 9 o'clock Maya texts Dan want to grab a drink",
+        "gen_s": 3.7
+      }
+    ]
+  },
+  {
+    "id": "a3",
+    "text": "It isn't a person. It's an app.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 2.33,
+        "words_heard": 1.0,
+        "heard": "It isn't a person, it's an app.",
+        "gen_s": 2.5
+      }
+    ]
+  },
+  {
+    "id": "b4",
+    "text": "So the researchers checked what the internet blames. Porn.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 3.67,
+        "words_heard": 1.0,
+        "heard": "So the researchers checked what the internet blames.  Porn.",
+        "gen_s": 3.1
+      }
+    ]
+  },
+  {
+    "id": "e9",
+    "text": "Something that never leaves you on read.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": false,
+        "dur_s": 2.4,
+        "words_heard": 0.714,
+        "heard": "Something that never leaves you unread.",
+        "gen_s": 2.5
+      },
+      {
+        "seed": 137,
+        "ok": false,
+        "dur_s": 2.4,
+        "words_heard": 0.714,
+        "heard": "Something that never leaves you unread.",
+        "gen_s": 2.5
+      },
+      {
+        "seed": 237,
+        "ok": true,
+        "dur_s": 2.33,
+        "words_heard": 0.857,
+        "heard": "Something that never leaves you on red.",
+        "gen_s": 2.5
+      }
+    ]
+  },
+  {
+    "id": "g1",
+    "text": "Back to Friday. Twenty past nine.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": false,
+        "dur_s": 2.33,
+        "words_heard": 0.667,
+        "heard": "Back to Friday, 20 past 9.",
+        "gen_s": 2.5
+      },
+      {
+        "seed": 137,
+        "ok": false,
+        "dur_s": 2.47,
+        "words_heard": 0.667,
+        "heard": "Back to Friday, 20 past 9.",
+        "gen_s": 2.9
+      },
+      {
+        "seed": 237,
+        "ok": false,
+        "dur_s": 2.33,
+        "words_heard": 0.667,
+        "heard": "Back to Friday, 20 past 9.",
+        "gen_s": 2.5
+      }
+    ]
+  }
+]
