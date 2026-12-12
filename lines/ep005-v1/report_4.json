@@ -1,0 +1,205 @@
+[
+  {
+    "id": "a4",
+    "text": "Maya waits ten minutes. Then she puts her phone face down and goes to sleep.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.6,
+        "words_heard": 0.933,
+        "heard": "Maya waits 10 minutes, then she puts her phone face down and goes to sleep.",
+        "gen_s": 4.8
+      }
+    ]
+  },
+  {
+    "id": "b1",
+    "text": "Researchers from the Karolinska Institute and Indiana University dug through almost twenty years of the General Social Survey.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 7.07,
+        "words_heard": 0.944,
+        "heard": "Researchers from the Karolinska Institute and Indiana University dug through almost 20 years of the general social survey.",
+        "gen_s": 7.0
+      }
+    ]
+  },
+  {
+    "id": "b7c",
+    "text": "But the drop is steepest for the youngest adults. So let's follow two of them.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.4,
+        "words_heard": 1.0,
+        "heard": "But the drop is steepest for the youngest adults, so let's follow two of them.",
+        "gen_s": 4.7
+      }
+    ]
+  },
+  {
+    "id": "c3",
+    "text": "Almost four in ten said the cost of dates itself limits their chances at romance.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.73,
+        "words_heard": 0.867,
+        "heard": "Almost 4 in 10 said the cost of dates itself limits their chances at romance.",
+        "gen_s": 4.9
+      }
+    ]
+  },
+  {
+    "id": "c9c",
+    "text": "By Friday she's too tired to be charming, and she's sat through enough dinners that ended with a split bill and nothing else.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 6.4,
+        "words_heard": 1.0,
+        "heard": "By Friday, she's too tired to be charming, and she sat through enough dinners that ended  with a split bill and nothing else.",
+        "gen_s": 6.1
+      }
+    ]
+  },
+  {
+    "id": "d4",
+    "text": "Researchers at the Kinsey Institute asked about exactly this.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.53,
+        "words_heard": 1.0,
+        "heard": "Researchers at the Kinsey Institute asked about exactly this.",
+        "gen_s": 4.1
+      }
+    ]
+  },
+  {
+    "id": "d9",
+    "text": "And it's not only the walls. It's the whole calendar.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.0,
+        "words_heard": 1.0,
+        "heard": "And it's not only the walls, it's the whole calendar.",
+        "gen_s": 3.7
+      }
+    ]
+  },
+  {
+    "id": "e3",
+    "text": "What if she meant it as friends? What if he makes it weird, and loses her completely?",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.6,
+        "words_heard": 1.0,
+        "heard": "What if she meant it as friends? What if he makes it weird and loses her completely?",
+        "gen_s": 4.8
+      }
+    ]
+  },
+  {
+    "id": "e9",
+    "text": "Something that never leaves you on read.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.47,
+        "words_heard": 0.857,
+        "heard": "Something that never leaves you on red.",
+        "gen_s": 3.3
+      }
+    ]
+  },
+  {
+    "id": "f5b",
+    "text": "Nearly half had already used AI somewhere in their dating life. To write a profile, pick an opening line, or decide who to message.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 7.47,
+        "words_heard": 0.958,
+        "heard": "Nearly half had already used AIs somewhere in their dating life.  To write a profile, pick an opening line, or decide who to message.",
+        "gen_s": 6.7
+      }
+    ]
+  },
+  {
+    "id": "f12",
+    "text": "Most of this data is American. The newest surveys were run with companies that have a stake in the topic, a dating app and a magazine.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 6.93,
+        "words_heard": 0.962,
+        "heard": "Most of this data is American.  The newest surveys will run with companies that have a stake in the topic, a dating app, and a magazine.",
+        "gen_s": 6.4
+      }
+    ]
+  },
+  {
+    "id": "g3",
+    "text": "He closes the app.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 2.6,
+        "words_heard": 1.0,
+        "heard": "He closes the app after forms",
+        "gen_s": 3.4
+      },
+      {
+        "seed": 111,
+        "ok": true,
+        "dur_s": 1.93,
+        "words_heard": 1.0,
+        "heard": "He closes the app.",
+        "gen_s": 2.9
+      }
+    ]
+  },
+  {
+    "id": "g8",
+    "text": "And sometimes the way out of the box is one message you're scared to send.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.87,
+        "words_heard": 1.0,
+        "heard": "And sometimes the way out of the box is one message you're scared to send.",
+        "gen_s": 4.2
+      }
+    ]
+  }
+]
