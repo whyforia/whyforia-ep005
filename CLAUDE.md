@@ -17,3 +17,4 @@ Regulile generale, vocea, uneltele și istoricul: `whyforia/whyforia-core`, `CLA
 | Data | Ce |
 |---|---|
 | 2026-12-13 | Repo pornit (era gol); research de subiect copiat; fișa de fapte, prima trecere (S1–S6): teza „nu e pornografia” e susținută de GSS (Ueda 2020) |
+| 2026-12-13 | 3 schițe de thumbnail (`thumbnails/make_ep005_sketch.py`): A „STILL AT HOME.” (S3), B „TOO BROKE TO DATE.” (S3), C „SHE'S AN APP.” (S4). Trimise proprietarului împreună cu titlul, spre alegere |
