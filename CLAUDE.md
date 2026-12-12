@@ -7,7 +7,7 @@ Regulile generale, vocea, uneltele și istoricul: `whyforia/whyforia-core`, `CLA
 |---|---|
 | Subiect (ales de proprietar, 11–12 dec 2026) | „sex recession” la Gen Z; seria „Gen Z, Explained” |
 | Research de subiect | `research/ep005-topic.md` (cerere, sugestii, prima pagină, viteza: citirea 2 pe 12 dec, tema vie) |
-| Titlu | ales de proprietar „Why Gen Z Isn't Having Sex (It's Not Porn)” (11 dec, 19:45); recomandare după verificări: **„Why Gen Z Isn't Having Sex (It's Not What You Blame)”** (fără cuvântul „porn”: risc de reclame zero și de clasare sensibilă). **De confirmat cu thumbnail-ul** |
+| Titlu (final, proprietarul, 13 dec 2026, 00:16) | **Why Gen Z Isn't Having Sex (It's Not What You Blame)** (fără „porn” în titlu; mitul pornografiei rămâne în video) |
 | Thumbnail (ales de proprietar, 13 dec 2026, 00:09) | **E „REPLACED BY AI.”** — Maya cu fața mare, Dan mic în spate, zâmbind la telefon (`thumbnails/make_ep005_ai.py`); varianta pentru A/B: D „1 IN 3.” (recomandare) |
 | Fapte | `research/ep005-facts.md` |
 | Reguli speciale | **doar date și personaje adulte (18+)**; nimic sugestiv în imagine/thumbnail; ton educativ; fără sfaturi intime; reclame probabil limitate |
