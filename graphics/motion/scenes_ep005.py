@@ -279,6 +279,25 @@ def a0(ctx, t, d):
     label(ctx, "FRIDAY · 9:00 PM", 1460, 150, 80, WHITE, face="Bebas Neue", bold=False, a=k_(t, 0.2))
 
 
+@shot("a0", 1)
+def a0b(ctx, t, d):
+    # close on Maya's phone: she types and sends the message, a little smile
+    grad(ctx, FLATW, hexc("3A2A50"))
+    fig(MAYA, ctx, t, 520, 1500, 1.9, 1, "phone", look=(1, 0.4), mouth="smile", prop="phone", glow=hexc("F4F1FF"))
+    phone(ctx, 1320, 540, 1.0, 0.05, screen=hexc("F4F1FF"))
+    with screen_clip(ctx, 1320, 540, 1.0, 0.05):
+        rrect(ctx, -150, -316, 300, 96, 0)
+        rgba(ctx, hexc("7C6CF0"))
+        ctx.fill()
+        text(ctx, "Dan", -62, -250, WHITE, face="Fredoka", size=30)
+        msg = "want to grab a drink?"
+        n = int(clamp(t / max(d * 0.6, 0.1)) * len(msg))
+        y0 = 160 - 330 * ease_out(clamp((t - d * 0.7) / 0.4))
+        rrect(ctx, -140, y0, 280, 64, 22)
+        fillstroke(ctx, hexc("C9F2DF"), 4)
+        text(ctx, msg[:n], -125, y0 + 42, INK, face="Fredoka", size=24)
+
+
 @shot("a1")
 def a1(ctx, t, d):
     # Dan in his bedroom reads Maya's text and smiles
@@ -484,8 +503,8 @@ def a10b(ctx, t, d):
         fillstroke(ctx, c, 7)
         label(ctx, sym, x, 500, 80 if len(sym) < 3 else 56, WHITE, face="Bebas Neue", bold=False)
         line(ctx, [(x, 560), (x, 860)], 10, INK)
-    walk(DAN, ctx, t, d, 100, 900, 860, mouth="talk", talk=0.6)
-    walk(MAYA, ctx, t, d, -260, 540, 860, mouth="smile")
+    walk(DAN, ctx, t, d, 360, 960, 860, mouth="talk", talk=0.6)
+    walk(MAYA, ctx, t, d, 120, 700, 860, mouth="smile")
 
 
 @shot("a11")
@@ -737,7 +756,7 @@ def b7c2(ctx, t, d):
     # let's follow two of them: spotlight finds Dan and Maya in a crowd
     grad(ctx, hexc("2E2A5C"), NIGHT)
     for k, ch in enumerate(FRIENDS):
-        fig(ch, ctx, t, 160 + k * 300 + (600 if k >= 3 else 0) - 300 * (k >= 3), 1000, 0.9, 1 if k % 2 else -1,
+        fig(ch, ctx, t, (180, 400, 620, 1300, 1520, 1740)[k], 1000, 1.25, 1 if k % 2 else -1,
             "idle", look=(0, 0), mouth="smile")
     spotlight(ctx, 820, 1000, 260, (820, -60), CREAM, 0.25)
     spotlight(ctx, 1100, 1000, 260, (1100, -60), CREAM, 0.25)
@@ -870,7 +889,7 @@ def c1(ctx, t, d):
     # back to Dan: 24, part-time job at a counter, name badge
     cafe(ctx, t, True)
     fig(DAN, ctx, t, 880, 860, 1.05, 1, "talk", look=(1, 0), mouth="talk", talk=0.6, prop="cup")
-    label(ctx, "DAN · 24", 960, 160, 100, INK, face="Bebas Neue", bold=False, shadow=False, a=k_(t, 0.2))
+    label(ctx, "DAN · 24", 1500, 330, 100, INK, face="Bebas Neue", bold=False, shadow=False, a=k_(t, 0.2))
     chapter(ctx, t, d, 2, "THE MONEY", GOLD)
 
 
@@ -1079,6 +1098,22 @@ def c9b(ctx, t, d):
         label(ctx, lab, 420 + k * 1080, 440, 56, WHITE, face="Bebas Neue", bold=False, a=a)
 
 
+@shot("c9b", 1)
+def c9b2(ctx, t, d):
+    # two jobs: Maya runs from an office door to a cafe apron, a clock spinning
+    grad(ctx, hexc("D9F2FF"), hexc("F4FBFF"))
+    ctx.rectangle(-100, 900, W + 200, 300)
+    rgba(ctx, hexc("C9C2B8"))
+    ctx.fill()
+    line(ctx, [(-100, 900), (W + 100, 900)], 8, INK)
+    door(ctx, 260, 900, 240, 480, SKYB)
+    label(ctx, "OFFICE", 260, 360, 56, INK, face="Bebas Neue", bold=False, shadow=False)
+    door(ctx, 1660, 900, 240, 480, CORAL)
+    label(ctx, "CAFE", 1660, 360, 56, INK, face="Bebas Neue", bold=False, shadow=False)
+    walk(MAYA, ctx, t, d, 420, 1480, 900, "run", mouth="grit")
+    clock(ctx, t, 960, 100, 70, 5, 30, spin=3.0)
+
+
 @shot("c9c")
 def c9c(ctx, t, d):
     # by Friday she's too tired: slumped on the sofa, shoes still on, a battery icon at 3%
@@ -1260,8 +1295,8 @@ def d3(ctx, t, d):
     wall_between(ctx, 1100, 0, H, 30)
     fig(DMUM, ctx, t, 1500, 1380, 1.7, -1, "talk", look=(-1, 0), mouth="open", talk=1.0, brow="up")
     fig(DAN, ctx, t, 520, 1380, 1.7, 1, "idle", look=(1, 0), mouth="grit", brow="up", blush=0.8)
-    bubble(ctx, 860, 260, 760, 180, WHITE, 1, a=k_(t, 0.1))
-    label(ctx, "Dinner's ready, sweetie!", 860, 285, 60, INK, shadow=False, a=k_(t, 0.15))
+    bubble(ctx, 960, 110, 820, 130, WHITE, 1, a=k_(t, 0.1))
+    label(ctx, "Dinner's ready, sweetie!", 960, 132, 60, INK, shadow=False, a=k_(t, 0.15))
 
 
 @shot("d4")
@@ -1763,8 +1798,8 @@ def e5c(ctx, t, d):
     cafe(ctx, t, True)
     fig(MAYA, ctx, t, 760, 860, 1.05, 1, "shrug", look=(1, 0), mouth="grin", brow="up")
     fig(FRIENDS[3], ctx, t, 1180, 860, 1.25, -1, "idle", look=(-1, 0), mouth="flat", brow="up")
-    bubble(ctx, 600, 300, 440, 130, WHITE, 1, a=k_(t, 0.2))
-    label(ctx, "don't care!", 600, 320, 56, INK, shadow=False, a=k_(t, 0.2))
+    bubble(ctx, 420, 150, 400, 110, WHITE, 1, a=k_(t, 0.2))
+    label(ctx, "don't care!", 420, 170, 56, INK, shadow=False, a=k_(t, 0.2))
 
 
 @shot("e5c", 1)
@@ -2513,7 +2548,6 @@ def g6d(ctx, t, d):
     fig(MAYA, ctx, t, 1300, 1400, 1.6, -1, "hold", look=(-1, 0), mouth="smirk", blush=0.6)
     phone(ctx, 900, 560, 0.8, -0.1, screen=PINK)
     heart(ctx, 900, 560, 1.1, WHITE)
-    fig(DAN_S, ctx, t, 400, 1100, 1.2, 1, "idle", look=(1, -0.2), mouth="oh", brow="up")
 
 
 @shot("g7")
