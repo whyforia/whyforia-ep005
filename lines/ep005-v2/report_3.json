@@ -1,0 +1,237 @@
+[
+  {
+    "id": "a3",
+    "text": "It's an app.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 2.33,
+        "words_heard": 1.0,
+        "heard": "It's an app. They call Madrid.",
+        "gen_s": 3.3
+      },
+      {
+        "seed": 111,
+        "ok": true,
+        "dur_s": 1.73,
+        "words_heard": 1.0,
+        "heard": "It's an app.",
+        "gen_s": 4.2
+      }
+    ]
+  },
+  {
+    "id": "a11",
+    "text": "But first, the myth.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 1.67,
+        "words_heard": 1.0,
+        "heard": "But first, the myth.",
+        "gen_s": 2.9
+      }
+    ]
+  },
+  {
+    "id": "b7b",
+    "text": "And it isn't only the young. In nineteen ninety, more than half of American adults had sex at least once a week. By twenty twenty-four, it was just over a third.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 9.4,
+        "words_heard": 0.844,
+        "heard": "And it isn't only the young.  In 1990 more than half of American adults had sex at least once a week.  By 2024, it was just over a third.",
+        "gen_s": 8.4
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 10.13,
+        "words_heard": 0.844,
+        "heard": "And it isn't only the young. In 1990, more than half of American adults had sex at least once a week.  By 2024, it was just over a third.",
+        "gen_s": 9.0
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 9.2,
+        "words_heard": 0.844,
+        "heard": "And it isn't only the young.  In 1990, more than half of American adults had sex at least once a week.  By 2024, it was just over a third.",
+        "gen_s": 8.3
+      }
+    ]
+  },
+  {
+    "id": "c2",
+    "text": "In that same survey, forty-three percent said money worries made dating harder.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 5.07,
+        "words_heard": 0.769,
+        "heard": "In that same survey, 43% said money worries made dating harder.",
+        "gen_s": 5.3
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 4.73,
+        "words_heard": 0.769,
+        "heard": "In that same survey, 43% said money worries made dating harder.",
+        "gen_s": 5.1
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 5.87,
+        "words_heard": 0.769,
+        "heard": "In that same survey, 43% said money worries made dating harder.",
+        "gen_s": 5.8
+      }
+    ]
+  },
+  {
+    "id": "c9b",
+    "text": "Maya has the opposite problem. She has a job. Two, actually.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.47,
+        "words_heard": 1.0,
+        "heard": "Maya has the opposite problem. She has a job. Two, actually.",
+        "gen_s": 4.8
+      }
+    ]
+  },
+  {
+    "id": "d3",
+    "text": "Dinner's ready, sweetie!",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 1.47,
+        "words_heard": 1.0,
+        "heard": "Dinner's ready, sweetie.",
+        "gen_s": 2.8
+      }
+    ]
+  },
+  {
+    "id": "d8d",
+    "text": "And those milestones lean on each other. No income, no flat. No flat, no privacy.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 6.07,
+        "words_heard": 0.933,
+        "heard": "those milestones lean on each other. No income, no flat. No flat, no privacy.",
+        "gen_s": 6.0
+      }
+    ]
+  },
+  {
+    "id": "e2",
+    "text": "He's typed \"me too, let's go\" three times. And deleted it three times.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.33,
+        "words_heard": 0.923,
+        "heard": "He's typed me to let's go three times, and deleted it three times.",
+        "gen_s": 4.8
+      }
+    ]
+  },
+  {
+    "id": "e8",
+    "text": "And this is where it gets strange. Because there's now a way to skip the fear entirely.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.8,
+        "words_heard": 1.0,
+        "heard": "And this is where it gets strange, because there's now a way to skip the fear entirely.",
+        "gen_s": 5.1
+      }
+    ]
+  },
+  {
+    "id": "f5",
+    "text": "one in three single Gen Zee adults said they'd already had some kind of romantic interaction with an AI.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.67,
+        "words_heard": 0.947,
+        "heard": "One in three single Gen Z adults said they'd already had some kind of romantic interaction  with an AI.",
+        "gen_s": 5.7
+      }
+    ]
+  },
+  {
+    "id": "f11",
+    "text": "Now, the honest part.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 1.87,
+        "words_heard": 1.0,
+        "heard": "Now, the honest part.",
+        "gen_s": 3.3
+      }
+    ]
+  },
+  {
+    "id": "g2",
+    "text": "Dan looks at the AI chat. Then at Maya's message, still sitting there.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.2,
+        "words_heard": 1.0,
+        "heard": "Dan looks at the AI chat, then at Maya's message, still sitting there.",
+        "gen_s": 4.7
+      }
+    ]
+  },
+  {
+    "id": "g7",
+    "text": "The data says his generation isn't broken. It's boxed in.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.87,
+        "words_heard": 1.0,
+        "heard": "The data says his generation isn't broken. It's boxed in.",
+        "gen_s": 4.4
+      }
+    ]
+  }
+]

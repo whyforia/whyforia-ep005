@@ -1,0 +1,245 @@
+[
+  {
+    "id": "a5",
+    "text": "Multiply that Friday by millions, and you get one of the strangest numbers of the decade.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.2,
+        "words_heard": 1.0,
+        "heard": "Multiply that Friday by millions, and you get one of the strangest numbers of the decade.",
+        "gen_s": 4.3
+      }
+    ]
+  },
+  {
+    "id": "b2",
+    "text": "It's one of the longest-running surveys of American life. Every couple of years, thousands of adults answer the same questions.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 7.47,
+        "words_heard": 0.619,
+        "heard": "It's one of the longest-running surveys of American life.",
+        "gen_s": 6.2
+      },
+      {
+        "seed": 111,
+        "ok": true,
+        "dur_s": 6.93,
+        "words_heard": 1.0,
+        "heard": "It's one of the longest-running surveys of American life.  Every couple of years, thousands of adults answer the same questions.",
+        "gen_s": 6.2
+      }
+    ]
+  },
+  {
+    "id": "b8",
+    "text": "And here's what really breaks the stereotype. Gen Zee still wants it.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.87,
+        "words_heard": 0.917,
+        "heard": "And here's what really breaks the stereotype. Gen Z still wants it.",
+        "gen_s": 4.5
+      }
+    ]
+  },
+  {
+    "id": "c4",
+    "text": "Drinks, dinner, the ride home. Before anything has even started, the bill already has.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.33,
+        "words_heard": 1.0,
+        "heard": "Drinks, dinner, the ride home.  Before anything has even started, the bill already has.",
+        "gen_s": 4.9
+      }
+    ]
+  },
+  {
+    "id": "c9d",
+    "text": "When one night out costs a day's wages, staying in starts to look like the smart choice.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.27,
+        "words_heard": 1.0,
+        "heard": "When one night out costs a day's wages, staying in starts to look like the smart choice.",
+        "gen_s": 4.9
+      }
+    ]
+  },
+  {
+    "id": "d5",
+    "text": "Among young adults who live with their parents, sixty-four percent had no sex in the last three months.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 5.67,
+        "words_heard": 0.842,
+        "heard": "Among young adults who live with their parents, 64% had no sex in the last three months.",
+        "gen_s": 5.1
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 5.93,
+        "words_heard": 0.842,
+        "heard": "Among young adults who live with their parents, 64% had no sex in the last three months.",
+        "gen_s": 5.3
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 5.87,
+        "words_heard": 0.842,
+        "heard": "Among young adults who live with their parents, 64% had no sex in the last three months.",
+        "gen_s": 5.2
+      }
+    ]
+  },
+  {
+    "id": "d10",
+    "text": "In twenty ten, young Americans spent almost thirteen hours a week with friends.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 5.2,
+        "words_heard": 0.769,
+        "heard": "In 2010, young Americans spent almost 13 hours a week with friends.",
+        "gen_s": 4.8
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 5.07,
+        "words_heard": 0.769,
+        "heard": "In 2010, young Americans spent almost 13 hours a week with friends.",
+        "gen_s": 5.3
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 4.6,
+        "words_heard": 0.769,
+        "heard": "In 2010, young Americans spent almost 13 hours a week with friends.",
+        "gen_s": 4.5
+      }
+    ]
+  },
+  {
+    "id": "e4",
+    "text": "Six in ten young adults in that survey said they fear rejection.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 3.87,
+        "words_heard": 0.833,
+        "heard": "6 in 10 young adults in that survey said they fear rejection.",
+        "gen_s": 4.2
+      },
+      {
+        "seed": 111,
+        "ok": true,
+        "dur_s": 4.0,
+        "words_heard": 1.0,
+        "heard": "Six in ten young adults in that survey said they fear rejection.",
+        "gen_s": 4.1
+      }
+    ]
+  },
+  {
+    "id": "e9b",
+    "text": "And Dan isn't the only one who found it.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.53,
+        "words_heard": 1.0,
+        "heard": "And Dan isn't the only one who found it.",
+        "gen_s": 3.2
+      }
+    ]
+  },
+  {
+    "id": "f6",
+    "text": "That's the part nobody tells you. The rival isn't a fantasy on a screen.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.2,
+        "words_heard": 1.0,
+        "heard": "That's the part nobody tells you. The rival isn't a fantasy on a screen.",
+        "gen_s": 4.3
+      }
+    ]
+  },
+  {
+    "id": "f13",
+    "text": "And none of these studies can prove what causes what. They show what goes together.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.13,
+        "words_heard": 1.0,
+        "heard": "And none of these studies can prove what causes what.  They show what goes together.",
+        "gen_s": 4.8
+      }
+    ]
+  },
+  {
+    "id": "g4",
+    "text": "He types: sorry, just saw this. Still up for that drink?",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.53,
+        "words_heard": 1.0,
+        "heard": "He types? Sorry, just saw this. Still up for that drink?",
+        "gen_s": 3.8
+      }
+    ]
+  },
+  {
+    "id": "g8b",
+    "text": "Not because a survey says so. Because a drink with a real person, awkward and expensive and a little scary, is the one thing an app can't give you.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 8.07,
+        "words_heard": 1.0,
+        "heard": "Not because a survey says so, because a drink with a real person, awkward and expensive and a little scary, is the one thing an app can't give you.",
+        "gen_s": 6.6
+      }
+    ]
+  }
+]

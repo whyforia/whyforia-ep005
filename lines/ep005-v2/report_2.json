@@ -1,0 +1,229 @@
+[
+  {
+    "id": "a2",
+    "text": "The one that's always awake. Always kind. Always says yes.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.07,
+        "words_heard": 1.0,
+        "heard": "The one that's always awake, always kind, always says yes.",
+        "gen_s": 3.4
+      }
+    ]
+  },
+  {
+    "id": "a10",
+    "text": "In the next ten minutes: the money, the bedroom you never moved out of, the fear, and the new player in the room.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.93,
+        "words_heard": 0.957,
+        "heard": "In the next 10 minutes, the money, the bedroom you never moved out of, the fear and the new player in the room.",
+        "gen_s": 4.4
+      }
+    ]
+  },
+  {
+    "id": "b7",
+    "text": "That doesn't make it harmless. It just means it isn't the answer to this question.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.2,
+        "words_heard": 1.0,
+        "heard": "That doesn't make it harmless, it just means it isn't the answer to this question.",
+        "gen_s": 4.2
+      }
+    ]
+  },
+  {
+    "id": "c1",
+    "text": "Let's go back to Dan. Twenty-four. Works part-time while he finishes a course.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.47,
+        "words_heard": 0.867,
+        "heard": "Let's go back to Dan, 24, works part-time while he finishes a course.",
+        "gen_s": 3.6
+      }
+    ]
+  },
+  {
+    "id": "c9",
+    "text": "Fewer nights out. Fewer places to meet anyone. More nights at home.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.4,
+        "words_heard": 1.0,
+        "heard": "Fewer nights out. Fewer places to meet anyone. More nights at home.",
+        "gen_s": 3.6
+      }
+    ]
+  },
+  {
+    "id": "d2",
+    "text": "Same posters. Same squeaky bed. Same mum, on the other side of a very thin wall.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.07,
+        "words_heard": 1.0,
+        "heard": "Same posters, same squeaky bed, same mum on the other side of a very thin wall.",
+        "gen_s": 3.9
+      }
+    ]
+  },
+  {
+    "id": "d8c",
+    "text": "Young people are reaching every adult milestone later. The first job, the first car, the first place of their own.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 6.87,
+        "words_heard": 1.0,
+        "heard": "Young people are reaching every adult milestone later.  The first job, the first car, the first place of their own.",
+        "gen_s": 4.8
+      }
+    ]
+  },
+  {
+    "id": "e1",
+    "text": "Back to Friday night. Dan does like Maya. He has for years.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.07,
+        "words_heard": 1.0,
+        "heard": "Back to Friday night. Dan does like Maya. He has for years.",
+        "gen_s": 3.4
+      }
+    ]
+  },
+  {
+    "id": "e7",
+    "text": "You don't get hurt. You also don't get anything.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.87,
+        "words_heard": 1.0,
+        "heard": "You don't get hurt, you also don't get anything.",
+        "gen_s": 2.9
+      }
+    ]
+  },
+  {
+    "id": "f4",
+    "text": "In Match's twenty twenty-five Singles in America study, run with the Kinsey Institute,.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 5.2,
+        "words_heard": 0.714,
+        "heard": "In matches 2025 singles in America study run with the Kinsey Institute",
+        "gen_s": 4.0
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 5.07,
+        "words_heard": 0.714,
+        "heard": "In matches 2025 Singles in America study, run with the Kinsey Institute.",
+        "gen_s": 4.0
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 5.2,
+        "words_heard": 0.714,
+        "heard": "In matches 2025 singles in America study run with the Kinsey Institute",
+        "gen_s": 4.1
+      }
+    ]
+  },
+  {
+    "id": "f10b",
+    "text": "Real people are slower, messier, and sometimes they say no. That's not a flaw. That's how you know they're real.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 6.8,
+        "words_heard": 1.0,
+        "heard": "Real people are slower, messier, and sometimes they say no.  That's not a flaw. That's how you know they're real.",
+        "gen_s": 4.8
+      }
+    ]
+  },
+  {
+    "id": "g1",
+    "text": "Back to Friday. Nine twenty p.m.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 2.73,
+        "words_heard": 0.714,
+        "heard": "Back to Friday 9 20 p.m.",
+        "gen_s": 2.8
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 2.4,
+        "words_heard": 0.429,
+        "heard": "Back to Friday, 9.20pm",
+        "gen_s": 2.6
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 2.53,
+        "words_heard": 0.429,
+        "heard": "Back to Friday, 9.20 PM",
+        "gen_s": 2.7
+      }
+    ]
+  },
+  {
+    "id": "g6d",
+    "text": "Then she shows him hers.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 1.73,
+        "words_heard": 1.0,
+        "heard": "Then she shows him hers.",
+        "gen_s": 2.3
+      }
+    ]
+  }
+]

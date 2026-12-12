@@ -1,0 +1,245 @@
+[
+  {
+    "id": "a0",
+    "text": "Friday, nine p.m. Maya texts Dan: want to grab a drink?",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 3.87,
+        "words_heard": 0.75,
+        "heard": "Friday 9 p.m. Maya text Stan want to grab a drink",
+        "gen_s": 5.5
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 4.4,
+        "words_heard": 0.833,
+        "heard": "Friday 9 p.m. Maya texts Stan want to grab a drink",
+        "gen_s": 4.5
+      },
+      {
+        "seed": 211,
+        "ok": true,
+        "dur_s": 3.87,
+        "words_heard": 0.917,
+        "heard": "Friday 9 p.m. Maya texts Dan want to grab a drink",
+        "gen_s": 4.2
+      }
+    ]
+  },
+  {
+    "id": "a8",
+    "text": "Young people, the story goes, have screens full of fantasy, so they stopped bothering with reality.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.93,
+        "words_heard": 1.0,
+        "heard": "Young people, the story goes, have screens full of fantasy, so they stopped bothering  with reality.",
+        "gen_s": 5.5
+      }
+    ]
+  },
+  {
+    "id": "b5",
+    "text": "And they found the opposite. People who watched porn were less likely to be in a dry spell, not more.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.47,
+        "words_heard": 1.0,
+        "heard": "And they found the opposite. People who watched porn were less likely to be in a dry spell, not more.",
+        "gen_s": 5.2
+      }
+    ]
+  },
+  {
+    "id": "b11",
+    "text": "So the wanting is there. The doing isn't.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.73,
+        "words_heard": 1.0,
+        "heard": "So the wanting is there, the doing isn't.",
+        "gen_s": 3.4
+      }
+    ]
+  },
+  {
+    "id": "c7",
+    "text": "Students too, both men and women.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.27,
+        "words_heard": 1.0,
+        "heard": "Students too, both men and women.",
+        "gen_s": 3.1
+      }
+    ]
+  },
+  {
+    "id": "c11b",
+    "text": "Because for millions of young adults, the answer is: the same place they slept at twelve.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.73,
+        "words_heard": 0.938,
+        "heard": "Because for millions of young adults, the answer is, the same place they slept at 12.",
+        "gen_s": 4.7
+      }
+    ]
+  },
+  {
+    "id": "d8",
+    "text": "One researcher on the study put it simply. It's hard to relax when your parents are on the other side of the wall.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 6.33,
+        "words_heard": 1.0,
+        "heard": "One researcher on the study put it simply.  It's hard to relax when your parents are on the other side of the wall.",
+        "gen_s": 5.8
+      }
+    ]
+  },
+  {
+    "id": "d13",
+    "text": "Two in three young adults in the twenty twenty-six survey said they simply lack opportunities to meet people.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 5.67,
+        "words_heard": 0.842,
+        "heard": "Two in three young adults in the 2026 survey said they simply lack opportunities to meet people.",
+        "gen_s": 5.4
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 5.93,
+        "words_heard": 0.842,
+        "heard": "Two in three young adults in the 2026 survey said they simply lack opportunities to meet  people.",
+        "gen_s": 5.5
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 6.0,
+        "words_heard": 0.842,
+        "heard": "Two in three young adults in the 2026 survey said they simply lack opportunities to meet people.",
+        "gen_s": 5.6
+      }
+    ]
+  },
+  {
+    "id": "e5c",
+    "text": "Both times she told herself she didn't care. Both times it took a week to stop checking her phone.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.53,
+        "words_heard": 1.0,
+        "heard": "Both times she told herself she didn't care, both times it took a week to stop checking  her phone.",
+        "gen_s": 5.3
+      }
+    ]
+  },
+  {
+    "id": "f2b",
+    "text": "It's there at three a.m. It agrees with almost everything you say.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 4.07,
+        "words_heard": 0.769,
+        "heard": "It's there at 3am. It agrees with almost everything you say.",
+        "gen_s": 4.3
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 4.13,
+        "words_heard": 0.769,
+        "heard": "It's there at 3am, it agrees with almost everything you say.",
+        "gen_s": 4.4
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 4.0,
+        "words_heard": 0.769,
+        "heard": "It's there at 3am. It agrees with almost everything you say.",
+        "gen_s": 4.3
+      }
+    ]
+  },
+  {
+    "id": "f9",
+    "text": "And that's exactly what makes it dangerous.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.6,
+        "words_heard": 1.0,
+        "heard": "And that's exactly what makes it dangerous.",
+        "gen_s": 3.5
+      }
+    ]
+  },
+  {
+    "id": "f15",
+    "text": "But the pattern is hard to ignore. It isn't that this generation stopped wanting connection.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.8,
+        "words_heard": 1.0,
+        "heard": "But the pattern is hard to ignore.  It isn't that this generation stopped wanting connection.",
+        "gen_s": 4.8
+      }
+    ]
+  },
+  {
+    "id": "g6b",
+    "text": "They talk until the bar closes. About work. About his mum's voice through the wall.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.2,
+        "words_heard": 1.0,
+        "heard": "They talk until the bar closes, about work, about his mum's voice through the wall.",
+        "gen_s": 5.1
+      }
+    ]
+  }
+]
