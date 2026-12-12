@@ -11,6 +11,12 @@
 | S5 | Comentariul JAMA la S2: tinerii ajung mai târziu la etapele de adult (muncă, condus, ieșit fără părinți); mai mulți locuiesc cu părinții, mai puțini cu un partener. | Twenge, comentariu invitat, JAMA Network Open, 2020 |
 | S6 | 56% din Gen Z de pe Hinge spun că teama de respingere i-a oprit să înceapă o relație. | Hinge Gen Z D.A.T.E. report, 6 feb 2024 (din fișa ep. 002, S3). **[interes: aplicație de dating]** |
 
+## Trecerea a doua (13 dec 2026, 00:20)
+- S3 confirmat pe Newsweek (publicat 22 sep 2026): 2.373 de adulți 18–29; „nearly 80%” dorință moderată–foarte mare; 29% fără sex în ultimele 3 luni; „one in five” niciodată; **43%** grijile financiare îngreunează întâlnirile/relațiile (bărbați 48%, femei 38%); **39%** costul întâlnirilor le limitează ocaziile; **66,5%** simt că n-au ocazii să cunoască pe cineva; **60% se tem de respingere**; doar 32% spun că viața lor intimă e și împlinită, și constantă.
+- Locuitul cu părinții: Elite Daily (citând raportul + Rhonda Balzarini, Kinsey): **64% dintre cei care locuiesc cu părinții n-au avut sex în ultimele 3 luni, față de 27% dintre cei care locuiesc singuri**. Atenție: ponderea celor care stau acasă diferă între surse (54% „cu părinții sau familia” vs „peste o treime” cu părinții) → în script nu se dă ponderea, doar comparația 64% vs 27%.
+- Teama de respingere: se folosește cifra din S3 (60%), mai nouă și pe adulți 18–29, în locul S6 (Hinge, utilizatori de aplicație).
+- YPulse notează că S3 nu compară cu generațiile anterioare → comparația în timp vine doar din GSS (S1, S2).
+
 ## Teza susținută de fapte
 **„It's not porn”:** datele GSS (S2) arată opusul (consumatorii de pornografie sunt mai des activi sexual), iar autorii resping explicația. Ce apare constant în date: **bani** (S2, S3), **locuitul cu părinții / lipsa intimității** (S3, S5), **mai puține cupluri și mai puțin timp cu prietenii** (S1), **teama de respingere** (S6), plus un factor nou: **AI ca partener** (S4). Dorința rămâne mare (S3): nu e lipsă de interes.
 
