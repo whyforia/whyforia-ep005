@@ -1,0 +1,1700 @@
+[
+ {
+  "id": "a0",
+  "text": "Friday, nine p.m. Maya texts Dan: want to grab a drink?",
+  "dur": 3.87,
+  "both_missed": [
+   "nine",
+   "p",
+   "m"
+  ],
+  "extra_both": [
+   "pm"
+  ],
+  "closed": true,
+  "pause_max": 0.44,
+  "tail_cut": false,
+  "wps": 3.1,
+  "heard": {
+   "large-v3": "friday pm maya texts dan want to grab a drink",
+   "medium.en": "friday pm maya texts dan want to grab a drink"
+  },
+  "ok": false
+ },
+ {
+  "id": "a1",
+  "text": "Dan reads it. Smiles. And goes back to a different chat.",
+  "dur": 3.8,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.58,
+  "tail_cut": false,
+  "wps": 2.89,
+  "heard": {
+   "large-v3": "dan reads it smiles and goes back to a different chat",
+   "medium.en": "dan reads it smiles and goes back to a different chat"
+  },
+  "ok": true
+ },
+ {
+  "id": "a10",
+  "text": "In the next ten minutes: the money, the bedroom you never moved out of, the fear, and the new player in the room.",
+  "dur": 5.93,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.44,
+  "tail_cut": false,
+  "wps": 3.88,
+  "heard": {
+   "large-v3": "in the next ten minutes the money the bedroom you never moved out of the fear and the new player in the room",
+   "medium.en": "in the next ten minutes the money the bedroom you never moved out of the fear and the new player in the room"
+  },
+  "ok": true
+ },
+ {
+  "id": "a11",
+  "text": "But first, the myth.",
+  "dur": 1.67,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.14,
+  "tail_cut": false,
+  "wps": 2.4,
+  "heard": {
+   "large-v3": "but first the myth",
+   "medium.en": "but first the myth"
+  },
+  "ok": true
+ },
+ {
+  "id": "a2",
+  "text": "The one that's always awake. Always kind. Always says yes.",
+  "dur": 4.07,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.7,
+  "tail_cut": false,
+  "wps": 2.46,
+  "heard": {
+   "large-v3": "the one that's always awake always kind always says yes",
+   "medium.en": "the one that's always awake always kind always says yes"
+  },
+  "ok": true
+ },
+ {
+  "id": "a3",
+  "text": "It's an app.",
+  "dur": 1.73,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": false,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 1.73,
+  "heard": {
+   "large-v3": "it's a map",
+   "medium.en": "it's an app"
+  },
+  "ok": false
+ },
+ {
+  "id": "a4",
+  "text": "Maya waits ten minutes. Then she puts her phone face down and goes to sleep.",
+  "dur": 4.6,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.66,
+  "tail_cut": false,
+  "wps": 3.26,
+  "heard": {
+   "large-v3": "maya waits ten minutes then she puts her phone face down and goes to sleep",
+   "medium.en": "maya waits ten minutes then she puts her phone face down and goes to sleep"
+  },
+  "ok": true
+ },
+ {
+  "id": "a5",
+  "text": "Multiply that Friday by millions, and you get one of the strangest numbers of the decade.",
+  "dur": 4.2,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.52,
+  "tail_cut": false,
+  "wps": 3.81,
+  "heard": {
+   "large-v3": "multiply that friday by millions and you get one of the strangest numbers of the decade",
+   "medium.en": "multiply that friday by millions and you get one of the strangest numbers of the decade"
+  },
+  "ok": true
+ },
+ {
+  "id": "a6",
+  "text": "In America, one in four adults under thirty had no sex at all last year. That share has doubled since twenty ten.",
+  "dur": 7.47,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 1.08,
+  "tail_cut": false,
+  "wps": 2.95,
+  "heard": {
+   "large-v3": "in america one in four adults under thirty had no sex at all last year that share has doubled since twenty ten",
+   "medium.en": "in america one in four adults under thirty had no sex at all last year that share has doubled since twenty ten"
+  },
+  "ok": false
+ },
+ {
+  "id": "a7",
+  "text": "And the explanation you'll hear everywhere is one word. Porn.",
+  "dur": 3.87,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.62,
+  "tail_cut": false,
+  "wps": 2.58,
+  "heard": {
+   "large-v3": "and the explanation you'll hear everywhere is one word porn",
+   "medium.en": "and the explanation you'll hear everywhere is one word porn"
+  },
+  "ok": true
+ },
+ {
+  "id": "a8",
+  "text": "Young people, the story goes, have screens full of fantasy, so they stopped bothering with reality.",
+  "dur": 5.93,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.42,
+  "tail_cut": false,
+  "wps": 2.7,
+  "heard": {
+   "large-v3": "young people the story goes have screens full of fantasy so they stopped bothering with reality",
+   "medium.en": "young people the story goes have screens full of fantasy so they stopped bothering with reality"
+  },
+  "ok": true
+ },
+ {
+  "id": "a9",
+  "text": "It's a neat story. The data doesn't back it.",
+  "dur": 3.13,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.68,
+  "tail_cut": false,
+  "wps": 2.88,
+  "heard": {
+   "large-v3": "it's a neat story the data doesn't back it",
+   "medium.en": "it's a neat story the data doesn't back it"
+  },
+  "ok": true
+ },
+ {
+  "id": "b1",
+  "text": "Researchers from the Karolinska Institute and Indiana University dug through almost twenty years of the General Social Survey.",
+  "dur": 7.07,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.55,
+  "heard": {
+   "large-v3": "researchers from the karolinska institute and indiana university dug through almost twenty years of the general social survey",
+   "medium.en": "researchers from the karolinska institute and indiana university dug through almost twenty years of the general social survey"
+  },
+  "ok": true
+ },
+ {
+  "id": "b10",
+  "text": "Nearly eight in ten of them said their desire was moderate to very high.",
+  "dur": 3.8,
+  "both_missed": [
+   "of",
+   "them"
+  ],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.68,
+  "heard": {
+   "large-v3": "nearly eight in ten said their desire was moderate to very high",
+   "medium.en": "nearly eight in ten said their desire was moderate to very high"
+  },
+  "ok": false
+ },
+ {
+  "id": "b11",
+  "text": "So the wanting is there. The doing isn't.",
+  "dur": 2.73,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.32,
+  "tail_cut": false,
+  "wps": 2.93,
+  "heard": {
+   "large-v3": "so the wanting is there the doing isn't",
+   "medium.en": "so the wanting is there the doing isn't"
+  },
+  "ok": true
+ },
+ {
+  "id": "b12",
+  "text": "Something is standing in the way. Actually, several things.",
+  "dur": 3.73,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.62,
+  "tail_cut": false,
+  "wps": 2.41,
+  "heard": {
+   "large-v3": "something is standing in the way actually several things",
+   "medium.en": "something is standing in the way actually several things"
+  },
+  "ok": true
+ },
+ {
+  "id": "b2",
+  "text": "It's one of the longest-running surveys of American life. Every couple of years, thousands of adults answer the same questions.",
+  "dur": 6.93,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.62,
+  "tail_cut": false,
+  "wps": 3.03,
+  "heard": {
+   "large-v3": "it's one of the longest running surveys of american life every couple of years thousands of adults answer the same questions",
+   "medium.en": "it's one of the longest running surveys of american life every couple of years thousands of adults answer the same questions"
+  },
+  "ok": true
+ },
+ {
+  "id": "b3",
+  "text": "Among young men aged eighteen to twenty-four, the share with no sex in the past year went from about one in five to almost one in three.",
+  "dur": 7.47,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.48,
+  "tail_cut": false,
+  "wps": 3.75,
+  "heard": {
+   "large-v3": "among young men aged eighteen to twenty four the share with no sex in the past year went from about one in five to almost one in three",
+   "medium.en": "among young men aged eighteen to twenty four the share with no sex in the past year went from about one in five to almost one in three"
+  },
+  "ok": true
+ },
+ {
+  "id": "b4",
+  "text": "So the researchers checked what the internet blames. Porn.",
+  "dur": 3.53,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": false,
+  "pause_max": 0.64,
+  "tail_cut": false,
+  "wps": 2.55,
+  "heard": {
+   "large-v3": "so the researchers checked what the internet blames porn",
+   "medium.en": "so the researchers checked what the internet blames pawn"
+  },
+  "ok": false
+ },
+ {
+  "id": "b5",
+  "text": "And they found the opposite. People who watched porn were less likely to be in a dry spell, not more.",
+  "dur": 5.47,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.54,
+  "tail_cut": false,
+  "wps": 3.66,
+  "heard": {
+   "large-v3": "and they found the opposite people who watched porn were less likely to be in a dry spell not more",
+   "medium.en": "and they found the opposite people who watched porn were less likely to be in a dry spell not more"
+  },
+  "ok": true
+ },
+ {
+  "id": "b6",
+  "text": "The authors wrote that the porn theory simply wasn't supported by their data.",
+  "dur": 3.87,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.36,
+  "heard": {
+   "large-v3": "the authors wrote that the porn theory simply wasn't supported by their data",
+   "medium.en": "the authors wrote that the pawn theory simply wasn't supported by their data"
+  },
+  "ok": true
+ },
+ {
+  "id": "b7",
+  "text": "That doesn't make it harmless. It just means it isn't the answer to this question.",
+  "dur": 4.2,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.44,
+  "tail_cut": false,
+  "wps": 3.57,
+  "heard": {
+   "large-v3": "that doesn't make it harmless it just means it isn't the answer to this question",
+   "medium.en": "that doesn't make it harmless it just means it isn't the answer to this question"
+  },
+  "ok": true
+ },
+ {
+  "id": "b7b",
+  "text": "And it isn't only the young. In nineteen ninety, more than half of American adults had sex at least once a week. By twenty twenty-four, it was just over a third.",
+  "dur": 9.4,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.82,
+  "tail_cut": false,
+  "wps": 3.4,
+  "heard": {
+   "large-v3": "and it isn't only the young in nineteen ninety more than half of american adults had sex at least once a week by twenty twenty four it was just over a third",
+   "medium.en": "and it isn't only the young in nineteen ninety more than half of american adults had sex at least once a week by twenty twenty four it was just over a third"
+  },
+  "ok": true
+ },
+ {
+  "id": "b7c",
+  "text": "But the drop is steepest for the youngest adults. So let's follow two of them.",
+  "dur": 4.4,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.88,
+  "tail_cut": false,
+  "wps": 3.41,
+  "heard": {
+   "large-v3": "but the drop is steepest for the youngest adults so let's follow two of them",
+   "medium.en": "but the drop is steepest for the youngest adults so let's follow two of them"
+  },
+  "ok": true
+ },
+ {
+  "id": "b8",
+  "text": "And here's what really breaks the stereotype. Gen Zee still wants it.",
+  "dur": 3.87,
+  "both_missed": [
+   "zee"
+  ],
+  "extra_both": [
+   "z"
+  ],
+  "closed": true,
+  "pause_max": 0.5,
+  "tail_cut": false,
+  "wps": 3.1,
+  "heard": {
+   "large-v3": "and here's what really breaks the stereotype gen z still wants it",
+   "medium.en": "and here's what really breaks the stereotype gen z still wants it"
+  },
+  "ok": false
+ },
+ {
+  "id": "b9",
+  "text": "Then there's a big twenty twenty-six survey of more than two thousand Americans aged eighteen to twenty-nine.",
+  "dur": 5.53,
+  "both_missed": [
+   "then",
+   "there's",
+   "thousand"
+  ],
+  "extra_both": [
+   "in",
+   "zero"
+  ],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.44,
+  "heard": {
+   "large-v3": "in a big twenty twenty six survey of more than two zero americans aged eighteen to twenty nine",
+   "medium.en": "in a big twenty twenty six survey of more than two zero americans aged eighteen to twenty nine"
+  },
+  "ok": false
+ },
+ {
+  "id": "c1",
+  "text": "Let's go back to Dan. Twenty-four. Works part-time while he finishes a course.",
+  "dur": 4.47,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.58,
+  "tail_cut": false,
+  "wps": 3.36,
+  "heard": {
+   "large-v3": "let's go back to dan twenty four works part time while he finishes a course",
+   "medium.en": "let's go back to dan twenty four works part time while he finishes a course"
+  },
+  "ok": true
+ },
+ {
+  "id": "c10",
+  "text": "Which brings us to the most awkward reason of all.",
+  "dur": 3.0,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.33,
+  "heard": {
+   "large-v3": "which brings us to the most awkward reason of all",
+   "medium.en": "which brings us to the most awkward reason of all"
+  },
+  "ok": true
+ },
+ {
+  "id": "c11",
+  "text": "Where, exactly, is home?",
+  "dur": 2.07,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 1.93,
+  "heard": {
+   "large-v3": "where exactly is home",
+   "medium.en": "where exactly is home"
+  },
+  "ok": true
+ },
+ {
+  "id": "c11b",
+  "text": "Because for millions of young adults, the answer is: the same place they slept at twelve.",
+  "dur": 4.73,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.08,
+  "tail_cut": false,
+  "wps": 3.38,
+  "heard": {
+   "large-v3": "because for millions of young adults the answer is the same place they slept at twelve",
+   "medium.en": "because for millions of young adults the answer is the same place they slept at twelve"
+  },
+  "ok": true
+ },
+ {
+  "id": "c2",
+  "text": "In that same survey, forty-three percent said money worries made dating harder.",
+  "dur": 5.07,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.4,
+  "tail_cut": false,
+  "wps": 2.56,
+  "heard": {
+   "large-v3": "in that same survey forty three percent said money worries made dating harder",
+   "medium.en": "in that same survey forty three percent said money worries made dating harder"
+  },
+  "ok": true
+ },
+ {
+  "id": "c3",
+  "text": "Almost four in ten said the cost of dates itself limits their chances at romance.",
+  "dur": 4.73,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.17,
+  "heard": {
+   "large-v3": "almost four in ten said the cost of dates itself limits their chances at romance",
+   "medium.en": "almost four in ten said the cost of dates itself limits their chances at romance"
+  },
+  "ok": true
+ },
+ {
+  "id": "c4",
+  "text": "Drinks, dinner, the ride home. Before anything has even started, the bill already has.",
+  "dur": 5.33,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.6,
+  "tail_cut": false,
+  "wps": 2.63,
+  "heard": {
+   "large-v3": "drinks dinner the ride home before anything has even started the bill already has",
+   "medium.en": "drinks dinner the ride home before anything has even started the bill already has"
+  },
+  "ok": true
+ },
+ {
+  "id": "c5",
+  "text": "And the old survey data points the same way.",
+  "dur": 2.73,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.3,
+  "heard": {
+   "large-v3": "and the old survey data points the same way",
+   "medium.en": "and the old survey data points the same way"
+  },
+  "ok": true
+ },
+ {
+  "id": "c6",
+  "text": "Young men with low incomes, or without full-time work, were far more likely to have had no sex in a year.",
+  "dur": 5.53,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.18,
+  "tail_cut": false,
+  "wps": 3.98,
+  "heard": {
+   "large-v3": "young men with low incomes or without full time work were far more likely to have had no sex in a year",
+   "medium.en": "young men with low incomes or without full time work were far more likely to have had no sex in a year"
+  },
+  "ok": true
+ },
+ {
+  "id": "c7",
+  "text": "Students too, both men and women.",
+  "dur": 2.27,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.36,
+  "tail_cut": false,
+  "wps": 2.64,
+  "heard": {
+   "large-v3": "students two both men and women",
+   "medium.en": "students too both men and women"
+  },
+  "ok": true
+ },
+ {
+  "id": "c8",
+  "text": "It's not that money buys love. It's that being broke shrinks your whole world.",
+  "dur": 4.4,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.38,
+  "tail_cut": false,
+  "wps": 3.18,
+  "heard": {
+   "large-v3": "it's not that money buys love it's that being broke shrinks your whole world",
+   "medium.en": "it's not that money buys love it's that being broke shrinks your whole world"
+  },
+  "ok": true
+ },
+ {
+  "id": "c9",
+  "text": "Fewer nights out. Fewer places to meet anyone. More nights at home.",
+  "dur": 4.4,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.64,
+  "tail_cut": false,
+  "wps": 2.73,
+  "heard": {
+   "large-v3": "fewer nights out fewer places to meet anyone more nights at home",
+   "medium.en": "fewer nights out fewer places to meet anyone more nights at home"
+  },
+  "ok": true
+ },
+ {
+  "id": "c9b",
+  "text": "Maya has the opposite problem. She has a job. Two, actually.",
+  "dur": 4.47,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.74,
+  "tail_cut": false,
+  "wps": 2.46,
+  "heard": {
+   "large-v3": "maya has the opposite problem she has a job two actually",
+   "medium.en": "maya has the opposite problem she has a job two actually"
+  },
+  "ok": true
+ },
+ {
+  "id": "c9c",
+  "text": "By Friday, she's too tired to be charming, and she's sat through enough dinners that ended with a split bill and nothing else.",
+  "dur": 6.4,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.12,
+  "tail_cut": false,
+  "wps": 3.59,
+  "heard": {
+   "large-v3": "by friday she's too tired to be charming and she's sat through enough dinners that ended with a split bill and nothing else",
+   "medium.en": "by friday she's too tired to be charming and she sat through enough dinners that ended with a split bill and nothing else"
+  },
+  "ok": true
+ },
+ {
+  "id": "c9d",
+  "text": "When one night out costs a day's wages, staying in starts to look like the smart choice.",
+  "dur": 5.27,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.5,
+  "tail_cut": false,
+  "wps": 3.23,
+  "heard": {
+   "large-v3": "when one night out costs a day's wages staying in starts to look like the smart choice",
+   "medium.en": "when one night out costs a day's wages staying in starts to look like the smart choice"
+  },
+  "ok": true
+ },
+ {
+  "id": "d1",
+  "text": "Dan still lives with his parents. Same room since he was twelve.",
+  "dur": 3.87,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.66,
+  "tail_cut": false,
+  "wps": 3.1,
+  "heard": {
+   "large-v3": "dan still lives with his parents same room since he was twelve",
+   "medium.en": "dan still lives with his parents same room since he was twelve"
+  },
+  "ok": true
+ },
+ {
+  "id": "d10",
+  "text": "In twenty ten, young Americans spent almost thirteen hours a week with friends.",
+  "dur": 5.2,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.72,
+  "tail_cut": false,
+  "wps": 2.5,
+  "heard": {
+   "large-v3": "in twenty ten young americans spent almost thirteen hours a week with friends",
+   "medium.en": "in twenty ten young americans spent almost thirteen hours a week with friends"
+  },
+  "ok": true
+ },
+ {
+  "id": "d11",
+  "text": "By twenty twenty-four, it was about five.",
+  "dur": 2.8,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.44,
+  "tail_cut": false,
+  "wps": 2.86,
+  "heard": {
+   "large-v3": "by twenty twenty four it was about five",
+   "medium.en": "by twenty twenty four it was about five"
+  },
+  "ok": true
+ },
+ {
+  "id": "d12",
+  "text": "Fewer friends' parties. Fewer friends of friends. Fewer chances to meet someone new.",
+  "dur": 5.2,
+  "both_missed": [
+   "friends'"
+  ],
+  "extra_both": [
+   "friends"
+  ],
+  "closed": true,
+  "pause_max": 0.62,
+  "tail_cut": false,
+  "wps": 2.5,
+  "heard": {
+   "large-v3": "fewer friends parties fewer friends of friends fewer chances to meet someone new",
+   "medium.en": "fewer friends parties fewer friends of friends fewer chances to meet someone new"
+  },
+  "ok": false
+ },
+ {
+  "id": "d13",
+  "text": "Two in three young adults in the twenty twenty-six survey said they simply lack opportunities to meet people.",
+  "dur": 5.67,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.35,
+  "heard": {
+   "large-v3": "two in three young adults in the twenty twenty six survey said they simply lack opportunities to meet people",
+   "medium.en": "two in three young adults in the twenty twenty six survey said they simply lack opportunities to meet people"
+  },
+  "ok": true
+ },
+ {
+  "id": "d14",
+  "text": "And even when the opportunity is right there, something else gets in the way.",
+  "dur": 4.2,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.46,
+  "tail_cut": false,
+  "wps": 3.33,
+  "heard": {
+   "large-v3": "and even when the opportunity is right there something else gets in the way",
+   "medium.en": "and even when the opportunity is right there something else gets in the way"
+  },
+  "ok": true
+ },
+ {
+  "id": "d2",
+  "text": "Same posters. Same squeaky bed. Same mum, on the other side of a very thin wall.",
+  "dur": 5.07,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.54,
+  "tail_cut": false,
+  "wps": 3.16,
+  "heard": {
+   "large-v3": "same posters same squeaky bed same mum on the other side of a very thin wall",
+   "medium.en": "same posters same squeaky bed same mum on the other side of a very thin wall"
+  },
+  "ok": true
+ },
+ {
+  "id": "d3",
+  "text": "Dinner's ready, sweetie!",
+  "dur": 1.47,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.14,
+  "tail_cut": false,
+  "wps": 2.04,
+  "heard": {
+   "large-v3": "dinner's ready sweetie",
+   "medium.en": "dinner's ready sweetie"
+  },
+  "ok": true
+ },
+ {
+  "id": "d4",
+  "text": "Researchers at the Kinsey Institute asked about exactly this.",
+  "dur": 3.53,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.55,
+  "heard": {
+   "large-v3": "researchers at the kinsey institute asked about exactly this",
+   "medium.en": "researchers at the kinsey institute asked about exactly this"
+  },
+  "ok": true
+ },
+ {
+  "id": "d5",
+  "text": "Among young adults who live with their parents, sixty-four percent had no sex in the last three months.",
+  "dur": 5.67,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.64,
+  "tail_cut": false,
+  "wps": 3.35,
+  "heard": {
+   "large-v3": "among young adults who live with their parents sixty four percent had no sex in the last three months",
+   "medium.en": "among young adults who live with their parents sixty four percent had no sex in the last three months"
+  },
+  "ok": true
+ },
+ {
+  "id": "d6",
+  "text": "Among those who live on their own, it was twenty-seven.",
+  "dur": 3.13,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.36,
+  "tail_cut": false,
+  "wps": 3.51,
+  "heard": {
+   "large-v3": "among those who live on their own it was twenty seven",
+   "medium.en": "among those who live on their own it was twenty seven"
+  },
+  "ok": true
+ },
+ {
+  "id": "d7",
+  "text": "Same generation. Same wants. Very different doors.",
+  "dur": 3.67,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.64,
+  "tail_cut": false,
+  "wps": 1.91,
+  "heard": {
+   "large-v3": "same generation same wants very different doors",
+   "medium.en": "same generation same ones very different doors"
+  },
+  "ok": true
+ },
+ {
+  "id": "d8",
+  "text": "One researcher on the study put it simply. It's hard to relax when your parents are on the other side of the wall.",
+  "dur": 6.33,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 1.26,
+  "tail_cut": false,
+  "wps": 3.63,
+  "heard": {
+   "large-v3": "one researcher on the study put it simply it's hard to relax when your parents are on the other side of the wall",
+   "medium.en": "one researcher on the study put it simply it's hard to relax when your parents are on the other side of the wall"
+  },
+  "ok": false
+ },
+ {
+  "id": "d8b",
+  "text": "A psychologist who studies generations, Jean Twenge, spotted the bigger pattern years ago.",
+  "dur": 5.93,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.46,
+  "tail_cut": false,
+  "wps": 2.19,
+  "heard": {
+   "large-v3": "a psychologist who studies generations gene twenger spotted the bigger pattern years ago",
+   "medium.en": "a psychologist who studies generations jean twenge spotted the bigger pattern years ago"
+  },
+  "ok": true
+ },
+ {
+  "id": "d8c",
+  "text": "Young people are reaching every adult milestone later. The first job, the first car, the first place of their own.",
+  "dur": 6.87,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.98,
+  "tail_cut": false,
+  "wps": 2.91,
+  "heard": {
+   "large-v3": "young people are reaching every adult milestone later the first job the first car the first place of their own",
+   "medium.en": "young people are reaching every adult milestone later the first job the first car the first place of their own"
+  },
+  "ok": true
+ },
+ {
+  "id": "d8d",
+  "text": "And those milestones lean on each other. No income, no flat. No flat, no privacy.",
+  "dur": 6.07,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.8,
+  "tail_cut": false,
+  "wps": 2.47,
+  "heard": {
+   "large-v3": "and those milestones lean on each other no income no flat no flat no privacy",
+   "medium.en": "and those milestones lean on each other no income no flat no flat no privacy"
+  },
+  "ok": true
+ },
+ {
+  "id": "d9",
+  "text": "And it's not only the walls. It's the whole calendar.",
+  "dur": 3.0,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.42,
+  "tail_cut": false,
+  "wps": 3.33,
+  "heard": {
+   "large-v3": "and it's not only the walls it's the whole calendar",
+   "medium.en": "and it's not only the walls it's the whole calendar"
+  },
+  "ok": true
+ },
+ {
+  "id": "e1",
+  "text": "Back to Friday night. Dan does like Maya. He has for years.",
+  "dur": 4.07,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.6,
+  "tail_cut": false,
+  "wps": 2.95,
+  "heard": {
+   "large-v3": "back to friday night dan does like maya he has for years",
+   "medium.en": "back to friday night dan does like maya he has for years"
+  },
+  "ok": true
+ },
+ {
+  "id": "e2",
+  "text": "He's typed \"me too, let's go\" three times. And deleted it three times.",
+  "dur": 4.33,
+  "both_missed": [
+   "too"
+  ],
+  "extra_both": [
+   "to"
+  ],
+  "closed": true,
+  "pause_max": 0.62,
+  "tail_cut": false,
+  "wps": 3.0,
+  "heard": {
+   "large-v3": "he's typed me to let's go three times and deleted it three times",
+   "medium.en": "he's typed me to let's go three times and deleted it three times"
+  },
+  "ok": false
+ },
+ {
+  "id": "e3",
+  "text": "What if she meant it as friends? What if he makes it weird, and loses her completely?",
+  "dur": 4.6,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.7,
+  "tail_cut": false,
+  "wps": 3.7,
+  "heard": {
+   "large-v3": "what if she meant it as friends what if he makes it weird and loses her completely",
+   "medium.en": "what if she meant it as friends what if he makes it weird and loses her completely"
+  },
+  "ok": true
+ },
+ {
+  "id": "e4",
+  "text": "Six in ten young adults in that survey said they fear rejection.",
+  "dur": 4.0,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.0,
+  "heard": {
+   "large-v3": "six in ten young adults in that survey said they fear rejection",
+   "medium.en": "six in ten young adults in that survey said they fear rejection"
+  },
+  "ok": true
+ },
+ {
+  "id": "e5",
+  "text": "And that fear grew up online. Every awkward moment can be screenshotted, shared, and kept forever.",
+  "dur": 6.07,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.98,
+  "tail_cut": false,
+  "wps": 2.64,
+  "heard": {
+   "large-v3": "and that fear grew up online every awkward moment can be screenshotted shared and kept forever",
+   "medium.en": "and that fear grew up online every awkward moment can be screenshotted shared and kept forever"
+  },
+  "ok": true
+ },
+ {
+  "id": "e5b",
+  "text": "Maya knows that fear from the other side. She's been ghosted twice this year.",
+  "dur": 4.13,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.44,
+  "tail_cut": false,
+  "wps": 3.39,
+  "heard": {
+   "large-v3": "maya knows that fear from the other side she's been ghosted twice this year",
+   "medium.en": "maya knows that fear from the other side she's been ghosted twice this year"
+  },
+  "ok": true
+ },
+ {
+  "id": "e5c",
+  "text": "Both times she told herself she didn't care. Both times it took a week to stop checking her phone.",
+  "dur": 5.53,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.74,
+  "tail_cut": false,
+  "wps": 3.44,
+  "heard": {
+   "large-v3": "both times she told herself she didn't care both times it took a week to stop checking her phone",
+   "medium.en": "both times she told herself she didn't care both times it took a week to stop checking her phone"
+  },
+  "ok": true
+ },
+ {
+  "id": "e6",
+  "text": "So the safest move is no move at all.",
+  "dur": 2.8,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.21,
+  "heard": {
+   "large-v3": "so the safest move is no move at all",
+   "medium.en": "so the safest move is no move at all"
+  },
+  "ok": true
+ },
+ {
+  "id": "e7",
+  "text": "You don't get hurt. You also don't get anything.",
+  "dur": 2.87,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.28,
+  "tail_cut": false,
+  "wps": 3.14,
+  "heard": {
+   "large-v3": "you don't get hurt you also don't get anything",
+   "medium.en": "you don't get hurt you also don't get anything"
+  },
+  "ok": true
+ },
+ {
+  "id": "e8",
+  "text": "And this is where it gets strange. Because there's now a way to skip the fear entirely.",
+  "dur": 4.8,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.46,
+  "tail_cut": false,
+  "wps": 3.54,
+  "heard": {
+   "large-v3": "and this is where it gets strange because there's now a way to skip the fear entirely",
+   "medium.en": "and this is where it gets strange because there's now a way to skip the fear entirely"
+  },
+  "ok": true
+ },
+ {
+  "id": "e9",
+  "text": "Something that never leaves you on read.",
+  "dur": 2.47,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": false,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.83,
+  "heard": {
+   "large-v3": "something that never leaves you on read",
+   "medium.en": "something that never leaves you on red"
+  },
+  "ok": false
+ },
+ {
+  "id": "e9b",
+  "text": "And Dan isn't the only one who found it.",
+  "dur": 2.53,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.56,
+  "heard": {
+   "large-v3": "and dan isn't the only one who found it",
+   "medium.en": "and dan isn't the only one who found it"
+  },
+  "ok": true
+ },
+ {
+  "id": "f1",
+  "text": "Remember the chat Dan went back to? It's an AI companion.",
+  "dur": 3.87,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.68,
+  "tail_cut": false,
+  "wps": 2.84,
+  "heard": {
+   "large-v3": "remember the chat dan went back to it's an ai companion",
+   "medium.en": "remember the chat dan went back to it's an ai companion"
+  },
+  "ok": true
+ },
+ {
+  "id": "f10",
+  "text": "Because the thing you're avoiding, the awkward, risky, real conversation, is also the only thing that leads anywhere.",
+  "dur": 6.73,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.42,
+  "tail_cut": false,
+  "wps": 2.67,
+  "heard": {
+   "large-v3": "because the thing you're avoiding the awkward risky real conversation is also the only thing that leads anywhere",
+   "medium.en": "because the thing you're avoiding the awkward risky real conversation is also the only thing that leads anywhere"
+  },
+  "ok": true
+ },
+ {
+  "id": "f10b",
+  "text": "Real people are slower, messier, and sometimes they say no. That's not a flaw. That's how you know they're real.",
+  "dur": 6.8,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.74,
+  "tail_cut": false,
+  "wps": 2.94,
+  "heard": {
+   "large-v3": "real people are slower messier and sometimes they say no that's not a flaw that's how you know they're real",
+   "medium.en": "real people are slower messier and sometimes they say no that's not a flaw that's how you know they're real"
+  },
+  "ok": true
+ },
+ {
+  "id": "f11",
+  "text": "Now, the honest part.",
+  "dur": 1.87,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.38,
+  "tail_cut": false,
+  "wps": 2.14,
+  "heard": {
+   "large-v3": "now the honest part",
+   "medium.en": "now the honest part"
+  },
+  "ok": true
+ },
+ {
+  "id": "f12",
+  "text": "Most of this data is American. The newest surveys were run with companies that have a stake in the topic, a dating app and a magazine.",
+  "dur": 6.93,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.72,
+  "tail_cut": false,
+  "wps": 3.75,
+  "heard": {
+   "large-v3": "most of this data is american the newest surveys were run with companies that have a stake in the topic a dating app and a magazine",
+   "medium.en": "most of this data is american the newest surveys were run with companies that have a stake in the topic a dating app and a magazine"
+  },
+  "ok": true
+ },
+ {
+  "id": "f13",
+  "text": "And none of these studies can prove what causes what. They show what goes together.",
+  "dur": 5.13,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 1.12,
+  "tail_cut": false,
+  "wps": 2.92,
+  "heard": {
+   "large-v3": "and none of these studies can prove what causes what they show what goes together",
+   "medium.en": "and none of these studies can prove what causes what they show what goes together"
+  },
+  "ok": false
+ },
+ {
+  "id": "f14",
+  "text": "Some people are also happily choosing less, and that's a choice, not a crisis.",
+  "dur": 4.6,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.4,
+  "tail_cut": false,
+  "wps": 3.04,
+  "heard": {
+   "large-v3": "some people are also happily choosing less and that's a choice not a crisis",
+   "medium.en": "some people are also happily choosing less and that's a choice not a crisis"
+  },
+  "ok": true
+ },
+ {
+  "id": "f14b",
+  "text": "And part of the story is simply that fewer young people are in a couple at all. In ten years, the share of Americans under thirty living with a partner fell from forty-two percent to thirty-two.",
+  "dur": 10.13,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 1.28,
+  "tail_cut": false,
+  "wps": 3.75,
+  "heard": {
+   "large-v3": "and part of the story is simply that fewer young people are in a couple at all in ten years the share of americans under thirty living with a partner fell from forty two percent to thirty two",
+   "medium.en": "and part of the story is simply that fewer young people are in a couple at all in ten years the share of americans under thirty living with a partner fell from forty two percent to thirty two percent"
+  },
+  "ok": false
+ },
+ {
+  "id": "f15",
+  "text": "But the pattern is hard to ignore. It isn't that this generation stopped wanting connection.",
+  "dur": 4.8,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.62,
+  "tail_cut": false,
+  "wps": 3.12,
+  "heard": {
+   "large-v3": "but the pattern is hard to ignore it isn't that this generation stopped wanting connection",
+   "medium.en": "but the pattern is hard to ignore it isn't that this generation stopped wanting connection"
+  },
+  "ok": true
+ },
+ {
+  "id": "f16",
+  "text": "It's that connection got expensive, crowded out, scary, and now it has a competitor that never says no.",
+  "dur": 6.13,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.64,
+  "tail_cut": false,
+  "wps": 2.94,
+  "heard": {
+   "large-v3": "it's that connection got expensive crowded out scary and now it has a competitor that never says no",
+   "medium.en": "it's that connection got expensive crowded out scary and now it has a competitor that never says no"
+  },
+  "ok": true
+ },
+ {
+  "id": "f2",
+  "text": "It remembers his day. It laughs at his jokes. It never says it's busy.",
+  "dur": 4.6,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.6,
+  "tail_cut": false,
+  "wps": 3.04,
+  "heard": {
+   "large-v3": "it remembers his day it laughs at his jokes it never says it's busy",
+   "medium.en": "it remembers his day it laughs at his jokes it never says it's busy"
+  },
+  "ok": true
+ },
+ {
+  "id": "f2b",
+  "text": "It's there at three a.m. It agrees with almost everything you say.",
+  "dur": 4.07,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.48,
+  "tail_cut": false,
+  "wps": 3.19,
+  "heard": {
+   "large-v3": "it's there at am it agrees with almost everything you say",
+   "medium.en": "it's there at three a m it agrees with almost everything you say"
+  },
+  "ok": true
+ },
+ {
+  "id": "f3",
+  "text": "And he's far from alone.",
+  "dur": 1.8,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.78,
+  "heard": {
+   "large-v3": "and he's far from alone",
+   "medium.en": "and he's far from alone"
+  },
+  "ok": true
+ },
+ {
+  "id": "f4",
+  "text": "Match ran its twenty twenty-five Singles in America study with the Kinsey Institute.",
+  "dur": 5.2,
+  "both_missed": [
+   "match",
+   "ran",
+   "its"
+  ],
+  "extra_both": [
+   "in",
+   "matches",
+   "run"
+  ],
+  "closed": true,
+  "pause_max": 0.5,
+  "tail_cut": false,
+  "wps": 2.69,
+  "heard": {
+   "large-v3": "in matches twenty twenty five singles in america study run with the kinsey institute",
+   "medium.en": "in matches twenty twenty five singles in america study run with the kinsey institute"
+  },
+  "ok": false
+ },
+ {
+  "id": "f5",
+  "text": "One in three single Gen Zee adults said they'd already had some kind of romantic interaction with an AI.",
+  "dur": 5.67,
+  "both_missed": [
+   "zee"
+  ],
+  "extra_both": [
+   "z"
+  ],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.35,
+  "heard": {
+   "large-v3": "one in three single gen z adults said they'd already had some kind of romantic interaction with an ai",
+   "medium.en": "one in three single gen z adults said they'd already had some kind of romantic interaction with an ai"
+  },
+  "ok": false
+ },
+ {
+  "id": "f5b",
+  "text": "Nearly half had already used AI somewhere in their dating life. To write a profile, pick an opening line, or decide who to message.",
+  "dur": 7.47,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.82,
+  "tail_cut": false,
+  "wps": 3.21,
+  "heard": {
+   "large-v3": "nearly half had already used ai somewhere in their dating life to write a profile pick an opening line or decide who to message",
+   "medium.en": "nearly half had already used ais somewhere in their dating life to write a profile pick an opening line or decide who to message"
+  },
+  "ok": true
+ },
+ {
+  "id": "f6",
+  "text": "That's the part nobody tells you. The rival isn't a fantasy on a screen.",
+  "dur": 4.2,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.58,
+  "tail_cut": false,
+  "wps": 3.33,
+  "heard": {
+   "large-v3": "that's the part nobody tells you the rival isn't a fantasy on a screen",
+   "medium.en": "that's the part nobody tells you the rival isn't a fantasy on a screen"
+  },
+  "ok": true
+ },
+ {
+  "id": "f7",
+  "text": "It's a conversation that costs nothing, happens in your childhood bedroom, and can't reject you.",
+  "dur": 5.53,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.46,
+  "tail_cut": false,
+  "wps": 2.71,
+  "heard": {
+   "large-v3": "it's a conversation that costs nothing happens in your childhood bedroom and can't reject you",
+   "medium.en": "it's a conversation that costs nothing happens in your childhood bedroom and can't reject you"
+  },
+  "ok": true
+ },
+ {
+  "id": "f8",
+  "text": "It fits every gap we just talked about. No money. No privacy needed. No fear.",
+  "dur": 5.53,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.58,
+  "tail_cut": false,
+  "wps": 2.71,
+  "heard": {
+   "large-v3": "it fits every gap we just talked about no money no privacy needed no fear",
+   "medium.en": "it fits every gap we just talked about no money no privacy needed no fear"
+  },
+  "ok": true
+ },
+ {
+  "id": "f9",
+  "text": "And that's exactly what makes it dangerous.",
+  "dur": 2.6,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.69,
+  "heard": {
+   "large-v3": "and that's exactly what makes it dangerous",
+   "medium.en": "and that's exactly what makes it dangerous"
+  },
+  "ok": true
+ },
+ {
+  "id": "g1",
+  "text": "Back to Friday. Nine twenty p.m.",
+  "dur": 2.73,
+  "both_missed": [
+   "twenty",
+   "p",
+   "m"
+  ],
+  "extra_both": [
+   "pm"
+  ],
+  "closed": false,
+  "pause_max": 0.66,
+  "tail_cut": false,
+  "wps": 2.56,
+  "heard": {
+   "large-v3": "back to friday nine pm",
+   "medium.en": "back to friday nine pm"
+  },
+  "ok": false
+ },
+ {
+  "id": "g2",
+  "text": "Dan looks at the AI chat. Then at Maya's message, still sitting there.",
+  "dur": 4.2,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.44,
+  "tail_cut": false,
+  "wps": 3.1,
+  "heard": {
+   "large-v3": "dan looks at the ai chat then at maya's message still sitting there",
+   "medium.en": "dan looks at the ai chat then admires message still sitting there"
+  },
+  "ok": true
+ },
+ {
+  "id": "g3",
+  "text": "He closes the app.",
+  "dur": 1.93,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.07,
+  "heard": {
+   "large-v3": "he closes the app",
+   "medium.en": "he closes the app"
+  },
+  "ok": true
+ },
+ {
+  "id": "g4",
+  "text": "He types: sorry, just saw this. Still up for that drink?",
+  "dur": 3.53,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.48,
+  "tail_cut": false,
+  "wps": 3.12,
+  "heard": {
+   "large-v3": "he types sorry just saw this still up for that drink",
+   "medium.en": "he types sorry just saw this still up for that drink"
+  },
+  "ok": true
+ },
+ {
+  "id": "g5",
+  "text": "Three dots. Then: only if you're buying.",
+  "dur": 2.6,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.52,
+  "tail_cut": false,
+  "wps": 2.69,
+  "heard": {
+   "large-v3": "three dots then only if you're buying",
+   "medium.en": "three dots then only if you're buying"
+  },
+  "ok": true
+ },
+ {
+  "id": "g6",
+  "text": "He laughs. He's broke. He goes anyway.",
+  "dur": 2.93,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.62,
+  "tail_cut": false,
+  "wps": 2.39,
+  "heard": {
+   "large-v3": "he laughs he's broke he goes anyway",
+   "medium.en": "he laughs he's broke he goes anyway"
+  },
+  "ok": true
+ },
+ {
+  "id": "g6b",
+  "text": "They talk until the bar closes. About work. About his mum's voice through the wall.",
+  "dur": 5.2,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.8,
+  "tail_cut": false,
+  "wps": 2.88,
+  "heard": {
+   "large-v3": "they talk until the bar closes about work about his mum's voice through the wall",
+   "medium.en": "they talk until the bar closes about work about his mum's voice through the wall"
+  },
+  "ok": true
+ },
+ {
+  "id": "g6c",
+  "text": "And about the app, which he admits, bright red. Maya laughs so hard she nearly falls off her stool.",
+  "dur": 5.67,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.84,
+  "tail_cut": false,
+  "wps": 3.35,
+  "heard": {
+   "large-v3": "and about the app which he admits bright red maya laughs so hard she nearly falls off her stool",
+   "medium.en": "and about the app which he admits bright red maya laughs so hard she nearly falls off her stool"
+  },
+  "ok": true
+ },
+ {
+  "id": "g6d",
+  "text": "Then she shows him hers.",
+  "dur": 1.73,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.89,
+  "heard": {
+   "large-v3": "then she shows him hers",
+   "medium.en": "then she shows him hers"
+  },
+  "ok": true
+ },
+ {
+  "id": "g7",
+  "text": "The data says his generation isn't broken. It's boxed in.",
+  "dur": 3.87,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.54,
+  "tail_cut": false,
+  "wps": 2.58,
+  "heard": {
+   "large-v3": "the data says his generation isn't broken it's boxed in",
+   "medium.en": "the data says his generation isn't broken it's boxed in"
+  },
+  "ok": true
+ },
+ {
+  "id": "g8",
+  "text": "And sometimes the way out of the box is one message you're scared to send.",
+  "dur": 3.87,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.88,
+  "heard": {
+   "large-v3": "and sometimes the way out of the box is one message you're scared to send",
+   "medium.en": "and sometimes the way out of the box is one message you're scared to send"
+  },
+  "ok": true
+ },
+ {
+  "id": "g8b",
+  "text": "Not because a survey says so. Because a drink with a real person, awkward and expensive and a little scary, is the one thing an app can't give you.",
+  "dur": 8.07,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.64,
+  "tail_cut": false,
+  "wps": 3.59,
+  "heard": {
+   "large-v3": "not because a survey says so because a drink with a real person awkward and expensive and a little scary is the one thing an app can't give you",
+   "medium.en": "not because a survey says so because a drink with a real person awkward and expensive and a little scary is the one thing an app can't give you"
+  },
+  "ok": true
+ },
+ {
+  "id": "g9",
+  "text": "If this made you think of someone, send it to them. And subscribe, because next time we're asking why Gen Zee is the loneliest generation on record, and whether that's even true.",
+  "dur": 9.07,
+  "both_missed": [
+   "zee"
+  ],
+  "extra_both": [
+   "z"
+  ],
+  "closed": true,
+  "pause_max": 0.54,
+  "tail_cut": false,
+  "wps": 3.53,
+  "heard": {
+   "large-v3": "if this made you think of someone send it to them and subscribe because next time we're asking why gen z is the loneliest generation on record and whether that's even true",
+   "medium.en": "if this made you think of someone send it to them and subscribe because next time we're asking why gen z is the loneliest generation on record and whether that's even true"
+  },
+  "ok": false
+ }
+]
