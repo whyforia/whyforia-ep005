@@ -11,6 +11,10 @@ Regulile generale, vocea, uneltele și istoricul: `whyforia/whyforia-core`, `CLA
 | Thumbnail (ales de proprietar, 13 dec 2026, 00:09) | **E „REPLACED BY AI.”** — Maya cu fața mare, Dan mic în spate, zâmbind la telefon (`thumbnails/make_ep005_ai.py`); varianta pentru A/B: D „1 IN 3.” (recomandare) |
 | Fapte | `research/ep005-facts.md` (trecerea 2: 13 dec) |
 | Script | `episodes/005-gen-z-sex.md` (v3: draft → fapte → retenție + regulile canalului; 103 replici, ~1.435 de cuvinte) ← `sound/ep005/ep005_lines.json` |
+| Voce + mix | `voice-tests:lines/ep005-v2` (v1 + 10 replici refăcute); mix 8:30,5, −14,0 LUFS, `renders:audio/ep005_audio.m4a` |
+| Grafică | `graphics/motion/scenes_ep005.py` (180 de desene, toate ≤ 4,9 s, 0 reframe-uri), `ep005.py`; plan vizual `plans/ep005-visual.md` |
+| Randări | 1080p: Release `ep005-render-1`; 4K: `ep005-render-2` |
+| Pachet YouTube | `episodes/publish/005-youtube.md`, subtitrări EN + 14 limbi (`captions005/`), titluri/descrieri traduse (`005-translations-built.json`), thumbnail-uri `thumbnails/final/` (E + D pentru A/B) |
 | Reguli speciale | **doar date și personaje adulte (18+)**; nimic sugestiv în imagine/thumbnail; ton educativ; fără sfaturi intime; reclame probabil limitate |
 | Personaje | Dan și Maya (personajele fixe ale seriei) |
 | Atenție | ep. 004 e gata dar neurcat: se publică înaintea acestuia |
@@ -22,3 +26,4 @@ Regulile generale, vocea, uneltele și istoricul: `whyforia/whyforia-core`, `CLA
 | 2026-12-13 | 3 schițe de thumbnail (`thumbnails/make_ep005_sketch.py`): A „STILL AT HOME.” (S3), B „TOO BROKE TO DATE.” (S3), C „SHE'S AN APP.” (S4). Trimise proprietarului împreună cu titlul, spre alegere |
 | 2026-12-13 | Proprietarul (00:05): thumbnail-ul trebuie să meargă pe unghiul AI (S4, 1 din 3 Gen Z single). Variante noi `make_ep005_ai.py`: D „1 IN 3.”, E „REPLACED BY AI.” (Maya), F „ZERO REJECTION.” + C „SHE'S AN APP.” |
 | 2026-12-13 | Titlul final ales (00:16). Fișa de fapte, trecerea 2 (S3 detaliat: 60% teama de respingere, 64% vs 27% locuit cu părinții). Script v3 scris (Dan și Maya, 24 de ani, prieteni din școală; prima imagine = thumbnail-ul E; mitul → bani → camera din copilărie → frica → AI ca rival → partea cinstită → vineri, din nou). Workflow-urile și uneltele de voce copiate din ep. 004; pornite LanguageTool și vocea (CPU) |
+| 2026-12-13 | Lucrat peste noapte (proprietarul, 00:28: „lucrezi la el până îl termini”): LanguageTool (5 corecturi), voce + QA pe două modele (10 replici refăcute: a0 „nine o'clock”, a3 „It isn't a person. It's an app.”, g1 „Twenty past nine”, b4, e9 + cele 5 de la LanguageTool), mix 8:30, 180 de desene, audit (0 erori; a0 rămâne la scara thumbnail-ului E: Maya mare în față, Dan mic în spate, intenționat; restul semnalărilor = fotografii în cadru), randare 1080p verificată, 4K, pachet complet. **Neurcat: ep. 004 se publică primul** |
