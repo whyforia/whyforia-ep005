@@ -1,0 +1,117 @@
+[
+  {
+    "id": "b9",
+    "text": "Then there's a big twenty twenty-six survey of more than two thousand Americans aged eighteen to twenty-nine.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 5.53,
+        "words_heard": 0.579,
+        "heard": "Then there's a big 2026 survey of more than 2,000 Americans aged 18 to 29.",
+        "gen_s": 4.0
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 5.93,
+        "words_heard": 0.579,
+        "heard": "Then there's a big 2026 survey of more than 2,000 Americans aged 18 to 29.",
+        "gen_s": 3.3
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 5.87,
+        "words_heard": 0.579,
+        "heard": "Then there's a big 2026 survey of more than 2,000 Americans aged 18 to 29.",
+        "gen_s": 3.3
+      }
+    ]
+  },
+  {
+    "id": "b10",
+    "text": "Nearly eight in ten of them said their desire was moderate to very high.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.53,
+        "words_heard": 0.929,
+        "heard": "Nearly eight in 10 of them said their desire was moderate to very high.",
+        "gen_s": 2.6
+      }
+    ]
+  },
+  {
+    "id": "c9c",
+    "text": "By Friday, she's too tired to be charming, and she's sat through enough dinners that ended with a split bill and nothing else.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 6.67,
+        "words_heard": 1.0,
+        "heard": "By Friday, she's too tired to be charming, and she sat through enough dinners that ended  with a split bill and nothing else.",
+        "gen_s": 3.7
+      }
+    ]
+  },
+  {
+    "id": "f4",
+    "text": "Match ran its twenty twenty-five Singles in America study with the Kinsey Institute.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 4.47,
+        "words_heard": 0.786,
+        "heard": "Match ran its 2025 singles in America study with the Kinsey Institute.",
+        "gen_s": 2.9
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 4.0,
+        "words_heard": 0.786,
+        "heard": "Match ran its 2025 Singles in America study with the Kinsey Institute.",
+        "gen_s": 2.7
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 4.6,
+        "words_heard": 0.786,
+        "heard": "MATCH ran its 2025 singles in America study with the Kinsey Institute.",
+        "gen_s": 2.9
+      }
+    ]
+  },
+  {
+    "id": "f5",
+    "text": "One in three single Gen Zee adults said they'd already had some kind of romantic interaction with an AI.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 5.67,
+        "words_heard": 0.842,
+        "heard": "1 in 3 single Gen Z adults said they'd already had some kind of romantic interaction with  an AI.",
+        "gen_s": 3.4
+      },
+      {
+        "seed": 111,
+        "ok": true,
+        "dur_s": 5.6,
+        "words_heard": 0.947,
+        "heard": "One in three single Gen Z adults said they'd already had some kind of romantic interaction with an AI.",
+        "gen_s": 3.3
+      }
+    ]
+  }
+]
