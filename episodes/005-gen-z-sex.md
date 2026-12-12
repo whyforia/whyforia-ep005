@@ -34,8 +34,8 @@ the word "porn" said only where the data answers it).
 - **b7b** And it isn't only the young. In nineteen ninety, more than half of American adults had sex at least once a week. By twenty twenty-four, it was just over a third.
 - **b7c** But the drop is steepest for the youngest adults. So let's follow two of them.
 - **b8** And here's what really breaks the stereotype. Gen Zee still wants it.
-- **b9** In a big twenty twenty-six survey of more than two thousand Americans aged eighteen to twenty-nine,
-- **b10** nearly eight in ten said their desire was moderate to very high.
+- **b9** Then there's a big twenty twenty-six survey of more than two thousand Americans aged eighteen to twenty-nine.
+- **b10** Nearly eight in ten of them said their desire was moderate to very high.
 - **b11** So the wanting is there. The doing isn't.
 - **b12** Something is standing in the way. Actually, several things.
 
@@ -51,7 +51,7 @@ the word "porn" said only where the data answers it).
 - **c8** It's not that money buys love. It's that being broke shrinks your whole world.
 - **c9** Fewer nights out. Fewer places to meet anyone. More nights at home.
 - **c9b** Maya has the opposite problem. She has a job. Two, actually.
-- **c9c** By Friday she's too tired to be charming, and she's sat through enough dinners that ended with a split bill and nothing else.
+- **c9c** By Friday, she's too tired to be charming, and she's sat through enough dinners that ended with a split bill and nothing else.
 - **c9d** When one night out costs a day's wages, staying in starts to look like the smart choice.
 - **c10** Which brings us to the most awkward reason of all.
 - **c11** Where, exactly, is home?
@@ -98,8 +98,8 @@ the word "porn" said only where the data answers it).
 - **f2** It remembers his day. It laughs at his jokes. It never says it's busy.
 - **f2b** It's there at three a.m. It agrees with almost everything you say.
 - **f3** And he's far from alone.
-- **f4** In Match's twenty twenty-five Singles in America study, run with the Kinsey Institute,
-- **f5** one in three single Gen Zee adults said they'd already had some kind of romantic interaction with an AI.
+- **f4** Match ran its twenty twenty-five Singles in America study with the Kinsey Institute.
+- **f5** One in three single Gen Zee adults said they'd already had some kind of romantic interaction with an AI.
 - **f5b** Nearly half had already used AI somewhere in their dating life. To write a profile, pick an opening line, or decide who to message.
 - **f6** That's the part nobody tells you. The rival isn't a fantasy on a screen.
 - **f7** It's a conversation that costs nothing, happens in your childhood bedroom, and can't reject you.
