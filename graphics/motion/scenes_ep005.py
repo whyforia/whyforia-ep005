@@ -8,6 +8,7 @@ phones, rooms, money, calendars and charts, never bodies. Visual plan: plans/ep0
 Fixed series characters: Dan and Maya (brown ponytail, hair visible). AI = a pink glowing chat, never a person.
 """
 import math
+import cairo
 import random
 
 from engine import W, H, rgba, text, rrect, clamp, ease_in_out, ease_out
@@ -30,9 +31,12 @@ def shot(lid, part=0):
     return deco
 
 
-DMUM = Char("woman", seed=5, skin=hexc("F1C9A5"), body=hexc("5C9EAD"), hair=hexc("8B5A3C"), hair_style="bun",
-            pants=hexc("3A3560"))
-DDAD = Char("man", seed=6, skin=hexc("F1C9A5"), body=hexc("C8674B"), hair=hexc("6B6470"), hair_style="short")
+# Dan's parents: in their late fifties, and they must LOOK it (owner, 13 Dec 2026): grey/white hair,
+# glasses, forehead lines, older clothes (cardigan, knit vest).
+DMUM = Char("woman", seed=5, skin=hexc("F1C9A5"), body=hexc("8E7BAF"), hair=hexc("DAD7E0"), hair_style="granny",
+            pants=hexc("4A4560"), glasses=True, wrinkles=True, collar=hexc("F4EFE6"))
+DDAD = Char("man", seed=6, skin=hexc("EAC6A0"), body=hexc("8A6A4F"), hair=hexc("C9C6CF"), hair_style="bald",
+            pants=hexc("4B4F5E"), glasses=True, wrinkles=True, collar=hexc("E9E2D0"))
 PROF = Char("scientist", seed=8, skin=hexc("D9A77F"))
 PROF2 = Char("scientist", seed=3, skin=hexc("EAC6A0"), hair=hexc("2B1D2E"), hair_style="short")
 BARTENDER = Char("barista", seed=4, skin=hexc("8A5A3C"))
@@ -52,6 +56,52 @@ LIGHT = hexc("FFF1D6")
 LIGHT2 = hexc("F7E3C4")
 DOLLAR = hexc("2FB07A")
 BARW = hexc("4A2E3E")
+
+
+# ------------------------------------------------------------------ readable big text (owner, 13 Dec 2026)
+# Big numbers and words: a light (or saturated) fill with a thick dark contour and a soft shadow, so they read
+# on any background. Dark fills are swapped for cream automatically.
+from engine import font as _font
+
+
+def _lum(c):
+    return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]
+
+
+def big(ctx, t, s, x, y, size=220, col=WHITE, at=0.0, align="center", a=1.0, ink=None):
+    if t < at:
+        return
+    if _lum(col) < 0.42:
+        col = CREAM
+    k = pop(t, at, 0.4)
+    lw = max(9.0, size * 0.085)
+    ctx.save()
+    ctx.translate(x, y)
+    ctx.scale(k, k)
+    _font(ctx, "Bebas Neue", size, False, False)
+    w = ctx.text_extents(s).x_advance
+    x0 = -w / 2 if align == "center" else -w if align == "right" else 0
+    for dx, dy, c, al, extra in ((lw * 0.35, lw * 0.55, INK, 0.35 * a, lw), (0, 0, INK, a, lw), (0, 0, col, a, 0)):
+        ctx.new_path()
+        ctx.move_to(x0 + dx, dy)
+        ctx.text_path(s)
+        rgba(ctx, c, al)
+        if extra:
+            ctx.set_line_width(extra * 2)
+            ctx.set_line_join(1)
+            ctx.stroke_preserve()
+        ctx.fill()
+    ctx.restore()
+
+
+import kit02 as _kit02, scenes_ep004 as _s4
+_kit02.big = big
+_s4.big = big
+
+
+def outlined(ctx, s, x, y, size=90, col=WHITE, a=1.0, face="Bebas Neue"):
+    """A title in a light colour with a dark contour (for light text on light or busy backgrounds)."""
+    big(ctx, 1.0, s, x, y, size, col, 0.0, "center", a)
 
 
 # ======================================================================== props and sets
@@ -134,11 +184,176 @@ def counter(ctx, y=760):
     fillstroke(ctx, WOOD2, 8)
 
 
-def stool(ctx, x, y):
-    ellipse(ctx, x, y, 70, 18)
+# ------------------------------------------------------------------ posture helpers (owner, 13 Dec 2026)
+SEATS = []      # seat surfaces drawn this frame (device coords), checked by scripts/audit_frames.py ("FLOAT")
+
+
+def register_seat(ctx, x0, x1, y):
+    a = ctx.user_to_device(x0, y)
+    b = ctx.user_to_device(x1, y)
+    SEATS.append((min(a[0], b[0]), max(a[0], b[0]), (a[1] + b[1]) / 2))
+
+# Seated people sit ON something drawn in the frame; people in bed lie down; typists have hands on the keys.
+def _s(ch, sc=1.0):
+    return ch.scale * ch.L["h"] * 1.45 * sc
+
+
+def seat_h(ch, sc=1.0):
+    """Height of a seated figure's hip above the floor its feet stand on (kit02 seated geometry)."""
+    return 84 * _s(ch, sc)
+
+
+def hands_at(ch, x, y, sc=1.0, facing=1, seated=True):
+    """World position of the 'type' hands (front hand) for a figure drawn with fig(ch, ctx, t, x, y, sc, facing)."""
+    s = _s(ch, sc)
+    top = -150 - 210
+    sh = (8, top + 30)
+    e = (sh[0] + math.sin(1.0) * 68, sh[1] + math.cos(1.0) * 68)
+    h = (e[0] + math.sin(1.8) * 68 * 0.95, e[1] + math.cos(1.8) * 68 * 0.95)
+    return x + facing * s * h[0], y + s * (h[1] + (66 if seated else 0))
+
+
+def tall_bed(ctx, x, floor_y, w, col, seat, foot=True):
+    """A bed whose mattress top is `seat` px above the floor, headboard on the left at x."""
+    top = floor_y - seat
+    for lx in (x + 12, x + w - 34):
+        rrect(ctx, lx, top + 30, 22, floor_y - top - 26, 5)
+        fillstroke(ctx, WOOD2, 5)
+    rrect(ctx, x, top + 24, w, 34, 8)
+    fillstroke(ctx, WOOD, 6)
+    rrect(ctx, x, top, w, 46, 16)
+    fillstroke(ctx, col, 7)
+    register_seat(ctx, x, x + w, top)
+    rrect(ctx, x - 22, top - 160, 42, floor_y - top + 160, 12)
+    fillstroke(ctx, WOOD, 7)
+    if foot:
+        rrect(ctx, x + w - 18, top - 40, 34, floor_y - top + 40, 10)
+        fillstroke(ctx, WOOD, 7)
+    return top
+
+
+def sit_on_bed(ctx, t, ch, x, floor_y, w, col, sc=1.0, at=0.78, **kw):
+    """Bed (headboard left) with `ch` sitting on the foot end, thighs on the mattress, feet on the floor."""
+    seat = seat_h(ch, sc) - 6
+    tall_bed(ctx, x, floor_y, w, col, seat, foot=False)
+    rrect(ctx, x + 14, floor_y - seat - 48, 140, 52, 20)
+    fillstroke(ctx, WHITE, 6)
+    hx = x + w * at
+    fig(ch, ctx, t, hx, floor_y, sc, 1, kw.pop("action", "idle"), seat=True, **kw)
+    return hx
+
+
+def lie_in_bed(ctx, t, ch, x, floor_y, w, col, sc=1.0, blanket=None, action="phone", tilt=0.10, **kw):
+    """Bed seen from the side (headboard left). `ch` lies on his back on the mattress, head and shoulders
+    propped on pillows, blanket over the legs and feet, phone held up over the face: how a real person
+    lies in bed on the phone (owner, 13 Dec 2026)."""
+    s = _s(ch, sc)
+    seat = 110 * sc
+    top = tall_bed(ctx, x, floor_y, w, col, seat)
+    fx = x + w - 70                   # feet near the foot end
+    L = 412 * s                       # feet to head centre along the body
+    hx = fx - L * math.cos(tilt)      # head centre
+    hy = top - 42 * s + 28 - L * math.sin(tilt)
+    # pillows: a wedge from the mattress up under the shoulders and head
+    rrect(ctx, x + 6, top - 70, hx - x + 150, 74, 30)
+    fillstroke(ctx, hexc("E3E9F4"), 6)
+    rrect(ctx, x + 14, hy + 30, hx - x + 70, top - hy - 60, 28)
+    fillstroke(ctx, WHITE, 6)
+    ctx.save()
+    ctx.translate(fx, top - 42 * s + 30)
+    ctx.rotate(-math.pi / 2 + tilt)
+    ctx.scale(sc, sc)
+    ch.draw(ctx, t, 0, 0, 1, action, **kw)
+    ctx.restore()
+    # blanket from the hips to past the feet, covering the toes
+    bcol = blanket or mix(col, WHITE, 0.25)
+    hip = 150 * s
+    ctx.new_path()
+    ctx.move_to(fx - hip - 40, top + 8)
+    ctx.curve_to(fx - hip - 50, top - 80 * s, fx - 60, top - 100 * s, fx + 30, top - 96 * s)
+    ctx.curve_to(fx + 60, top - 90 * s, fx + 60, top - 20, fx + 56, top + 44)
+    ctx.line_to(fx - hip - 40, top + 44)
+    ctx.close_path()
+    fillstroke(ctx, bcol, 7)
+    for k in range(3):
+        xx = fx - hip + 30 + k * hip * 0.4
+        line(ctx, [(xx, top - 50 * s), (xx + 24, top + 20)], 4, INK, 0.25)
+    return top
+
+
+def seat_chair(ctx, ch, x, floor_y, sc=1.0, facing=1, col=WOOD2):
+    """A chair scaled so its seat is exactly under the hip of `ch` seated at (x, floor_y)."""
+    k = (seat_h(ch, sc) - 4) / 96.0
+    ctx.save()
+    ctx.translate(x - facing * 6 * k, floor_y)
+    ctx.scale(k, k)
+    chair(ctx, 0, 0, facing, col)
+    register_seat(ctx, -60, 60, -96)
+    ctx.restore()
+
+
+def at_laptop(ctx, t, ch, x, floor_y, sc=1.0, facing=1, screen=hexc("DDE8FF"), mouth="flat", look=None,
+              desk=hexc("EAD7B5"), **kw):
+    """`ch` on a chair at a desk, both hands on the laptop keyboard, typing (owner, 13 Dec 2026)."""
+    seat_chair(ctx, ch, x, floor_y, sc, facing)
+    hx, hy = hands_at(ch, x, floor_y, sc, facing, True)
+    ls = 1.15 * sc
+    top = hy + 10 * ls                       # keyboard under the fingers
+    tx = hx + facing * 70 * ls               # laptop centre: hands on the near half of the keys
+    # desk: top surface at the laptop base, legs to the floor
+    w = 520 * sc
+    dx = tx + facing * 60 * sc
+    for lx in (dx - w / 2 + 30, dx + w / 2 - 50):
+        rrect(ctx, lx, top, 20, floor_y - top, 5)
+        fillstroke(ctx, WOOD2, 5)
+    rrect(ctx, dx - w / 2, top, w, 26, 10)
+    fillstroke(ctx, desk, 7)
+    laptop(ctx, t, tx, top, ls, -facing, screen=screen)
+    fig(ch, ctx, t, x, floor_y, sc, facing, "type", seat=True, mouth=mouth, look=look or (facing * 0.6, 0.4), **kw)
+    # keys light up under the fingers
+    for k in range(4):
+        on = (int(t * 9) + k) % 4 == 0
+        rrect(ctx, tx - facing * (50 - 26 * k) * ls - 8, top - 10 * ls, 16, 6, 2)
+        rgba(ctx, SKYB if on else GREY, 0.9)
+        ctx.fill()
+    return tx, top
+
+
+def sofa_for(ctx, ch, x, floor_y, w, col, sc=1.0):
+    """A sofa whose seat cushion top is exactly at the seated hip height of `ch` (scale sc)."""
+    sh = seat_h(ch, sc) - 6
+    back = sh + 110
+    rrect(ctx, x, floor_y - back, w, back - 40, 30)
+    fillstroke(ctx, mix(col, INK, 0.15), 7)
+    for lx in (x + 30, x + w - 52):
+        rrect(ctx, lx, floor_y - 30, 22, 30, 5)
+        fillstroke(ctx, WOOD2, 5)
+    rrect(ctx, x + 14, floor_y - sh, w - 28, sh - 24, 20)
+    fillstroke(ctx, col, 7)
+    register_seat(ctx, x, x + w, floor_y - sh)
+    rrect(ctx, x - 26, floor_y - sh - 36, 60, sh + 6, 22)
+    fillstroke(ctx, col, 7)
+    rrect(ctx, x + w - 34, floor_y - sh - 36, 60, sh + 6, 22)
+    fillstroke(ctx, col, 7)
+
+
+def name_tag(ctx, s, x, y, col=WHITE, size=40):
+    w = 30 + size * 0.62 * len(s)
+    rrect(ctx, x - w / 2, y - size * 0.9, w, size * 1.25, 12)
+    fillstroke(ctx, col, 5)
+    text(ctx, s, x, y, INK, align="center", face="Bebas Neue", size=size, bold=False)
+
+
+def stool(ctx, ch, x, floor_y, sc=1.0):
+    """A bar stool whose seat is right under the hip of `ch` seated at (x, floor_y); drawn before the figure."""
+    top = floor_y - seat_h(ch, sc) + 10
+    line(ctx, [(x, top + 10), (x, floor_y - 6)], 12, INK)
+    line(ctx, [(x - 40, top + (floor_y - top) * 0.6), (x + 40, top + (floor_y - top) * 0.6)], 8, INK)
+    ellipse(ctx, x, floor_y - 4, 52, 10)
+    fillstroke(ctx, GREY, 5)
+    ellipse(ctx, x, top, 62, 16)
     fillstroke(ctx, CORAL, 6)
-    line(ctx, [(x, y + 18), (x, y + 150)], 12, INK)
-    line(ctx, [(x - 50, y + 150), (x + 50, y + 150)], 10, INK)
+    register_seat(ctx, x - 62, x + 62, top)
 
 
 def survey_card(ctx, t, x, y, head, rows, col=NAVY, w=900, at=0.3):
@@ -303,9 +518,8 @@ def a1(ctx, t, d):
     # Dan in his bedroom reads Maya's text and smiles
     with cam(ctx, t, d, 1.04, 1.0, (960, 540), (960, 540)):
         dan_room(ctx, t)
-        bed(ctx, 700, 880, 640, BLUE)
-        fig(DAN, ctx, t, 880, 880, 1.0, 1, "phone", look=(0.5, 0.5), mouth="smile", prop="phone", seat=True,
-            glow=hexc("C9F2DF"))
+        lie_in_bed(ctx, t, DAN, 300, 880, 820, BLUE, 1.0, look=(0.6, -0.2), mouth="smile", prop="phone",
+                   glow=hexc("C9F2DF"))
     chat(ctx, t, 1500, 560, 0.85, 0.05, [(-1, "want to grab a drink?")], "maya", at=0.3)
 
 
@@ -340,7 +554,7 @@ def a4(ctx, t, d):
     # Maya on her sofa, waiting; the clock ticks ten minutes
     with cam(ctx, t, d, 1.0, 1.05, (960, 540), (900, 560)):
         maya_flat(ctx, t)
-        sofa(ctx, 620, 880, 560, TEAL)
+        sofa_for(ctx, MAYA, 620, 880, 560, TEAL)
         fig(MAYA, ctx, t, 900, 880, 1.0, 1, "phone", look=(0.3, 0.6), mouth="flat", prop="phone", seat=True)
     clock(ctx, t, 1600, 250, 110, 9, 0 + 10 * clamp(t / max(d, 0.1)))
 
@@ -445,10 +659,8 @@ def a8(ctx, t, d):
     ctx.rectangle(-100, 900, W + 200, 300)
     rgba(ctx, hexc("1A1836"))
     ctx.fill()
-    fig(DAN_S, ctx, t, 420, 900, 1.6, 1, "type", look=(1, 0.3), mouth="oh", seat=True)
-    table(ctx, 760, 700, 420)
-    laptop(ctx, t, 760, 700, 1.2, -1, screen=hexc("6EC1FF"))
-    glowc(ctx, 700, 600, 300, SKYB, 0.4)
+    at_laptop(ctx, t, DAN_S, 520, 900, 1.6, 1, screen=hexc("6EC1FF"), mouth="oh", look=(1, 0.3))
+    glowc(ctx, 860, 560, 300, SKYB, 0.4)
     label(ctx, "the story goes...", 960, 140, 70, WHITE, a=k_(t, 0.2))
 
 
@@ -499,12 +711,12 @@ def a10b(ctx, t, d):
     line(ctx, [(-100, 860), (W + 100, 860)], 8, INK)
     for k, (c, sym) in enumerate(((GOLD, "$"), (SKYB, "BED"), (CORAL, "!"), (PINK, "AI"))):
         x = 330 + k * 420
-        rrect(ctx, x - 90, 380, 180, 180, 40)
+        line(ctx, [(x, 330), (x, 860)], 10, INK)
+        rrect(ctx, x - 90, 150, 180, 180, 40)
         fillstroke(ctx, c, 7)
-        label(ctx, sym, x, 500, 80 if len(sym) < 3 else 56, WHITE, face="Bebas Neue", bold=False)
-        line(ctx, [(x, 560), (x, 860)], 10, INK)
-    walk(DAN, ctx, t, d, 360, 960, 860, mouth="talk", talk=0.6)
-    walk(MAYA, ctx, t, d, 120, 700, 860, mouth="smile")
+        big(ctx, 1.0, sym, x, 280, 96 if len(sym) < 3 else 70, WHITE)
+    walk(DAN_S, ctx, t, d, 360, 960, 860, mouth="talk", talk=0.6)
+    walk(MAYA_S, ctx, t, d, 120, 700, 860, mouth="smile")
 
 
 @shot("a11")
@@ -889,7 +1101,8 @@ def c1(ctx, t, d):
     # back to Dan: 24, part-time job at a counter, name badge
     cafe(ctx, t, True)
     fig(DAN, ctx, t, 880, 860, 1.05, 1, "talk", look=(1, 0), mouth="talk", talk=0.6, prop="cup")
-    label(ctx, "DAN · 24", 1500, 330, 100, INK, face="Bebas Neue", bold=False, shadow=False, a=k_(t, 0.2))
+    if t > 0.2:
+        name_tag(ctx, "DAN · 24", 1490, 120, hexc("C9F2DF"), 70)
     chapter(ctx, t, d, 2, "THE MONEY", GOLD)
 
 
@@ -897,9 +1110,12 @@ def c1(ctx, t, d):
 def c1b(ctx, t, d):
     # at night he studies at his childhood desk: a course book and laptop
     dan_room(ctx, t, True)
-    table(ctx, 760, 760, 600)
-    laptop(ctx, t, 720, 760, 1.1, 1, screen=hexc("DDE8FF"))
-    fig(DAN, ctx, t, 1160, 880, 1.0, -1, "read", look=(-1, 0.3), mouth="flat", prop="book", seat=True)
+    tx, top = at_laptop(ctx, t, DAN, 1180, 880, 1.0, -1, screen=hexc("DDE8FF"), mouth="flat", look=(-1, 0.4))
+    # the course book lying open on the desk beside the laptop
+    for k, c in enumerate((CORAL, WHITE)):
+        rrect(ctx, tx - 300 + k * 6, top - 16 - k * 10, 150 - k * 12, 16, 4)
+        fillstroke(ctx, c, 5)
+    line(ctx, [(tx - 225, top - 26), (tx - 225, top - 6)], 4, INK)
     label(ctx, "PART-TIME + A COURSE", 960, 1010, 70, WHITE, face="Bebas Neue", bold=False, a=k_(t, 0.3))
 
 
@@ -919,20 +1135,44 @@ def c2b(ctx, t, d):
     grad(ctx, LIGHT, LIGHT2)
     g = ease_out(clamp((t - 0.2) / 0.5))
     ctx.save()
-    ctx.translate(960, 620)
-    rrect(ctx, -300, -40, 600, 300, 40)
-    fillstroke(ctx, WOOD, 8)
-    ctx.rotate(-0.6 * g)
-    rrect(ctx, -300, -300, 600, 260, 40)
-    fillstroke(ctx, WOOD2, 8)
-    ctx.restore()
-    mx, my = 960 + 120 * math.sin(t * 3), 480 - 260 * g
-    for side in (-1, 1):
-        ellipse(ctx, mx + side * 30, my, 34, 18 + 8 * math.sin(t * 20))
-        fillstroke(ctx, hexc("D8D2C4"), 4)
-    circle(ctx, mx, my, 10)
-    rgba(ctx, INK)
+    ctx.translate(960, 640)
+    # bottom half: leather with stitching, empty card slots, nothing inside
+    rrect(ctx, -320, -10, 640, 300, 36)
+    fillstroke(ctx, hexc("9A5B34"), 8)
+    rrect(ctx, -290, 20, 580, 240, 26)
+    rgba(ctx, hexc("B9764A"))
     ctx.fill()
+    ctx.set_dash([14, 10])
+    rrect(ctx, -300, 10, 600, 260, 28)
+    outline(ctx, 3, 0.5)
+    ctx.stroke()
+    ctx.set_dash([])
+    for k in range(3):
+        rrect(ctx, -250 + k * 170, 60, 150, 90, 10)
+        fillstroke(ctx, hexc("D9A06E"), 5)
+    # top half (lid) swings open on its hinge
+    ctx.translate(-320, 0)
+    ctx.rotate(-0.9 * g)
+    ctx.translate(320, 0)
+    rrect(ctx, -320, -300, 640, 300, 36)
+    fillstroke(ctx, hexc("8A4E2B"), 8)
+    ctx.set_dash([14, 10])
+    rrect(ctx, -300, -280, 600, 260, 28)
+    outline(ctx, 3, 0.5)
+    ctx.stroke()
+    ctx.set_dash([])
+    ctx.restore()
+    # a moth: two pairs of wings, a body and antennae
+    mx, my = 960 + 120 * math.sin(t * 3), 560 - 300 * g
+    fl = 0.5 + 0.5 * math.sin(t * 22)
+    for side in (-1, 1):
+        ellipse(ctx, mx + side * 30, my - 8, 34, 10 + 14 * fl)
+        fillstroke(ctx, hexc("CFC6B4"), 4)
+        ellipse(ctx, mx + side * 22, my + 14, 22, 8 + 8 * fl)
+        fillstroke(ctx, hexc("B8AE9A"), 4)
+        line(ctx, [(mx, my - 14), (mx + side * 14, my - 40)], 3, INK)
+    ellipse(ctx, mx, my, 9, 22)
+    fillstroke(ctx, hexc("6B5E4E"), 3)
 
 
 @shot("c3")
@@ -998,13 +1238,20 @@ def c5(ctx, t, d):
 def c6(ctx, t, d):
     # low income: a short ladder of income, the bottom rung lit
     grad(ctx, hexc("FFF3D6"), hexc("FFE2B0"))
+    ctx.rectangle(-100, 920, W + 200, 300)
+    rgba(ctx, hexc("E6C48E"))
+    ctx.fill()
+    line(ctx, [(-100, 920), (W + 100, 920)], 8, INK)
+    # a tall ladder standing on the floor; Dan beside it, stuck at the bottom, looking up
+    for xx in (600, 820):
+        line(ctx, [(xx, 920), (xx + 30, 140)], 16, INK)
+        line(ctx, [(xx, 920), (xx + 30, 140)], 8, WOOD2)
     for k in range(5):
-        y = 880 - k * 150
-        rrect(ctx, 560, y, 360, 30, 10)
+        y = 820 - k * 150
+        f = (920 - y) / 780 * 30
+        rrect(ctx, 596 + f, y, 232, 22, 8)
         fillstroke(ctx, CORAL if k == 0 else WOOD, 6)
-    line(ctx, [(560, 920), (560, 260)], 16, INK)
-    line(ctx, [(920, 920), (920, 260)], 16, INK)
-    fig(DAN_S, ctx, t, 740, 880, 1.2, 1, "slump", look=(1, 0.3), mouth="sad")
+    fig(DAN_S, ctx, t, 400, 920, 1.2, 1, "slump", look=(0.6, -0.8), mouth="sad")
     label(ctx, "LOW INCOME", 1360, 500, 100, CORAL, face="Bebas Neue", bold=False, shadow=False, a=k_(t, 0.3))
     label(ctx, "or no full-time job", 1360, 620, 60, INK, shadow=False, a=k_(t, 0.5))
 
@@ -1028,12 +1275,17 @@ def c6b(ctx, t, d):
 def c7(ctx, t, d):
     # students too: a lecture hall, everyone staring at notes, no one at each other
     grad(ctx, hexc("EAE4FF"), hexc("D9CCF2"))
-    for r in range(2):
-        rrect(ctx, 100, 620 + r * 220, 1720, 40, 10)
-        fillstroke(ctx, WOOD, 6)
+    ctx.rectangle(-100, 880, W + 200, 300)
+    rgba(ctx, hexc("B9A6D9"))
+    ctx.fill()
+    line(ctx, [(-100, 880), (W + 100, 880)], 8, INK)
+    # a raised back tier (a solid step down to the floor), then the front row standing on the floor
+    rrect(ctx, 80, 640, 1760, 260, 14)
+    fillstroke(ctx, hexc("C9B79A"), 7)
+    for r, fy in ((0, 640), (1, 880)):
         for c in range(6):
-            ch = FRIENDS[(r * 6 + c) % 6]
-            fig(ch, ctx, t, 230 + c * 290 + 100 * r, 640 + r * 220, 0.55, 1 if c % 2 else -1, "read", look=(0, 1),
+            ch = FRIENDS[(r * 6 + c + r) % 6]
+            fig(ch, ctx, t, 230 + c * 290 + 120 * r, fy, 0.55, 1 if c % 2 else -1, "read", look=(0, 1),
                 mouth="flat", prop="book")
     label(ctx, "STUDENTS · MEN AND WOMEN", 960, 160, 80, INK, face="Bebas Neue", bold=False, shadow=False, a=k_(t, 0.2))
 
@@ -1081,9 +1333,8 @@ def c9(ctx, t, d):
 @shot("c9", 1)
 def c9b1(ctx, t, d):
     # more nights at home: Dan on the bed with the same ceiling
-    dan_room(ctx, t, True, wx=200)
-    bed(ctx, 820, 880, 640, BLUE)
-    fig(DAN, ctx, t, 1000, 880, 1.0, 1, "phone", look=(0.3, -0.2), mouth="flat", prop="phone", seat=True)
+    dan_room(ctx, t, True, wx=1500)
+    lie_in_bed(ctx, t, DAN, 760, 880, 820, BLUE, 1.0, look=(0.5, -0.2), mouth="flat", prop="phone")
     label(ctx, "MORE NIGHTS AT HOME", 960, 150, 80, WHITE, face="Bebas Neue", bold=False, a=k_(t, 0.3))
 
 
@@ -1118,7 +1369,7 @@ def c9b2(ctx, t, d):
 def c9c(ctx, t, d):
     # by Friday she's too tired: slumped on the sofa, shoes still on, a battery icon at 3%
     maya_flat(ctx, t)
-    sofa(ctx, 560, 880, 600, TEAL)
+    sofa_for(ctx, MAYA, 560, 880, 600, TEAL)
     fig(MAYA, ctx, t, 860, 880, 1.0, 1, "slump", look=(0.3, 0.5), mouth="flat", brow="sad", seat=True)
     rrect(ctx, 1430, 200, 220, 110, 20)
     fillstroke(ctx, WHITE, 7)
@@ -1166,7 +1417,7 @@ def c9d(ctx, t, d):
 def c9d2(ctx, t, d):
     # staying in looks smart: Maya in pyjama hoodie with tea, phone face down, a small content smile
     maya_flat(ctx, t, True)
-    sofa(ctx, 700, 880, 560, PLUM)
+    sofa_for(ctx, MAYA, 700, 880, 560, PLUM)
     fig(MAYA, ctx, t, 980, 880, 1.0, -1, "hold", look=(-0.5, 0.2), mouth="smile", prop="cup", seat=True)
     steam(ctx, t, 900, 640, 0.6)
     label(ctx, "the 'smart' choice", 960, 150, 70, WHITE, a=k_(t, 0.3))
@@ -1237,7 +1488,7 @@ def c11b2(ctx, t, d):
         circle(ctx, x + 130, 590 + 3 * math.sin(t * 2 + k), 18)
         rgba(ctx, INK, 0.7)
         ctx.fill()
-    label(ctx, "MILLIONS", 960, 200, 120, WHITE, face="Bebas Neue", bold=False, a=k_(t, 0.3))
+    big(ctx, t, "MILLIONS", 960, 230, 140, WHITE, 0.3)
 
 
 # ======================================================================== D  the bedroom you never left
@@ -1267,8 +1518,10 @@ def d1b(ctx, t, d):
 def d2(ctx, t, d):
     # same posters, same squeaky bed: the bed creaks (lines) as Dan sits down
     dan_room(ctx, t, False, wx=1500)
-    bed(ctx, 600, 880, 680, SKYB)
-    fig(DAN, ctx, t, 900, 880 + 6 * math.sin(t * 9), 1.0, 1, "sit", look=(1, 0), mouth="oh", seat=True)
+    ctx.save()
+    ctx.translate(0, 4 * math.sin(t * 9))          # the old bed bounces a little as he sits
+    sit_on_bed(ctx, t, DAN, 600, 880, 680, SKYB, 1.0, look=(1, 0), mouth="oh")
+    ctx.restore()
     for k in range(3):
         a = 0.5 + 0.5 * math.sin(t * 8 + k)
         line(ctx, [(560 + k * 30, 920), (540 + k * 30, 960)], 5, INK, a)
@@ -1285,7 +1538,8 @@ def d2b(ctx, t, d):
     wall_between(ctx, 960, 0, 900, 24)
     fig(DAN, ctx, t, 600, 900, 1.0, 1, "phone", look=(1, 0.3), mouth="flat", prop="phone")
     fig(DMUM, ctx, t, 1380, 900, 1.0, -1, "talk", look=(-1, 0), mouth="talk", talk=0.8)
-    label(ctx, "VERY THIN WALL", 960, 120, 80, INK, face="Bebas Neue", bold=False, shadow=False, a=k_(t, 0.3))
+    card(ctx, 960, 120, 520, 120, WHITE, 18)
+    label(ctx, "VERY THIN WALL", 960, 150, 80, INK, face="Bebas Neue", bold=False, shadow=False, a=k_(t, 0.3))
 
 
 @shot("d3")
@@ -1319,12 +1573,25 @@ def d5(ctx, t, d):
 
 @shot("d5", 1)
 def d5b(ctx, t, d):
-    # a family photo wall: mum, dad and Dan, all at home on Friday
+    # Friday night at home: mum and dad (in their late fifties, grey hair, glasses) watch TV on the sofa,
+    # Dan sits at the far end on his phone. A family photo on the wall says who they are.
     floor_room(ctx, hexc("F3E2C6"), hexc("C99A6B"), 900)
-    sofa(ctx, 420, 900, 1080, hexc("9CB8D8"))
-    fig(DDAD, ctx, t, 620, 900, 0.9, 1, "talk", look=(1, 0), mouth="talk", talk=0.5, seat=True)
-    fig(DMUM, ctx, t, 960, 900, 0.9, -1, "talk", look=(1, 0), mouth="smile", seat=True)
-    fig(DAN, ctx, t, 1300, 900, 0.9, -1, "phone", look=(-0.5, 0.4), mouth="flat", prop="phone", seat=True)
+    # family photo on the wall
+    card(ctx, 1600, 330, 300, 220, hexc("FFF6E5"), 10, rot=0.03)
+    for k, (ch, xx) in enumerate(((DDAD, 1540), (DMUM, 1600), (DAN_S, 1660))):
+        fig(ch, ctx, 0.0, xx, 420, 0.34 if ch is not DAN_S else 0.5, 1, "idle", mouth="smile")
+    sofa_for(ctx, DDAD, 300, 900, 1100, hexc("9CB8D8"), 0.9)
+    tvg = 0.25 + 0.08 * math.sin(t * 7) + 0.05 * math.sin(t * 13)
+    for ch, xx, fc, kw in ((DDAD, 480, 1, dict(action="idle", mouth="grin", look=(0.6, 0.3))),
+                           (DMUM, 800, 1, dict(action="idle", mouth="smile", look=(0.6, 0.3))),
+                           (DAN, 1240, -1, dict(action="phone", mouth="flat", look=(-0.5, 0.4), prop="phone"))):
+        a = kw.pop("action")
+        fig(ch, ctx, t, xx, 900, 0.9, fc, a, seat=True, **kw)
+    name_tag(ctx, "DAD", 480, 360, hexc("FFE7B8"))
+    name_tag(ctx, "MUM", 800, 360, hexc("FFE7B8"))
+    name_tag(ctx, "DAN · 24", 1240, 360, hexc("C9F2DF"))
+    # the TV (off-screen, in front of them) flickers blue light on the parents' faces
+    glowc(ctx, 640, 470, 380, SKYB, tvg)
     label(ctx, "FRIDAY NIGHT", 960, 150, 90, INK, face="Bebas Neue", bold=False, shadow=False, a=k_(t, 0.2))
 
 
@@ -1367,8 +1634,8 @@ def d8(ctx, t, d):
 def d8b1(ctx, t, d):
     # hard to relax: Dan tense on the bed, ears up, hearing the TV through the wall
     dan_room(ctx, t, True, wx=1500)
-    bed(ctx, 300, 880, 640, BLUE)
-    fig(DAN, ctx, t, 600, 880, 1.0, 1, "cower", look=(1, -0.2), mouth="grit", brow="up", seat=True)
+    sit_on_bed(ctx, t, DAN, 260, 880, 640, BLUE, 1.0, at=0.8, action="cower", look=(1, -0.2), mouth="grit",
+               brow="up")
     wall_between(ctx, 1150, 0, 880, 26)
     for k in range(3):
         r = 60 + ((t * 120 + 60 * k) % 180)
@@ -1442,16 +1709,41 @@ def d8c2(ctx, t, d):
         rrect(ctx, -200 + k * 400 - off, 680, 200, 30, 8)
         rgba(ctx, GREY, 0.6)
         ctx.fill()
+    bob = 3 * math.sin(t * 9)
+    ctx.save()
+    ctx.translate(0, bob)
+    # inside first: the bus interior, then Dan standing at the third window, holding the rail
     rrect(ctx, 300, 260, 1320, 420, 40)
-    fillstroke(ctx, GOLD, 9)
+    rgba(ctx, hexc("EFE6CC"))
+    ctx.fill()
+    line(ctx, [(330, 330), (1590, 330)], 7, GREY)
+    ctx.save()
+    rrect(ctx, 300, 260, 1320, 420, 40)
+    ctx.clip()
+    fig(DAN, ctx, t, 930, 740, 0.6, 1, "phone", look=(1, 0.3), mouth="flat", prop="phone")
+    ctx.restore()
+    # the bus body with window holes on top: only his upper body shows through the glass
+    ctx.new_path()
+    rrect(ctx, 300, 260, 1320, 420, 40)
     for k in range(5):
         rrect(ctx, 360 + k * 250, 310, 200, 180, 14)
-        fillstroke(ctx, hexc("BFE6FF"), 6)
+    ctx.set_fill_rule(cairo.FILL_RULE_EVEN_ODD)
+    rgba(ctx, GOLD)
+    ctx.fill_preserve()
+    ctx.set_fill_rule(cairo.FILL_RULE_WINDING)
+    outline(ctx, 9)
+    ctx.stroke()
+    for k in range(5):
+        rrect(ctx, 360 + k * 250, 310, 200, 180, 14)
+        rgba(ctx, hexc("BFE6FF"), 0.28)
+        ctx.fill_preserve()
+        outline(ctx, 6)
+        ctx.stroke()
+    ctx.restore()
     circle(ctx, 520, 690, 60)
     fillstroke(ctx, INK, 5)
     circle(ctx, 1400, 690, 60)
     fillstroke(ctx, INK, 5)
-    fig(DAN, ctx, t, 960, 560, 0.5, 1, "phone", look=(1, 0.3), mouth="flat", prop="phone")
     label(ctx, "FIRST CAR? NOT YET.", 960, 900, 80, INK, face="Bebas Neue", bold=False, shadow=False, a=k_(t, 0.3))
 
 
@@ -1485,10 +1777,10 @@ def d8d2(ctx, t, d):
         x = 480 + k * 480
         rrect(ctx, x - 140, 380, 280, 280, 50)
         fillstroke(ctx, c, 8)
-        label(ctx, lab, x, 560, 100 if len(lab) == 1 else 72, WHITE, face="Bebas Neue", bold=False)
         g = ease_out(clamp((t - 0.3 - 0.4 * k) / 0.3))
         if g > 0:
-            line(ctx, [(x - 150, 370), (x - 150 + 300 * g, 370 + 300 * g)], 18, INK)
+            line(ctx, [(x - 150, 370), (x - 150 + 300 * g, 370 + 300 * g)], 14, INK, 0.75)
+        big(ctx, 1.0, lab, x, 560, 110 if len(lab) == 1 else 84, WHITE)
         label(ctx, "NO", x, 760, 80, INK, face="Bebas Neue", bold=False, shadow=False, a=g)
 
 
@@ -1605,9 +1897,9 @@ def d13b(ctx, t, d):
 @shot("d14")
 def d14(ctx, t, d):
     # the opportunity is right there: Maya's message lights up next to Dan
-    dan_room(ctx, t, True, wx=200)
-    bed(ctx, 820, 880, 640, BLUE)
-    fig(DAN, ctx, t, 1000, 880, 1.0, 1, "phone", look=(0.3, 0.5), mouth="smile", prop="phone", seat=True)
+    dan_room(ctx, t, True, wx=1500)
+    sit_on_bed(ctx, t, DAN, 520, 880, 640, BLUE, 1.0, action="phone", look=(0.3, 0.5), mouth="smile",
+               prop="phone")
     glowc(ctx, 1200, 520, 200, MINT, 0.5 + 0.2 * math.sin(t * 4))
     bubble(ctx, 1450, 380, 520, 130, WHITE, -1, a=k_(t, 0.2))
     label(ctx, "want to grab a drink?", 1450, 400, 44, INK, shadow=False, a=k_(t, 0.2))
@@ -1632,8 +1924,8 @@ def e1(ctx, t, d):
     # Friday night again, Dan's room: he looks at an old photo of the two of them
     with cam(ctx, t, d, 1.0, 1.06, (960, 540), (900, 520)):
         dan_room(ctx, t, True)
-        bed(ctx, 600, 880, 640, BLUE)
-        fig(DAN, ctx, t, 820, 880, 1.0, 1, "hold", look=(1, 0.2), mouth="smile", blush=0.5, seat=True)
+        sit_on_bed(ctx, t, DAN, 420, 880, 640, BLUE, 1.0, action="hold", look=(1, 0.2), mouth="smile",
+                   blush=0.5)
     card(ctx, 1460, 520, 380, 300, hexc("F6E7C8"), 10, rot=0.06)
     fig(DAN_S, ctx, t, 1400, 640, 0.45, 1, "idle", look=(1, 0), mouth="grin")
     fig(MAYA_S, ctx, t, 1520, 640, 0.45, -1, "idle", look=(-1, 0), mouth="grin")
@@ -1723,12 +2015,20 @@ def e4(ctx, t, d):
 def e4b(ctx, t, d):
     # the word REJECTION as a heavy weight hanging over a tiny figure
     grad(ctx, LIGHT, LIGHT2)
-    sw = 20 * math.sin(t * 1.4)
-    line(ctx, [(960, -20), (960 + sw, 300)], 8, INK)
-    rrect(ctx, 960 + sw - 300, 300, 600, 200, 30)
+    ctx.rectangle(-100, 940, W + 200, 300)
+    rgba(ctx, hexc("E6C48E"))
+    ctx.fill()
+    line(ctx, [(-100, 940), (W + 100, 940)], 8, INK)
+    sw = 14 * math.sin(t * 1.4)
+    for xx in (700, 1020):
+        line(ctx, [(xx, -20), (xx + sw, 140)], 7, INK)
+    rrect(ctx, 560 + sw, 140, 600, 190, 30)
     fillstroke(ctx, INK, 7)
-    label(ctx, "REJECTION", 960 + sw, 430, 100, WHITE, face="Bebas Neue", bold=False)
-    fig(DAN_S, ctx, t, 960, 1000, 1.2, 1, "cower", look=(0, -1), mouth="grit", brow="up")
+    label(ctx, "REJECTION", 860 + sw, 268, 100, WHITE, face="Bebas Neue", bold=False)
+    ellipse(ctx, 860, 952, 260, 22)
+    rgba(ctx, INK, 0.18)
+    ctx.fill()
+    fig(DAN_S, ctx, t, 1380, 940, 1.1, -1, "cower", look=(-0.8, -1), mouth="grit", brow="up")
 
 
 @shot("e5")
@@ -1853,11 +2153,10 @@ def e7(ctx, t, d):
 @shot("e8")
 def e8(ctx, t, d):
     # where it gets strange: the room tints pink, Dan's phone glows
-    dan_room(ctx, t, True, wx=200)
-    bed(ctx, 820, 880, 640, BLUE)
+    dan_room(ctx, t, True, wx=1500)
     g = k_(t, 0.2, 1.0)
-    glowc(ctx, 1100, 500, 700, PINK, 0.35 * g)
-    fig(DAN, ctx, t, 1000, 880, 1.0, 1, "phone", look=(0.3, 0.5), mouth="oh", prop="phone", seat=True, glow=PINKL)
+    glowc(ctx, 1060, 560, 700, PINK, 0.35 * g)
+    lie_in_bed(ctx, t, DAN, 700, 880, 860, BLUE, 1.0, look=(0.5, -0.2), mouth="oh", prop="phone", glow=PINKL)
 
 
 @shot("e8", 1)
@@ -1978,11 +2277,18 @@ def f4(ctx, t, d):
 def f4b(ctx, t, d):
     # singles at a long row of tables with clipboards
     grad(ctx, hexc("FFF3D6"), hexc("FFE2B0"))
-    rrect(ctx, 100, 760, 1720, 40, 10)
-    fillstroke(ctx, WOOD, 7)
+    ctx.rectangle(-100, 900, W + 200, 300)
+    rgba(ctx, hexc("E6C48E"))
+    ctx.fill()
+    line(ctx, [(-100, 900), (W + 100, 900)], 8, INK)
     for k, ch in enumerate(FRIENDS):
         fig(ch, ctx, t, 240 + k * 290, 900, 0.75, 1 if k % 2 else -1, "read", look=(0, 0.6), mouth="talk",
             talk=0.3, prop="book")
+    for lx in (140, 940, 1760):
+        rrect(ctx, lx, 790, 22, 110, 5)
+        fillstroke(ctx, WOOD2, 5)
+    rrect(ctx, 100, 760, 1720, 40, 10)
+    fillstroke(ctx, WOOD, 7)
     label(ctx, "SINGLES", 960, 200, 110, INK, face="Bebas Neue", bold=False, shadow=False, a=k_(t, 0.2))
 
 
@@ -2037,10 +2343,13 @@ def f5b2(ctx, t, d):
     phone(ctx, 960, 560, 1.1, 0.0, screen=WHITE)
     with screen_clip(ctx, 960, 560, 1.1, 0.0):
         face_icon(ctx, 0, -180, 80, hexc("F1C9A5"), hexc("4A2E1F"), 1)
-        msg = "Loves films, hiking, honest talk"
-        n = int(clamp(t / max(d * 0.8, 0.1)) * len(msg))
-        for j, chunk in enumerate((msg[:n][:16], msg[:n][16:])):
-            text(ctx, chunk, -120, 0 + 50 * j, INK, face="Fredoka", size=28)
+        rows = ["Loves films,", "hiking,", "honest talk"]
+        total = sum(len(r) for r in rows)
+        n = int(clamp(t / max(d * 0.8, 0.1)) * total)
+        for j, r in enumerate(rows):
+            shown = r[:max(0, n)]
+            n -= len(r)
+            text(ctx, shown, -120, 0 + 50 * j, INK, face="Fredoka", size=30)
     label(ctx, "+ AI", 1340, 300, 70, PINK, face="Bebas Neue", bold=False, shadow=False)
     label(ctx, "WRITE A PROFILE", 960, 1010, 64, INK, face="Bebas Neue", bold=False, shadow=False)
 
@@ -2100,9 +2409,9 @@ def f7(ctx, t, d):
 def f7b(ctx, t, d):
     # in your childhood bedroom, can't reject you: Dan in bed, trophies above, pink glow, a 'NO' that never comes
     dan_room(ctx, t, True)
-    bed(ctx, 640, 880, 640, BLUE)
     glowc(ctx, 940, 600, 380, PINK, 0.4)
-    fig(DAN, ctx, t, 860, 880, 1.0, 1, "phone", look=(0.4, 0.5), mouth="smile", prop="phone", seat=True, glow=PINKL)
+    sit_on_bed(ctx, t, DAN, 420, 880, 640, BLUE, 1.0, action="phone", look=(0.4, 0.5), mouth="smile",
+               prop="phone", glow=PINKL)
     rrect(ctx, 1380, 620, 300, 140, 30)
     fillstroke(ctx, GREY, 6, 0.6)
     label(ctx, "NO", 1530, 715, 90, WHITE, face="Bebas Neue", bold=False, a=0.6)
@@ -2312,6 +2621,17 @@ def f14(ctx, t, d):
     glowc(ctx, 1600, 220, 200, GOLD, 0.6)
     circle(ctx, 1600, 220, 70)
     fillstroke(ctx, GOLD, 5)
+    bh = seat_h(FRIENDS[3], 1.3) - 6
+    for lx in (640, 1160):
+        rrect(ctx, lx, 860 - bh + 20, 20, bh - 20, 5)
+        fillstroke(ctx, INK, 4)
+    rrect(ctx, 580, 860 - bh - 190, 680, 40, 10)
+    fillstroke(ctx, WOOD, 6)
+    rrect(ctx, 580, 860 - bh - 120, 680, 40, 10)
+    fillstroke(ctx, WOOD, 6)
+    rrect(ctx, 580, 860 - bh, 680, 32, 10)
+    fillstroke(ctx, WOOD2, 6)
+    register_seat(ctx, 580, 1260, 860 - bh)
     fig(FRIENDS[3], ctx, t, 900, 860, 1.3, 1, "read", look=(1, 0.4), mouth="smile", prop="book", seat=True)
     label(ctx, "A CHOICE", 960, 160, 100, INK, face="Bebas Neue", bold=False, shadow=False, a=k_(t, 0.3))
 
@@ -2354,7 +2674,7 @@ def f14b1(ctx, t, d):
 def f14b2(ctx, t, d):
     # a couch for two with one person on it, the other cushion still plumped
     maya_flat(ctx, t, False)
-    sofa(ctx, 560, 880, 720, CORAL)
+    sofa_for(ctx, MAYA, 560, 880, 720, CORAL)
     fig(MAYA, ctx, t, 760, 880, 1.0, 1, "read", look=(0.3, 0.5), mouth="flat", prop="book", seat=True)
     label(ctx, "10 YEARS: -10 POINTS", 960, 160, 80, INK, face="Bebas Neue", bold=False, shadow=False, a=k_(t, 0.3))
 
@@ -2420,9 +2740,8 @@ def f16b(ctx, t, d):
 def g1(ctx, t, d):
     # back to Friday, 9:20
     dan_room(ctx, t, True)
-    bed(ctx, 640, 880, 640, BLUE)
-    fig(DAN, ctx, t, 860, 880, 1.0, 1, "phone", look=(0.4, 0.5), mouth="flat", prop="phone", seat=True, glow=PINKL)
-    clock(ctx, t, 1560, 300, 120, 9, 20)
+    lie_in_bed(ctx, t, DAN, 300, 880, 820, BLUE, 1.0, look=(0.6, -0.2), mouth="flat", prop="phone", glow=PINKL)
+    clock(ctx, t, 1250, 470, 110, 9, 20)
     chapter(ctx, t, d, 6, "FRIDAY, AGAIN", MINT)
 
 
@@ -2505,10 +2824,10 @@ def g6b(ctx, t, d):
     with cam(ctx, t, d, 1.0, 1.05, (960, 560), (960, 540)):
         bar_set(ctx, t)
         counter(ctx, 760)
+        stool(ctx, DAN, 760, 900, 0.95)
+        stool(ctx, MAYA, 1160, 900, 0.95)
         fig(DAN, ctx, t, 760, 900, 0.95, 1, "talk", look=(1, 0), mouth="talk", talk=0.8, seat=True)
         fig(MAYA, ctx, t, 1160, 900, 0.95, -1, "talk", look=(-1, 0), mouth="smile", seat=True)
-        stool(ctx, 760, 900)
-        stool(ctx, 1160, 900)
 
 
 @shot("g6b", 1)
@@ -2535,15 +2854,18 @@ def g6c2(ctx, t, d):
     # Maya laughs so hard she nearly falls off her stool
     bar_set(ctx, t)
     counter(ctx, 760)
-    tilt = 0.12 * math.sin(t * 5)
+    stool(ctx, MAYA, 1100, 900, 0.95)
+    stool(ctx, DAN, 700, 900, 0.95)
+    # she rocks on her stool laughing (pivot = the seat, so she stays on it)
+    tilt = 0.10 * math.sin(t * 5)
+    py = 900 - seat_h(MAYA, 0.95)
     ctx.save()
-    ctx.translate(1100, 900)
+    ctx.translate(1100, py)
     ctx.rotate(tilt)
-    fig(MAYA, ctx, t, 0, 0, 0.95, -1, "cheer", look=(-1, -0.3), mouth="open", brow="up")
+    ctx.translate(-1100, -py)
+    fig(MAYA, ctx, t, 1100, 900, 0.95, -1, "cheer", look=(-1, -0.3), mouth="open", brow="up", seat=True)
     ctx.restore()
-    stool(ctx, 1100, 900)
     fig(DAN, ctx, t, 700, 900, 0.95, 1, "shrug", look=(1, 0), mouth="grin", blush=0.8, seat=True)
-    stool(ctx, 700, 900)
     for k in range(3):
         label(ctx, "HA", 1300 + 90 * k, 300 - 30 * k + 10 * math.sin(t * 6 + k), 70, GOLD, face="Bebas Neue", bold=False)
 
@@ -2626,10 +2948,10 @@ def g8b3(ctx, t, d):
     with cam(ctx, t, d, 1.05, 1.0, (960, 540), (960, 560)):
         bar_set(ctx, t)
         counter(ctx, 760)
+        stool(ctx, DAN, 800, 900, 0.95)
+        stool(ctx, MAYA, 1120, 900, 0.95)
         fig(DAN, ctx, t, 800, 900, 0.95, 1, "talk", look=(1, 0), mouth="grin", talk=0.4, seat=True)
         fig(MAYA, ctx, t, 1120, 900, 0.95, -1, "idle", look=(-1, 0), mouth="grin", seat=True)
-        stool(ctx, 800, 900)
-        stool(ctx, 1120, 900)
         for x in (900, 1020):
             rrect(ctx, x - 40, 740, 80, 20, 6)
             rgba(ctx, INK)

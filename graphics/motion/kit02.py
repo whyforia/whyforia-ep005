@@ -289,6 +289,13 @@ class Char:
                 ellipse(ctx, hx + ex + 6, hy + 12, 9, 5)
                 rgba(ctx, CORAL, 0.55 * blush * alpha)
                 ctx.fill()
+        if L.get("wrinkles"):
+            # an older face (owner, 13 Dec 2026: parents must look their age): forehead lines + smile lines
+            for k_ in range(2):
+                line(ctx, [(hx - 4 + 4 * k_, hy - 28 - 5 * k_), (hx + 18 - 4 * k_, hy - 29 - 5 * k_)], 3, INK,
+                     alpha * 0.45)
+            for ex in (-24, 38):
+                line(ctx, [(hx + ex, hy + 12), (hx + ex + (4 if ex > 0 else -4), hy + 24)], 3, INK, alpha * 0.4)
         self._mouth(ctx, hx + 8, hy + 22, mouth, t, alpha, talk if mouth != "talk" else 1.0, fear)
         if L.get("glasses"):
             for ex in (-14, 18):
@@ -475,6 +482,13 @@ class Char:
             ctx.close_path()
             fillstroke(ctx, col, 6, alpha)
             circle(ctx, hx - 18, hy - 50, 18)
+        elif st == "granny":
+            # neat grey hair with a hairline above the brows and a bun on top
+            circle(ctx, hx - 8, hy - 52, 20)
+            fillstroke(ctx, col, 5, alpha)
+            ctx.new_path()
+            ctx.arc(hx, hy, 48, math.pi * 1.0, math.pi * 2.0)
+            ctx.curve_to(hx + 34, hy - 34, hx - 30, hy - 40, hx - 48, hy - 2)
         elif st == "bob":
             ctx.arc(hx, hy, 50, math.pi * 0.85, math.pi * 2.15)
             ctx.line_to(hx + 40, hy + 10)
