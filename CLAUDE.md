@@ -11,9 +11,9 @@ Regulile generale, vocea, uneltele și istoricul: `whyforia/whyforia-core`, `CLA
 | Thumbnail (ales de proprietar, 13 dec 2026, 00:09) | **E „REPLACED BY AI.”** — Maya cu fața mare, Dan mic în spate, zâmbind la telefon (`thumbnails/make_ep005_ai.py`); varianta pentru A/B: D „1 IN 3.” (recomandare) |
 | Fapte | `research/ep005-facts.md` (trecerea 2: 13 dec) |
 | Script | `episodes/005-gen-z-sex.md` (v3: draft → fapte → retenție + regulile canalului; 103 replici, ~1.435 de cuvinte) ← `sound/ep005/ep005_lines.json` |
-| Voce + mix | `voice-tests:lines/ep005-v2` (v1 + 10 replici refăcute); mix 8:30,5, −14,0 LUFS, `renders:audio/ep005_audio.m4a` |
+| Voce + mix | `voice-tests:lines/ep005-v2` (v1 + 10 replici refăcute) + lanț de studio `sound/voice_chain.py`; mix 8:32,4, −14,1 LUFS, LRA 2,2, `renders:audio/ep005_audio.m4a` |
 | Grafică | `graphics/motion/scenes_ep005.py` (180 de desene, toate ≤ 4,9 s, 0 reframe-uri), `ep005.py`; plan vizual `plans/ep005-visual.md` |
-| Randări | 1080p: Release `ep005-render-1`; 4K: `ep005-render-2` |
+| Randări | 1080p: Release `ep005-render-3`; **4K: `ep005-render-4`** (după corecturile din 13 dec; `render-1`/`render-2` sunt vechi) |
 | Pachet YouTube | `episodes/publish/005-youtube.md`, subtitrări EN + 14 limbi (`captions005/`), titluri/descrieri traduse (`005-translations-built.json`), thumbnail-uri `thumbnails/final/` (E + D pentru A/B) |
 | Reguli speciale | **doar date și personaje adulte (18+)**; nimic sugestiv în imagine/thumbnail; ton educativ; fără sfaturi intime; reclame probabil limitate |
 | Personaje | Dan și Maya (personajele fixe ale seriei) |
