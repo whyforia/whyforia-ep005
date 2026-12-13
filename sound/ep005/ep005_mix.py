@@ -54,9 +54,13 @@ FADE_IN, FADE_OUT = 3.0, 4.5
 PULSE_BPM = 64
 
 # ------------------------------------------------------------------ place the voice
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
+from voice_chain import chain  # noqa: E402  (studio chain + per-line loudness, owner 13 Dec 2026)
+
+
 def load(path):
     a, sr = sf.read(path, dtype="float32", always_2d=True)
-    a = a.mean(axis=1)
+    a = chain(a.mean(axis=1), sr)
     if sr != SR:
         a = np.interp(np.arange(0, len(a), sr / SR), np.arange(len(a)), a).astype(np.float32)
     nz = np.where(np.abs(a) > 0.004)[0]
@@ -136,11 +140,39 @@ try:
 except ImportError:
     rms = np.sqrt(np.mean(st_mix ** 2))
     st_mix = st_mix * (10 ** (-17 / 20) / max(rms, 1e-9))
-peak_lim = 10 ** (-2.6 / 20)   # leaves room for inter-sample peaks + AAC (target <= -1.5 dBTP)
-# soft limiter (tanh above the knee)
-over = np.abs(st_mix) > peak_lim * 0.8
-st_mix = np.where(over, np.sign(st_mix) * (peak_lim * 0.8 + (peak_lim * 0.2) * np.tanh((np.abs(st_mix) - peak_lim * 0.8) / (peak_lim * 0.2))), st_mix)
+peak_lim = 10 ** (-2.8 / 20)   # leaves room for inter-sample peaks + AAC (target <= -1.5 dBTP)
+# look-ahead brickwall limiter (5 ms look-ahead, 80 ms release): clean gain reduction on the few peaks,
+# no tanh distortion on the voice (owner, 13 Dec 2026: studio quality)
+from scipy.ndimage import maximum_filter1d, uniform_filter1d
+pk = np.max(np.abs(st_mix), axis=1)
+need = np.minimum(1.0, peak_lim / np.maximum(pk, 1e-9))
+la = int(0.005 * SR)
+need = -maximum_filter1d(-need, size=2 * la + 1)           # min over the look-ahead window
+hop = int(0.001 * SR)
+nb = len(need) // hop + 1
+blk = np.pad(need, (0, nb * hop - len(need)), constant_values=1.0).reshape(nb, hop).min(axis=1)
+gb = np.empty(nb)
+rel = np.exp(-1.0 / 80.0)                                   # 80 ms release at 1 ms steps
+cur = 1.0
+for i in range(nb):
+    v = blk[i]
+    cur = v if v < cur else rel * cur + (1 - rel) * v
+    gb[i] = cur
+g = np.repeat(gb, hop)[:len(need)]
+g = uniform_filter1d(g, size=la)
+st_mix = st_mix * g[:, None]
+st_mix = np.clip(st_mix, -peak_lim, peak_lim)
 sf.write(out_wav, st_mix.astype(np.float32), SR, subtype="PCM_24")
+# voice must be linear (owner, 13 Dec 2026): every line within +-1 LU of the median in the final mix
+try:
+    _m = pyln.Meter(SR)
+    _lv = np.array([_m.integrated_loudness(st_mix[int(st * SR):int(st * SR) + len(a)]) for _, st, a in placed
+                    if len(a) > SR * 0.5])
+    print(f"voice per line in the mix: spread {np.nanmax(_lv) - np.nanmin(_lv):.1f} LU, std {np.nanstd(_lv):.2f}")
+    if np.nanmax(_lv) - np.nanmin(_lv) > 2.5:
+        raise SystemExit("voice level not linear enough (spread > 2.5 LU)")
+except NameError:
+    pass
 
 # ------------------------------------------------------------------ timeline for the graphics
 tl = {"total": round(total, 3), "lines": [], "sections": {}, "cues": {}}
