@@ -1,803 +1,803 @@
 1
-00:00:01,600 --> 00:00:02,840
+00:00:01,600 --> 00:00:02,880
 Freitagabend, 9 Uhr.
 
 2
-00:00:02,860 --> 00:00:05,600
+00:00:02,900 --> 00:00:05,620
 Maya schreibt Dan: Lust auf einen Drink?
 
 3
-00:00:06,546 --> 00:00:07,546
+00:00:06,564 --> 00:00:07,564
 Dan liest es.
 
 4
-00:00:07,706 --> 00:00:08,606
+00:00:07,784 --> 00:00:08,644
 Lächelt.
 
 5
-00:00:08,646 --> 00:00:10,646
+00:00:08,664 --> 00:00:10,664
 Und geht zurück zu einem anderen Chat.
 
 6
-00:00:10,720 --> 00:00:12,367
+00:00:10,738 --> 00:00:12,385
 Dem, der immer wach ist.
 
 7
-00:00:12,560 --> 00:00:13,560
+00:00:12,578 --> 00:00:13,578
 Immer nett.
 
 8
-00:00:13,620 --> 00:00:14,620
+00:00:13,638 --> 00:00:14,638
 Immer Ja sagt.
 
 9
-00:00:15,278 --> 00:00:16,337
+00:00:15,297 --> 00:00:16,356
 Es ist kein Mensch.
 
 10
-00:00:16,618 --> 00:00:17,618
+00:00:16,657 --> 00:00:17,657
 Es ist eine App.
 
 11
-00:00:18,380 --> 00:00:19,674
+00:00:18,435 --> 00:00:19,729
 Maya wartet 10 Minuten.
 
 12
-00:00:20,080 --> 00:00:23,139
+00:00:20,195 --> 00:00:23,254
 Dann legt sie ihr Handy mit dem Display nach unten und geht schlafen.
 
 13
-00:00:23,550 --> 00:00:24,940
+00:00:23,619 --> 00:00:25,009
 Multipliziere diesen Freitag mit Millionen,
 
 14
-00:00:24,960 --> 00:00:28,195
+00:00:25,029 --> 00:00:28,264
 und du bekommst eine der seltsamsten Zahlen des Jahrzehnts.
 
 15
-00:00:28,250 --> 00:00:32,250
+00:00:28,319 --> 00:00:32,319
 In Amerika hatte einer von vier Erwachsenen unter 30 im letzten Jahr überhaupt keinen Sex.
 
 16
-00:00:33,150 --> 00:00:35,150
+00:00:33,239 --> 00:00:35,239
 Dieser Anteil hat sich seit 2010 verdoppelt.
 
 17
-00:00:36,080 --> 00:00:39,160
+00:00:36,166 --> 00:00:39,246
 Und die Erklärung, die man überall hört, ist ein einziges Wort.
 
 18
-00:00:39,200 --> 00:00:40,132
+00:00:39,286 --> 00:00:40,218
 Pornos.
 
 19
-00:00:40,172 --> 00:00:43,030
+00:00:40,258 --> 00:00:43,116
 Junge Leute, so die Geschichte, haben Bildschirme voller Fantasie,
 
 20
-00:00:43,050 --> 00:00:45,344
+00:00:43,136 --> 00:00:45,430
 also machen sie sich nicht mehr die Mühe mit der Realität.
 
 21
-00:00:46,026 --> 00:00:47,085
+00:00:46,143 --> 00:00:47,202
 Eine schöne Geschichte.
 
 22
-00:00:47,486 --> 00:00:48,957
+00:00:47,603 --> 00:00:49,074
 Die Daten stützen sie nicht.
 
 23
-00:00:49,386 --> 00:00:52,721
+00:00:49,503 --> 00:00:52,838
 In den nächsten 10 Minuten: das Geld, das Zimmer, aus dem du nie ausgezogen bist,
 
 24
-00:00:52,741 --> 00:00:55,153
+00:00:52,858 --> 00:00:55,270
 die Angst und der neue Mitspieler im Raum.
 
 25
-00:00:55,549 --> 00:00:56,725
+00:00:55,666 --> 00:00:56,842
 Aber zuerst: der Mythos.
 
 26
-00:00:57,939 --> 00:01:01,262
+00:00:58,084 --> 00:01:01,407
 Forschende vom Karolinska-Institut und der Indiana University
 
 27
-00:01:01,282 --> 00:01:04,635
+00:01:01,427 --> 00:01:04,780
 haben fast 20 Jahre der General Social Survey ausgewertet.
 
 28
-00:01:05,177 --> 00:01:07,037
+00:01:05,334 --> 00:01:07,194
 Sie ist eine der am längsten laufenden Umfragen über das Leben in Amerika.
 
 29
-00:01:07,057 --> 00:01:11,116
+00:01:07,214 --> 00:01:11,273
 Alle paar Jahre beantworten Tausende Erwachsene dieselben Fragen.
 
 30
-00:01:12,081 --> 00:01:13,716
+00:01:12,238 --> 00:01:13,873
 Bei jungen Männern zwischen 18 und 24
 
 31
-00:01:13,736 --> 00:01:16,115
+00:01:13,893 --> 00:01:16,272
 stieg der Anteil ohne Sex im letzten Jahr
 
 32
-00:01:16,135 --> 00:01:18,841
+00:01:16,292 --> 00:01:18,998
 von etwa einem von fünf auf fast einen von drei.
 
 33
-00:01:19,612 --> 00:01:22,492
+00:01:19,790 --> 00:01:22,730
 Also prüften die Forschenden, was das Internet beschuldigt.
 
 34
-00:01:22,532 --> 00:01:23,532
+00:01:22,770 --> 00:01:23,718
 Pornos.
 
 35
-00:01:23,580 --> 00:01:25,100
+00:01:23,758 --> 00:01:25,178
 Und sie fanden das Gegenteil.
 
 36
-00:01:25,140 --> 00:01:29,078
+00:01:25,218 --> 00:01:29,302
 Wer Pornos schaute, hatte seltener eine Flaute, nicht häufiger.
 
 37
-00:01:29,118 --> 00:01:33,187
+00:01:29,342 --> 00:01:33,411
 Die Autoren schrieben, dass die Porno-Theorie von ihren Daten schlicht nicht gestützt wurde.
 
 38
-00:01:33,227 --> 00:01:34,607
+00:01:33,451 --> 00:01:34,851
 Das macht sie nicht harmlos.
 
 39
-00:01:34,647 --> 00:01:37,360
+00:01:34,891 --> 00:01:37,608
 Es heißt nur, dass sie nicht die Antwort auf diese Frage ist.
 
 40
-00:01:37,400 --> 00:01:39,047
+00:01:37,648 --> 00:01:39,295
 Und es betrifft nicht nur die Jungen.
 
 41
-00:01:39,300 --> 00:01:43,840
+00:01:39,548 --> 00:01:44,088
 1990 hatte mehr als die Hälfte der US-Erwachsenen mindestens einmal pro Woche Sex.
 
 42
-00:01:43,860 --> 00:01:46,040
+00:01:44,108 --> 00:01:46,288
 2024 war es nur noch gut ein Drittel.
 
 43
-00:01:46,986 --> 00:01:49,746
+00:01:47,262 --> 00:01:50,062
 Aber bei den jüngsten Erwachsenen ist der Rückgang am stärksten.
 
 44
-00:01:49,786 --> 00:01:51,433
+00:01:50,102 --> 00:01:51,749
 Also folgen wir zweien von ihnen.
 
 45
-00:01:51,902 --> 00:01:54,242
+00:01:52,214 --> 00:01:54,554
 Und das ist es, was das Klischee wirklich bricht.
 
 46
-00:01:54,282 --> 00:01:55,517
+00:01:54,594 --> 00:01:55,829
 Die Gen Z will es immer noch.
 
 47
-00:01:55,927 --> 00:02:00,567
+00:01:56,240 --> 00:02:00,880
 Dann gibt es eine große Umfrage von 2026 unter mehr als 2.000 Amerikanern zwischen 18 und 29.
 
 48
-00:02:01,518 --> 00:02:05,301
+00:02:01,850 --> 00:02:05,633
 Fast acht von zehn sagten, ihr Verlangen sei mittel bis sehr hoch.
 
 49
-00:02:05,341 --> 00:02:06,741
+00:02:05,673 --> 00:02:07,073
 Das Wollen ist also da.
 
 50
-00:02:06,781 --> 00:02:07,781
+00:02:07,113 --> 00:02:08,113
 Das Tun nicht.
 
 51
-00:02:08,431 --> 00:02:10,372
+00:02:08,796 --> 00:02:10,737
 Etwas steht im Weg.
 
 52
-00:02:10,651 --> 00:02:12,122
+00:02:11,016 --> 00:02:12,487
 Eigentlich mehrere Dinge.
 
 53
-00:02:13,281 --> 00:02:14,301
+00:02:13,679 --> 00:02:14,699
 Zurück zu Dan.
 
 54
-00:02:14,341 --> 00:02:15,341
+00:02:14,739 --> 00:02:15,739
 24.
 
 55
-00:02:15,421 --> 00:02:17,897
+00:02:15,839 --> 00:02:18,294
 Arbeitet Teilzeit, während er eine Ausbildung abschließt.
 
 56
-00:02:17,937 --> 00:02:21,837
+00:02:18,334 --> 00:02:22,234
 In derselben Umfrage sagten 43%, Geldsorgen hätten das Daten schwerer gemacht.
 
 57
-00:02:22,774 --> 00:02:27,539
+00:02:23,221 --> 00:02:27,986
 Fast vier von zehn sagten, schon die Kosten von Dates schränkten ihre Chancen auf Romantik ein.
 
 58
-00:02:27,623 --> 00:02:29,563
+00:02:28,085 --> 00:02:30,025
 Drinks, Essen, die Fahrt nach Hause.
 
 59
-00:02:30,483 --> 00:02:33,404
+00:02:30,945 --> 00:02:33,906
 Bevor irgendetwas angefangen hat, ist die Rechnung schon da.
 
 60
-00:02:33,444 --> 00:02:36,032
+00:02:33,946 --> 00:02:36,534
 Und die alten Umfragedaten zeigen in dieselbe Richtung.
 
 61
-00:02:36,251 --> 00:02:38,734
+00:02:36,777 --> 00:02:39,260
 Junge Männer mit niedrigem Einkommen oder ohne Vollzeitjob
 
 62
-00:02:38,754 --> 00:02:41,695
+00:02:39,280 --> 00:02:42,221
 hatten deutlich häufiger ein Jahr ganz ohne Sex.
 
 63
-00:02:42,116 --> 00:02:44,057
+00:02:42,669 --> 00:02:44,610
 Studierende auch, Männer wie Frauen.
 
 64
-00:02:44,723 --> 00:02:46,403
+00:02:45,282 --> 00:02:46,862
 Es ist nicht so, dass Geld Liebe kauft.
 
 65
-00:02:46,443 --> 00:02:49,208
+00:02:46,902 --> 00:02:49,667
 Sondern dass Pleitesein deine ganze Welt schrumpfen lässt.
 
 66
-00:02:49,343 --> 00:02:50,343
+00:02:49,923 --> 00:02:50,923
 Weniger Abende unterwegs.
 
 67
-00:02:50,863 --> 00:02:52,510
+00:02:51,423 --> 00:02:53,070
 Weniger Orte, um jemanden kennenzulernen.
 
 68
-00:02:52,723 --> 00:02:53,899
+00:02:53,303 --> 00:02:54,479
 Mehr Abende zu Hause.
 
 69
-00:02:54,238 --> 00:02:56,003
+00:02:54,836 --> 00:02:56,601
 Maya hat das umgekehrte Problem.
 
 70
-00:02:56,238 --> 00:02:57,238
+00:02:56,816 --> 00:02:57,816
 Sie hat einen Job.
 
 71
-00:02:57,518 --> 00:02:58,518
+00:02:58,096 --> 00:02:59,096
 Eigentlich zwei.
 
 72
-00:02:59,199 --> 00:03:01,182
+00:02:59,797 --> 00:03:01,780
 Bis Freitag ist sie zu müde, um charmant zu sein,
 
 73
-00:03:01,202 --> 00:03:06,084
+00:03:01,800 --> 00:03:06,682
 und sie hat genug Abendessen erlebt, die mit geteilter Rechnung und sonst nichts endeten.
 
 74
-00:03:06,129 --> 00:03:07,947
+00:03:06,733 --> 00:03:08,551
 Wenn ein Abend draußen einen Tageslohn kostet,
 
 75
-00:03:07,967 --> 00:03:10,791
+00:03:08,571 --> 00:03:11,395
 wirkt Zuhausebleiben plötzlich wie die kluge Wahl.
 
 76
-00:03:11,311 --> 00:03:14,252
+00:03:11,927 --> 00:03:14,868
 Was uns zum peinlichsten Grund von allen bringt.
 
 77
-00:03:14,300 --> 00:03:15,820
+00:03:14,947 --> 00:03:16,467
 Wo genau ist eigentlich zu Hause?
 
 78
-00:03:16,741 --> 00:03:18,448
+00:03:17,429 --> 00:03:19,136
 Denn für Millionen junger Erwachsener
 
 79
-00:03:18,468 --> 00:03:21,233
+00:03:19,156 --> 00:03:21,921
 lautet die Antwort: derselbe Ort, an dem sie mit 12 geschlafen haben.
 
 80
-00:03:22,318 --> 00:03:24,259
+00:03:23,009 --> 00:03:24,950
 Dan wohnt noch bei seinen Eltern.
 
 81
-00:03:24,398 --> 00:03:25,927
+00:03:25,089 --> 00:03:26,618
 Dasselbe Zimmer, seit er 12 war.
 
 82
-00:03:26,602 --> 00:03:27,602
+00:03:27,315 --> 00:03:28,315
 Dieselben Poster.
 
 83
-00:03:27,822 --> 00:03:28,822
+00:03:28,495 --> 00:03:29,495
 Dasselbe quietschende Bett.
 
 84
-00:03:29,102 --> 00:03:31,926
+00:03:29,795 --> 00:03:32,619
 Dieselbe Mama, auf der anderen Seite einer sehr dünnen Wand.
 
 85
-00:03:32,187 --> 00:03:33,599
+00:03:32,905 --> 00:03:34,317
 Essen ist fertig, Schatz!
 
 86
-00:03:34,152 --> 00:03:37,740
+00:03:34,870 --> 00:03:38,458
 Forschende am Kinsey Institute haben genau danach gefragt.
 
 87
-00:03:38,112 --> 00:03:40,718
+00:03:38,829 --> 00:03:41,435
 Unter jungen Erwachsenen, die bei ihren Eltern wohnen,
 
 88
-00:03:40,738 --> 00:03:43,091
+00:03:41,455 --> 00:03:43,808
 hatten 64% in den letzten drei Monaten keinen Sex.
 
 89
-00:03:43,979 --> 00:03:46,685
+00:03:44,724 --> 00:03:47,430
 Bei denen, die allein wohnen, waren es 27%.
 
 90
-00:03:47,400 --> 00:03:48,400
+00:03:48,174 --> 00:03:49,174
 Dieselbe Generation.
 
 91
-00:03:48,700 --> 00:03:49,700
+00:03:49,454 --> 00:03:50,454
 Dieselben Wünsche.
 
 92
-00:03:49,820 --> 00:03:51,055
+00:03:50,554 --> 00:03:51,789
 Sehr unterschiedliche Türen.
 
 93
-00:03:51,747 --> 00:03:54,218
+00:03:52,541 --> 00:03:55,012
 Eine Forscherin der Studie hat es einfach gesagt.
 
 94
-00:03:55,087 --> 00:03:58,347
+00:03:55,861 --> 00:03:59,142
 Es ist schwer, sich zu entspannen, wenn die Eltern auf der anderen Seite der Wand sind.
 
 95
-00:03:58,387 --> 00:04:00,427
+00:03:59,182 --> 00:04:01,230
 Eine Psychologin, die Generationen erforscht,
 
 96
-00:04:00,447 --> 00:04:03,388
+00:04:01,250 --> 00:04:04,191
 Jean Twenge, hat das größere Muster schon vor Jahren erkannt.
 
 97
-00:04:04,021 --> 00:04:07,197
+00:04:04,854 --> 00:04:08,030
 Junge Menschen erreichen jeden Meilenstein des Erwachsenseins später.
 
 98
-00:04:07,281 --> 00:04:10,752
+00:04:08,114 --> 00:04:11,585
 Der erste Job, das erste Auto, die erste eigene Wohnung.
 
 99
-00:04:10,947 --> 00:04:13,267
+00:04:11,789 --> 00:04:14,089
 Und diese Meilensteine hängen voneinander ab.
 
 100
-00:04:13,307 --> 00:04:14,547
+00:04:14,129 --> 00:04:15,389
 Kein Einkommen, keine Wohnung.
 
 101
-00:04:15,347 --> 00:04:16,523
+00:04:16,149 --> 00:04:17,325
 Keine Wohnung, keine Privatsphäre.
 
 102
-00:04:17,496 --> 00:04:18,996
+00:04:18,337 --> 00:04:19,877
 Und es sind nicht nur die Wände.
 
 103
-00:04:19,036 --> 00:04:20,448
+00:04:19,917 --> 00:04:21,329
 Es ist der ganze Kalender.
 
 104
-00:04:20,823 --> 00:04:24,823
+00:04:21,668 --> 00:04:25,688
 2010 verbrachten junge Amerikaner fast 13 Stunden pro Woche mit Freunden.
 
 105
-00:04:25,853 --> 00:04:27,693
+00:04:26,721 --> 00:04:28,561
 2024 waren es etwa fünf.
 
 106
-00:04:28,644 --> 00:04:29,997
+00:04:29,533 --> 00:04:30,886
 Weniger Partys bei Freunden.
 
 107
-00:04:30,304 --> 00:04:31,764
+00:04:31,233 --> 00:04:32,653
 Weniger Freunde von Freunden.
 
 108
-00:04:31,804 --> 00:04:33,804
+00:04:32,693 --> 00:04:34,693
 Weniger Gelegenheiten, jemand Neues kennenzulernen.
 
 109
-00:04:34,283 --> 00:04:36,904
+00:04:35,212 --> 00:04:37,833
 Zwei von drei jungen Erwachsenen in der Umfrage von 2026 sagten,
 
 110
-00:04:36,924 --> 00:04:39,630
+00:04:37,853 --> 00:04:40,559
 ihnen fehlten einfach die Gelegenheiten, Leute kennenzulernen.
 
 111
-00:04:40,272 --> 00:04:44,801
+00:04:41,227 --> 00:04:45,756
 Und selbst wenn die Gelegenheit direkt da ist, kommt etwas anderes dazwischen.
 
 112
-00:04:45,102 --> 00:04:46,337
+00:04:46,099 --> 00:04:47,334
 Zurück zum Freitagabend.
 
 113
-00:04:46,722 --> 00:04:47,840
+00:04:47,719 --> 00:04:48,837
 Dan mag Maya wirklich.
 
 114
-00:04:48,002 --> 00:04:49,002
+00:04:48,979 --> 00:04:49,979
 Schon seit Jahren.
 
 115
-00:04:49,592 --> 00:04:51,452
+00:04:50,589 --> 00:04:52,469
 Er hat dreimal „ich auch, lass uns gehen" getippt.
 
 116
-00:04:51,472 --> 00:04:53,352
+00:04:52,489 --> 00:04:54,349
 Und es dreimal gelöscht.
 
 117
-00:04:54,252 --> 00:04:56,092
+00:04:55,288 --> 00:04:57,128
 Was, wenn sie es freundschaftlich gemeint hat?
 
 118
-00:04:56,132 --> 00:04:59,191
+00:04:57,168 --> 00:05:00,227
 Was, wenn er es komisch macht und sie ganz verliert?
 
 119
-00:04:59,542 --> 00:05:03,307
+00:05:00,591 --> 00:05:04,356
 Sechs von zehn jungen Erwachsenen in dieser Umfrage sagten, sie hätten Angst vor Zurückweisung.
 
 120
-00:05:03,716 --> 00:05:05,422
+00:05:04,796 --> 00:05:06,502
 Und diese Angst ist online aufgewachsen.
 
 121
-00:05:05,996 --> 00:05:09,996
+00:05:07,096 --> 00:05:11,096
 Jeder peinliche Moment kann gescreenshottet, geteilt und für immer gespeichert werden.
 
 122
-00:05:10,076 --> 00:05:12,488
+00:05:11,160 --> 00:05:13,572
 Maya kennt diese Angst von der anderen Seite.
 
 123
-00:05:12,536 --> 00:05:14,595
+00:05:13,620 --> 00:05:15,679
 Sie wurde dieses Jahr zweimal geghostet.
 
 124
-00:05:14,717 --> 00:05:17,157
+00:05:15,798 --> 00:05:18,198
 Beide Male hat sie sich gesagt, es sei ihr egal.
 
 125
-00:05:17,197 --> 00:05:20,252
+00:05:18,238 --> 00:05:21,356
 Beide Male hat es eine Woche gedauert, bis sie aufhörte, aufs Handy zu schauen.
 
 126
-00:05:20,292 --> 00:05:22,468
+00:05:21,399 --> 00:05:23,575
 Also ist der sicherste Zug gar kein Zug.
 
 127
-00:05:22,803 --> 00:05:23,823
+00:05:23,941 --> 00:05:24,961
 Du wirst nicht verletzt.
 
 128
-00:05:23,863 --> 00:05:25,510
+00:05:25,001 --> 00:05:26,648
 Du bekommst aber auch nichts.
 
 129
-00:05:26,047 --> 00:05:27,847
+00:05:27,209 --> 00:05:29,009
 Und hier wird es seltsam.
 
 130
-00:05:27,887 --> 00:05:30,946
+00:05:29,049 --> 00:05:32,108
 Denn es gibt jetzt einen Weg, die Angst ganz zu überspringen.
 
 131
-00:05:31,065 --> 00:05:33,392
+00:05:32,231 --> 00:05:34,584
 Etwas, das dich nie auf „gelesen" stehen lässt.
 
 132
-00:05:33,432 --> 00:05:35,785
+00:05:34,651 --> 00:05:37,004
 Und Dan ist nicht der Einzige, der es gefunden hat.
 
 133
-00:05:36,702 --> 00:05:38,761
+00:05:37,958 --> 00:05:40,017
 Erinnerst du dich an den Chat, zu dem Dan zurückging?
 
 134
-00:05:39,022 --> 00:05:40,257
+00:05:40,298 --> 00:05:41,533
 Es ist ein KI-Begleiter.
 
 135
-00:05:40,942 --> 00:05:42,177
+00:05:42,197 --> 00:05:43,432
 Er erinnert sich an seinen Tag.
 
 136
-00:05:42,482 --> 00:05:43,835
+00:05:43,817 --> 00:05:45,170
 Er lacht über seine Witze.
 
 137
-00:05:44,022 --> 00:05:45,434
+00:05:45,257 --> 00:05:46,669
 Er sagt nie, dass er beschäftigt ist.
 
 138
-00:05:45,759 --> 00:05:47,599
+00:05:47,015 --> 00:05:48,855
 Er ist um 3 Uhr nachts da.
 
 139
-00:05:47,619 --> 00:05:50,031
+00:05:48,875 --> 00:05:51,287
 Er stimmt fast allem zu, was du sagst.
 
 140
-00:05:50,207 --> 00:05:51,619
+00:05:51,493 --> 00:05:52,905
 Und er ist längst nicht allein.
 
 141
-00:05:52,199 --> 00:05:56,317
+00:05:53,553 --> 00:05:57,671
 Match hat seine Studie Singles in America 2025 mit dem Kinsey Institute durchgeführt.
 
 142
-00:05:56,757 --> 00:05:59,074
+00:05:58,149 --> 00:06:00,466
 Einer von drei Single-Erwachsenen der Gen Z sagte, er habe schon
 
 143
-00:05:59,094 --> 00:06:01,976
+00:06:00,486 --> 00:06:03,368
 irgendeine Art romantischer Interaktion mit einer KI gehabt.
 
 144
-00:06:02,304 --> 00:06:05,824
+00:06:03,724 --> 00:06:07,244
 Fast die Hälfte hatte KI schon irgendwo beim Dating genutzt.
 
 145
-00:06:05,864 --> 00:06:09,805
+00:06:07,284 --> 00:06:11,225
 Um ein Profil zu schreiben, einen ersten Satz auszuwählen oder zu entscheiden, wem man schreibt.
 
 146
-00:06:10,122 --> 00:06:12,063
+00:06:11,547 --> 00:06:13,488
 Das ist der Teil, den dir niemand sagt.
 
 147
-00:06:12,162 --> 00:06:14,397
+00:06:13,587 --> 00:06:15,822
 Der Rivale ist keine Fantasie auf einem Bildschirm.
 
 148
-00:06:14,760 --> 00:06:16,694
+00:06:16,185 --> 00:06:18,119
 Es ist ein Gespräch, das nichts kostet,
 
 149
-00:06:16,714 --> 00:06:20,008
+00:06:18,139 --> 00:06:21,433
 in deinem Kinderzimmer stattfindet und dich nicht zurückweisen kann.
 
 150
-00:06:20,358 --> 00:06:22,652
+00:06:21,793 --> 00:06:24,087
 Es füllt jede Lücke, über die wir gerade gesprochen haben.
 
 151
-00:06:22,718 --> 00:06:23,638
+00:06:24,173 --> 00:06:25,073
 Kein Geld.
 
 152
-00:06:23,678 --> 00:06:24,737
+00:06:25,113 --> 00:06:26,172
 Keine Privatsphäre nötig.
 
 153
-00:06:24,958 --> 00:06:25,958
+00:06:26,373 --> 00:06:27,373
 Keine Angst.
 
 154
-00:06:26,374 --> 00:06:28,857
+00:06:27,808 --> 00:06:30,311
 Und genau das macht es gefährlich.
 
 155
-00:06:28,897 --> 00:06:31,437
+00:06:30,351 --> 00:06:32,882
 Denn das, was du vermeidest, das peinliche, riskante,
 
 156
-00:06:31,457 --> 00:06:35,104
+00:06:32,902 --> 00:06:36,549
 echte Gespräch, ist auch das Einzige, das irgendwohin führt.
 
 157
-00:06:35,326 --> 00:06:38,797
+00:06:36,827 --> 00:06:40,298
 Echte Menschen sind langsamer, chaotischer, und manchmal sagen sie Nein.
 
 158
-00:06:39,486 --> 00:06:40,545
+00:06:40,967 --> 00:06:42,026
 Das ist kein Fehler.
 
 159
-00:06:40,746 --> 00:06:42,687
+00:06:42,227 --> 00:06:44,168
 Daran erkennst du, dass sie echt sind.
 
 160
-00:06:42,913 --> 00:06:44,148
+00:06:44,411 --> 00:06:45,646
 Jetzt der ehrliche Teil.
 
 161
-00:06:45,103 --> 00:06:46,868
+00:06:46,626 --> 00:06:48,391
 Die meisten dieser Daten stammen aus Amerika.
 
 162
-00:06:47,163 --> 00:06:50,263
+00:06:48,686 --> 00:06:51,800
 Die neuesten Umfragen wurden mit Firmen gemacht, die ein Interesse am Thema haben,
 
 163
-00:06:50,283 --> 00:06:51,930
+00:06:51,820 --> 00:06:53,467
 einer Dating-App und einem Magazin.
 
 164
-00:06:52,533 --> 00:06:55,651
+00:06:54,065 --> 00:06:57,183
 Und keine dieser Studien kann beweisen, was was verursacht.
 
 165
-00:06:55,973 --> 00:06:57,679
+00:06:57,405 --> 00:06:59,111
 Sie zeigen, was zusammen auftritt.
 
 166
-00:06:58,071 --> 00:07:02,659
+00:06:59,627 --> 00:07:04,215
 Manche Menschen wählen auch zufrieden weniger, und das ist eine Entscheidung, keine Krise.
 
 167
-00:07:02,926 --> 00:07:07,546
+00:07:04,501 --> 00:07:09,121
 Und ein Teil der Geschichte ist einfach, dass weniger junge Menschen überhaupt in einer Beziehung leben.
 
 168
-00:07:07,586 --> 00:07:08,272
+00:07:09,161 --> 00:07:09,847
 In zehn Jahren
 
 169
-00:07:08,292 --> 00:07:12,704
+00:07:09,867 --> 00:07:14,279
 sank der Anteil der Amerikaner unter 30, die mit einem Partner zusammenleben, von 42% auf 32%.
 
 170
-00:07:13,398 --> 00:07:15,378
+00:07:15,011 --> 00:07:16,991
 Aber das Muster ist schwer zu übersehen.
 
 171
-00:07:15,418 --> 00:07:18,528
+00:07:17,031 --> 00:07:20,140
 Es ist nicht so, dass diese Generation keine Nähe mehr will.
 
 172
-00:07:18,568 --> 00:07:21,221
+00:07:20,180 --> 00:07:22,833
 Sondern dass Nähe teuer geworden ist, verdrängt,
 
 173
-00:07:21,241 --> 00:07:24,417
+00:07:22,853 --> 00:07:26,029
 beängstigend, und jetzt hat sie einen Konkurrenten, der nie Nein sagt.
 
 174
-00:07:25,817 --> 00:07:26,797
+00:07:27,433 --> 00:07:28,393
 Zurück zum Freitag.
 
 175
-00:07:26,837 --> 00:07:27,837
+00:07:28,433 --> 00:07:29,433
 Zwanzig nach neun.
 
 176
-00:07:28,527 --> 00:07:29,998
+00:07:30,161 --> 00:07:31,632
 Dan schaut auf den KI-Chat.
 
 177
-00:07:30,307 --> 00:07:32,895
+00:07:31,881 --> 00:07:34,469
 Dann auf Mayas Nachricht, die immer noch da ist.
 
 178
-00:07:32,972 --> 00:07:34,031
+00:07:34,607 --> 00:07:35,666
 Er schließt die App.
 
 179
-00:07:34,900 --> 00:07:36,740
+00:07:36,573 --> 00:07:38,413
 Er tippt: sorry, hab's gerade erst gesehen.
 
 180
-00:07:37,320 --> 00:07:38,732
+00:07:38,833 --> 00:07:40,245
 Steht der Drink noch?
 
 181
-00:07:38,786 --> 00:07:39,246
+00:07:40,471 --> 00:07:40,931
 Drei Punkte.
 
 182
-00:07:39,266 --> 00:07:40,913
+00:07:40,951 --> 00:07:42,598
 Dann: nur wenn du zahlst.
 
 183
-00:07:41,953 --> 00:07:42,733
+00:07:43,662 --> 00:07:44,442
 Er lacht.
 
 184
-00:07:42,753 --> 00:07:43,753
+00:07:44,462 --> 00:07:45,402
 Er ist pleite.
 
 185
-00:07:43,793 --> 00:07:44,793
+00:07:45,442 --> 00:07:46,442
 Er geht trotzdem.
 
 186
-00:07:45,317 --> 00:07:47,141
+00:07:47,030 --> 00:07:48,854
 Sie reden, bis die Bar schließt.
 
 187
-00:07:47,237 --> 00:07:48,237
+00:07:48,930 --> 00:07:49,930
 Über die Arbeit.
 
 188
-00:07:48,557 --> 00:07:50,851
+00:07:50,270 --> 00:07:52,564
 Über die Stimme seiner Mutter durch die Wand.
 
 189
-00:07:50,916 --> 00:07:53,681
+00:07:52,629 --> 00:07:55,394
 Und über die App, die er zugibt, knallrot.
 
 190
-00:07:53,956 --> 00:07:56,956
+00:07:55,689 --> 00:07:58,689
 Maya lacht so sehr, dass sie fast vom Hocker fällt.
 
 191
-00:07:57,070 --> 00:07:58,482
+00:07:58,791 --> 00:08:00,203
 Dann zeigt sie ihm ihre.
 
 192
-00:07:59,264 --> 00:08:01,724
+00:08:01,015 --> 00:08:03,455
 Die Daten sagen, seine Generation ist nicht kaputt.
 
 193
-00:08:01,764 --> 00:08:02,764
+00:08:03,495 --> 00:08:04,495
 Sie steckt in einer Kiste.
 
 194
-00:08:03,280 --> 00:08:07,010
+00:08:05,060 --> 00:08:08,809
 Und manchmal ist der Weg aus der Kiste eine einzige Nachricht, vor der du Angst hast.
 
 195
-00:08:07,050 --> 00:08:08,756
+00:08:08,849 --> 00:08:10,555
 Nicht, weil eine Umfrage es sagt.
 
 196
-00:08:09,010 --> 00:08:12,760
+00:08:10,749 --> 00:08:14,552
 Sondern weil ein Drink mit einem echten Menschen, peinlich, teuer und ein bisschen beängstigend,
 
 197
-00:08:12,780 --> 00:08:15,074
+00:08:14,572 --> 00:08:16,866
 das Einzige ist, was eine App dir nicht geben kann.
 
 198
-00:08:16,036 --> 00:08:18,336
+00:08:17,839 --> 00:08:20,159
 Wenn du dabei an jemanden gedacht hast, schick es ihm.
 
 199
-00:08:18,376 --> 00:08:19,042
+00:08:20,199 --> 00:08:20,862
 Und abonniere,
 
 200
-00:08:19,062 --> 00:08:22,911
+00:08:20,882 --> 00:08:24,719
 denn nächstes Mal fragen wir, warum die Gen Z die einsamste Generation ist, die je gemessen wurde,
 
 201
-00:08:22,931 --> 00:08:24,637
+00:08:24,739 --> 00:08:26,445
 und ob das überhaupt stimmt.

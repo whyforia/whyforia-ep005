@@ -16,13 +16,13 @@ Dan and Maya are invented adult characters. The animation is original. The narra
 
 CHAPTERS
 0:00 Friday, 9 p.m.
-0:57 1. The myth
+0:58 1. The myth
 2:13 2. The money
-3:22 3. The bedroom you never left
-4:45 4. The fear
-5:36 5. The part nobody tells you
-6:42 The honest part
-7:25 6. Friday, again
+3:23 3. The bedroom you never left
+4:46 4. The fear
+5:38 5. The part nobody tells you
+6:44 The honest part
+7:27 6. Friday, again
 
 SOURCES
 [S1] Bailey & Wilcox, "The Sex Recession: The Share of Americans Having Regular Sex Keeps Dropping", Institute for Family Studies (30 Aug 2025), General Social Survey data — https://ifstudies.org/blog/the-sex-recession-the-share-of-americans-having-regular-sex-keeps-dropping
