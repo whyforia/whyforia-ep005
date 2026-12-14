@@ -1,72 +1,462 @@
 {
- "ro": {"lang": "Romanian", "title": "De ce Generația Z nu face sex (nu e ce credeți)",
-  "p": ["De ce nu face Generația Z sex? Răspunsul preferat al internetului e pornografia, dar datele nu-l susțin: în cel mai mare sondaj american de lungă durată, tinerii care se uitau la pornografie treceau mai rar printr-o perioadă fără sex, nu mai des. Iar Generația Z își dorește încă apropiere: aproape opt din zece tineri dintr-un sondaj din 2026 spun că dorința lor e de la moderată la foarte mare. Ce le stă în cale? Banii. Camera din copilărie în care mulți încă locuiesc. Frica de respingere. Și un jucător nou care nu spune niciodată nu: companionii AI.",
-        "Videoul îi urmărește pe Dan și Maya, amândoi de 24 de ani, de la un mesaj de vineri seara, prin ce arată de fapt cercetările, partea pe care n-o spune nimeni, până la mesajul pe care ți-e frică să-l trimiți.",
-        "Dan și Maya sunt personaje adulte inventate. Animația e originală. Vocea naratorului e generată de AI. E un video educativ despre date de cercetare, fără conținut explicit. Datele sunt în mare parte din SUA, la decembrie 2026. Unele sondaje noi au fost făcute cu companii interesate de subiect; studiile arată ce merge împreună, nu ce cauzează ce."],
-  "chapters": ["Vineri, ora 21", "1. Mitul", "2. Banii", "3. Camera din care nu te-ai mutat", "4. Frica", "5. Partea pe care n-o spune nimeni", "Partea cinstită", "6. Din nou vineri"], "labels": ["CAPITOLE", "SURSE"]},
- "es": {"lang": "Spanish", "title": "Por qué la Generación Z no tiene sexo (no es lo que crees)",
-  "p": ["¿Por qué la Generación Z no tiene sexo? La respuesta favorita de internet es el porno, pero los datos no la respaldan: en la mayor encuesta estadounidense de larga duración, los jóvenes que veían porno tenían menos probabilidades de pasar una racha sin sexo, no más. Y la Generación Z sigue queriendo conexión: casi ocho de cada diez jóvenes en una encuesta de 2026 dicen que su deseo es de moderado a muy alto. ¿Qué se interpone? El dinero. El cuarto de la infancia en el que muchos siguen viviendo. El miedo al rechazo. Y un nuevo jugador que nunca dice que no: los compañeros de IA.",
-        "Este vídeo sigue a Dan y Maya, ambos de 24 años, desde un mensaje un viernes por la noche, pasando por lo que muestran de verdad los estudios y la parte que nadie te cuenta, hasta el mensaje que da miedo enviar.",
-        "Dan y Maya son personajes adultos inventados. La animación es original. La voz del narrador está generada por IA. Es un vídeo educativo sobre datos de investigación, sin contenido explícito. Los datos son sobre todo de EE. UU., a diciembre de 2026. Algunas encuestas recientes se hicieron con empresas interesadas en el tema; los estudios muestran lo que va junto, no qué causa qué."],
-  "chapters": ["Viernes, 21:00", "1. El mito", "2. El dinero", "3. El cuarto del que nunca te fuiste", "4. El miedo", "5. La parte que nadie te cuenta", "La parte honesta", "6. Otra vez viernes"], "labels": ["CAPÍTULOS", "FUENTES"]},
- "pt-BR": {"lang": "Portuguese (Brazil)", "title": "Por que a Geração Z não está fazendo sexo (não é o que você culpa)",
-  "p": ["Por que a Geração Z não está fazendo sexo? A resposta favorita da internet é a pornografia, mas os dados não a sustentam: na maior pesquisa americana de longo prazo, jovens que viam pornografia tinham menos chance de estar numa fase sem sexo, não mais. E a Geração Z ainda quer conexão: quase oito em cada dez jovens de uma pesquisa de 2026 dizem que seu desejo vai de moderado a muito alto. O que está no caminho? Dinheiro. O quarto de infância onde muitos ainda moram. O medo de rejeição. E um novo jogador que nunca diz não: os companheiros de IA.",
-        "Este vídeo acompanha Dan e Maya, ambos com 24 anos, de uma mensagem numa sexta à noite, passando pelo que as pesquisas realmente mostram e pela parte que ninguém conta, até a mensagem que dá medo de enviar.",
-        "Dan e Maya são personagens adultos inventados. A animação é original. A voz do narrador é gerada por IA. Este é um vídeo educativo sobre dados de pesquisa, sem conteúdo explícito. Os dados são em sua maioria dos EUA, até dezembro de 2026. Algumas pesquisas recentes foram feitas com empresas interessadas no tema; os estudos mostram o que anda junto, não o que causa o quê."],
-  "chapters": ["Sexta, 21h", "1. O mito", "2. O dinheiro", "3. O quarto de onde você nunca saiu", "4. O medo", "5. A parte que ninguém conta", "A parte honesta", "6. Sexta de novo"], "labels": ["CAPÍTULOS", "FONTES"]},
- "de": {"lang": "German", "title": "Warum die Gen Z keinen Sex hat (es ist nicht, was du denkst)",
-  "p": ["Warum hat die Gen Z keinen Sex? Die Lieblingsantwort des Internets sind Pornos, aber die Daten stützen das nicht: In der größten langjährigen US-Umfrage hatten junge Männer, die Pornos schauten, seltener eine Flaute, nicht häufiger. Und die Gen Z wünscht sich weiterhin Nähe: Fast acht von zehn jungen Erwachsenen sagen in einer Umfrage von 2026, ihr Verlangen sei mittel bis sehr hoch. Was steht im Weg? Geld. Das Kinderzimmer, in dem viele noch wohnen. Die Angst vor Zurückweisung. Und ein neuer Mitspieler, der nie Nein sagt: KI-Begleiter.",
-        "Dieses Video begleitet Dan und Maya, beide 24, von einer Nachricht am Freitagabend über das, was die Forschung wirklich zeigt, und den Teil, den dir niemand sagt, bis zu der einen Nachricht, vor der man Angst hat.",
-        "Dan und Maya sind erfundene erwachsene Figuren. Die Animation ist original. Die Stimme des Erzählers ist KI-generiert. Ein Bildungsvideo über Forschungsdaten, ohne explizite Inhalte. Die Daten stammen überwiegend aus den USA, Stand Dezember 2026. Einige neue Umfragen entstanden mit Firmen, die ein Interesse am Thema haben; die Studien zeigen Zusammenhänge, keine Ursachen."],
-  "chapters": ["Freitag, 21 Uhr", "1. Der Mythos", "2. Das Geld", "3. Das Zimmer, aus dem du nie ausgezogen bist", "4. Die Angst", "5. Der Teil, den dir niemand sagt", "Der ehrliche Teil", "6. Wieder Freitag"], "labels": ["KAPITEL", "QUELLEN"]},
- "fr": {"lang": "French", "title": "Pourquoi la génération Z n'a pas de rapports (ce n'est pas ce que vous croyez)",
-  "p": ["Pourquoi la génération Z a-t-elle si peu de rapports ? La réponse préférée d'Internet, c'est le porno, mais les données ne la confirment pas : dans la plus grande enquête américaine de long terme, les jeunes hommes qui regardaient du porno étaient moins susceptibles de traverser une période sans rapports, pas plus. Et la génération Z veut toujours du lien : près de huit jeunes adultes sur dix dans une enquête de 2026 disent avoir un désir modéré à très élevé. Qu'est-ce qui bloque ? L'argent. La chambre d'enfant où beaucoup vivent encore. La peur du rejet. Et un nouveau joueur qui ne dit jamais non : les compagnons IA.",
-        "Cette vidéo suit Dan et Maya, 24 ans tous les deux, d'un message un vendredi soir à ce que montre vraiment la recherche, la partie que personne ne vous dit, et le message qu'on a peur d'envoyer.",
-        "Dan et Maya sont des personnages adultes inventés. L'animation est originale. La voix du narrateur est générée par IA. Vidéo éducative sur des données de recherche, sans contenu explicite. Les données sont surtout américaines, à décembre 2026. Certaines enquêtes récentes ont été menées avec des entreprises intéressées par le sujet ; les études montrent ce qui va ensemble, pas ce qui cause quoi."],
-  "chapters": ["Vendredi, 21 h", "1. Le mythe", "2. L'argent", "3. La chambre que vous n'avez jamais quittée", "4. La peur", "5. La partie que personne ne vous dit", "La partie honnête", "6. Vendredi, encore"], "labels": ["CHAPITRES", "SOURCES"]},
- "it": {"lang": "Italian", "title": "Perché la Gen Z non fa sesso (non è quello che pensi)",
-  "p": ["Perché la Gen Z non fa sesso? La risposta preferita di internet è il porno, ma i dati non la confermano: nel più grande sondaggio americano di lungo periodo, i giovani che guardavano porno avevano meno probabilità di attraversare un periodo senza sesso, non di più. E la Gen Z vuole ancora legami: quasi otto giovani adulti su dieci in un sondaggio del 2026 dicono che il loro desiderio va da moderato a molto alto. Cosa si mette in mezzo? I soldi. La cameretta in cui molti vivono ancora. La paura del rifiuto. E un nuovo giocatore che non dice mai di no: i compagni IA.",
-        "Questo video segue Dan e Maya, entrambi di 24 anni, da un messaggio di venerdì sera a ciò che la ricerca mostra davvero, alla parte che nessuno ti dice, fino al messaggio che hai paura di mandare.",
-        "Dan e Maya sono personaggi adulti inventati. L'animazione è originale. La voce del narratore è generata dall'IA. Video educativo su dati di ricerca, senza contenuti espliciti. I dati sono per lo più statunitensi, a dicembre 2026. Alcuni sondaggi recenti sono stati fatti con aziende interessate al tema; gli studi mostrano cosa va insieme, non cosa causa cosa."],
-  "chapters": ["Venerdì, ore 21", "1. Il mito", "2. I soldi", "3. La camera da cui non sei mai andato via", "4. La paura", "5. La parte che nessuno ti dice", "La parte onesta", "6. Di nuovo venerdì"], "labels": ["CAPITOLI", "FONTI"]},
- "pl": {"lang": "Polish", "title": "Dlaczego pokolenie Z nie uprawia seksu (to nie to, o co je obwiniasz)",
-  "p": ["Dlaczego pokolenie Z nie uprawia seksu? Ulubiona odpowiedź internetu to porno, ale dane jej nie potwierdzają: w największym długoterminowym badaniu w USA młodzi, którzy oglądali porno, rzadziej mieli okres bez seksu, a nie częściej. A pokolenie Z wciąż chce bliskości: prawie ośmioro na dziesięcioro młodych dorosłych w badaniu z 2026 roku mówi, że ich pożądanie jest od umiarkowanego do bardzo wysokiego. Co stoi na drodze? Pieniądze. Pokój z dzieciństwa, w którym wielu wciąż mieszka. Strach przed odrzuceniem. I nowy gracz, który nigdy nie mówi nie: towarzysze AI.",
-        "Ten film śledzi Dana i Mayę, oboje po 24 lata, od jednej piątkowej wiadomości, przez to, co naprawdę pokazują badania, i część, o której nikt nie mówi, aż po wiadomość, którą strach wysłać.",
-        "Dan i Maya to wymyślone, dorosłe postacie. Animacja jest oryginalna. Głos narratora jest generowany przez AI. To film edukacyjny o danych z badań, bez treści dosłownych. Dane pochodzą głównie z USA, stan na grudzień 2026. Część nowych badań przeprowadzono z firmami zainteresowanymi tematem; badania pokazują, co idzie w parze, a nie co jest przyczyną."],
-  "chapters": ["Piątek, 21:00", "1. Mit", "2. Pieniądze", "3. Pokój, z którego nigdy się nie wyprowadziłeś", "4. Strach", "5. Część, o której nikt nie mówi", "Uczciwa część", "6. Znowu piątek"], "labels": ["ROZDZIAŁY", "ŹRÓDŁA"]},
- "tr": {"lang": "Turkish", "title": "Z Kuşağı Neden Seks Yapmıyor (Suçladığınız Şey Değil)",
-  "p": ["Z kuşağı neden seks yapmıyor? İnternetin en sevdiği cevap porno, ama veriler bunu desteklemiyor: ABD'nin en büyük uzun soluklu anketinde porno izleyen gençlerin ilişkisiz bir dönem yaşama ihtimali daha düşüktü, daha yüksek değil. Ve Z kuşağı hâlâ bağ kurmak istiyor: 2026'daki bir ankette genç yetişkinlerin neredeyse onda sekizi arzularının orta ile çok yüksek arasında olduğunu söylüyor. Peki önlerinde ne var? Para. Pek çoğunun hâlâ yaşadığı çocukluk odası. Reddedilme korkusu. Ve asla hayır demeyen yeni bir oyuncu: yapay zekâ arkadaşları.",
-        "Bu video, ikisi de 24 yaşındaki Dan ve Maya'yı bir cuma gecesi mesajından, araştırmaların gerçekte ne gösterdiğine, kimsenin söylemediği kısma ve göndermeye korkulan o mesaja kadar takip ediyor.",
-        "Dan ve Maya kurgusal yetişkin karakterlerdir. Animasyon özgündür. Anlatıcının sesi yapay zekâ ile üretilmiştir. Bu, araştırma verileri hakkında eğitici bir videodur ve müstehcen içerik barındırmaz. Veriler çoğunlukla ABD'den, Aralık 2026 itibarıyladır. Bazı yeni anketler konuyla çıkarı olan şirketlerle yapılmıştır; çalışmalar neden-sonuç değil, birlikte görülenleri gösterir."],
-  "chapters": ["Cuma, 21.00", "1. Efsane", "2. Para", "3. Hiç taşınmadığın oda", "4. Korku", "5. Kimsenin söylemediği kısım", "Dürüst kısım", "6. Yine cuma"], "labels": ["BÖLÜMLER", "KAYNAKLAR"]},
- "ru": {"lang": "Russian", "title": "Почему поколение Z не занимается сексом (дело не в том, кого вы вините)",
-  "p": ["Почему поколение Z не занимается сексом? Любимый ответ интернета — порно, но данные его не подтверждают: в крупнейшем многолетнем американском опросе молодые люди, смотревшие порно, реже проходили через период без секса, а не чаще. И поколение Z по-прежнему хочет близости: почти восемь из десяти молодых взрослых в опросе 2026 года говорят, что их влечение от умеренного до очень сильного. Что мешает? Деньги. Детская комната, в которой многие до сих пор живут. Страх отказа. И новый игрок, который никогда не говорит «нет»: ИИ-компаньоны.",
-        "Это видео следует за Дэном и Майей, обоим по 24, от одного сообщения в пятницу вечером через то, что на самом деле показывают исследования, и то, о чём никто не говорит, к сообщению, которое страшно отправить.",
-        "Дэн и Майя — вымышленные взрослые персонажи. Анимация оригинальная. Голос рассказчика создан ИИ. Это образовательное видео о данных исследований, без откровенного контента. Данные в основном американские, на декабрь 2026 года. Некоторые новые опросы проводились с компаниями, заинтересованными в теме; исследования показывают, что связано, а не что чем вызвано."],
-  "chapters": ["Пятница, 21:00", "1. Миф", "2. Деньги", "3. Комната, из которой вы не съехали", "4. Страх", "5. То, о чём никто не говорит", "Честная часть", "6. Снова пятница"], "labels": ["ГЛАВЫ", "ИСТОЧНИКИ"]},
- "id": {"lang": "Indonesian", "title": "Kenapa Gen Z Tidak Berhubungan Seks (Bukan yang Kamu Salahkan)",
-  "p": ["Kenapa Gen Z jarang berhubungan seks? Jawaban favorit internet adalah pornografi, tapi datanya tidak mendukung: dalam survei jangka panjang terbesar di AS, anak muda yang menonton pornografi justru lebih kecil kemungkinannya mengalami masa tanpa seks, bukan lebih besar. Dan Gen Z masih menginginkan kedekatan: hampir delapan dari sepuluh orang dewasa muda dalam survei 2026 mengatakan hasrat mereka sedang hingga sangat tinggi. Lalu apa yang menghalangi? Uang. Kamar masa kecil yang masih ditinggali banyak dari mereka. Takut ditolak. Dan pemain baru yang tak pernah bilang tidak: pendamping AI.",
-        "Video ini mengikuti Dan dan Maya, keduanya 24 tahun, dari satu pesan di Jumat malam, melalui apa yang sebenarnya ditunjukkan riset dan bagian yang tak pernah diceritakan, hingga pesan yang menakutkan untuk dikirim.",
-        "Dan dan Maya adalah tokoh dewasa rekaan. Animasinya orisinal. Suara narator dibuat dengan AI. Ini video edukasi tentang data riset, tanpa konten eksplisit. Data sebagian besar dari AS, per Desember 2026. Beberapa survei terbaru dibuat bersama perusahaan yang berkepentingan; studi menunjukkan apa yang muncul bersamaan, bukan sebab-akibat."],
-  "chapters": ["Jumat, pukul 21.00", "1. Mitos", "2. Uang", "3. Kamar yang tak pernah kamu tinggalkan", "4. Rasa takut", "5. Bagian yang tak pernah diceritakan", "Bagian yang jujur", "6. Jumat lagi"], "labels": ["BAB", "SUMBER"]},
- "vi": {"lang": "Vietnamese", "title": "Vì sao Gen Z không quan hệ (không phải điều bạn đổ lỗi)",
-  "p": ["Vì sao Gen Z ít quan hệ? Câu trả lời yêu thích của internet là phim khiêu dâm, nhưng dữ liệu không ủng hộ: trong khảo sát dài hạn lớn nhất nước Mỹ, người trẻ xem phim khiêu dâm lại ít có khả năng rơi vào giai đoạn không quan hệ hơn. Và Gen Z vẫn muốn kết nối: gần tám trên mười người trẻ trong một khảo sát năm 2026 nói ham muốn của họ từ vừa phải đến rất cao. Vậy điều gì đang cản đường? Tiền bạc. Căn phòng thời thơ ấu mà nhiều người vẫn đang sống. Nỗi sợ bị từ chối. Và một người chơi mới không bao giờ nói không: bạn đồng hành AI.",
-        "Video theo chân Dan và Maya, cùng 24 tuổi, từ một tin nhắn tối thứ Sáu, qua những gì nghiên cứu thực sự cho thấy và phần không ai nói với bạn, đến tin nhắn khiến bạn sợ phải gửi.",
-        "Dan và Maya là nhân vật người lớn hư cấu. Hoạt hình là nguyên bản. Giọng người dẫn chuyện do AI tạo ra. Đây là video giáo dục về dữ liệu nghiên cứu, không có nội dung nhạy cảm. Dữ liệu chủ yếu từ Mỹ, tính đến tháng 12/2026. Một số khảo sát mới được thực hiện cùng các công ty có lợi ích liên quan; nghiên cứu cho thấy những gì đi cùng nhau, không phải nguyên nhân."],
-  "chapters": ["Thứ Sáu, 21 giờ", "1. Huyền thoại", "2. Tiền bạc", "3. Căn phòng bạn chưa từng rời đi", "4. Nỗi sợ", "5. Phần không ai nói với bạn", "Phần trung thực", "6. Lại là thứ Sáu"], "labels": ["CHƯƠNG", "NGUỒN"]},
- "hi": {"lang": "Hindi", "title": "जेन ज़ी सेक्स क्यों नहीं कर रही (वजह वो नहीं जो आप सोचते हैं)",
-  "p": ["जेन ज़ी कम सेक्स क्यों कर रही है? इंटरनेट का पसंदीदा जवाब पोर्न है, लेकिन आँकड़े इसका साथ नहीं देते: अमेरिका के सबसे बड़े लंबे सर्वे में पोर्न देखने वाले युवाओं के लंबे समय तक बिना सेक्स रहने की संभावना कम थी, ज़्यादा नहीं। और जेन ज़ी अब भी जुड़ाव चाहती है: 2026 के एक सर्वे में लगभग दस में से आठ युवा वयस्कों ने कहा कि उनकी इच्छा मध्यम से बहुत ज़्यादा है। तो रास्ते में क्या है? पैसा। बचपन का वो कमरा जिसमें कई अब भी रहते हैं। ठुकराए जाने का डर। और एक नया खिलाड़ी जो कभी ना नहीं कहता: एआई साथी।",
-        "यह वीडियो 24 साल के डैन और माया को शुक्रवार रात के एक मैसेज से लेकर, शोध असल में क्या दिखाता है, वो हिस्सा जो कोई नहीं बताता, और वो मैसेज जिसे भेजने से डर लगता है, तक फ़ॉलो करता है।",
-        "डैन और माया काल्पनिक वयस्क किरदार हैं। एनिमेशन मौलिक है। नैरेटर की आवाज़ एआई से बनी है। यह शोध आँकड़ों पर एक शैक्षिक वीडियो है, इसमें कोई स्पष्ट सामग्री नहीं है। आँकड़े ज़्यादातर अमेरिका के हैं, दिसंबर 2026 तक। कुछ नए सर्वे विषय में हित रखने वाली कंपनियों के साथ हुए; अध्ययन बताते हैं कि क्या साथ चलता है, यह नहीं कि किससे क्या होता है।"],
-  "chapters": ["शुक्रवार, रात 9 बजे", "1. मिथक", "2. पैसा", "3. वो कमरा जिससे आप कभी नहीं गए", "4. डर", "5. वो हिस्सा जो कोई नहीं बताता", "ईमानदार हिस्सा", "6. फिर शुक्रवार"], "labels": ["अध्याय", "स्रोत"]},
- "ja": {"lang": "Japanese", "title": "Z世代がセックスしない本当の理由（犯人はあれじゃない）",
-  "p": ["なぜZ世代は性行為が少ないのか？ネットで一番よく聞く答えはポルノだが、データはそれを裏づけていない。アメリカ最大の長期調査では、ポルノを見る若者の方が、性行為のない時期にある可能性が低かった。そしてZ世代は今もつながりを求めている。2026年の調査では、若い大人のほぼ10人に8人が、欲求は中程度からとても高いと答えた。では何が妨げているのか？お金。多くの人がまだ暮らす子ども部屋。拒絶への恐れ。そして決して「ノー」と言わない新しいプレイヤー、AIコンパニオンだ。",
-        "この動画は、ともに24歳のダンとマヤを、金曜の夜の一通のメッセージから、研究が実際に示すこと、誰も教えてくれない部分、そして送るのが怖いメッセージまで追いかけます。",
-        "ダンとマヤは架空の大人のキャラクターです。アニメーションはオリジナル。ナレーションの声はAIで生成しています。研究データに関する教育動画で、露骨な内容は含みません。データは主にアメリカのもので、2026年12月時点です。最新の調査の一部はこのテーマに利害を持つ企業と実施されました。研究が示すのは相関であり、因果ではありません。"],
-  "chapters": ["金曜、午後9時", "1. 神話", "2. お金", "3. 出ていかなかった部屋", "4. 恐れ", "5. 誰も教えてくれない部分", "正直な話", "6. また金曜日"], "labels": ["チャプター", "出典"]},
- "ko": {"lang": "Korean", "title": "Z세대가 성관계를 하지 않는 진짜 이유 (당신이 탓하는 그게 아니다)",
-  "p": ["Z세대는 왜 성관계가 적을까? 인터넷이 가장 좋아하는 답은 포르노지만, 데이터는 그걸 뒷받침하지 않는다. 미국 최대의 장기 조사에서 포르노를 보는 젊은이가 오히려 성관계 공백기에 있을 가능성이 더 낮았다. 그리고 Z세대는 여전히 연결을 원한다. 2026년 조사에서 젊은 성인 10명 중 거의 8명이 자신의 욕구가 보통에서 매우 높다고 답했다. 그렇다면 무엇이 가로막고 있을까? 돈. 많은 이들이 아직 사는 어린 시절 방. 거절에 대한 두려움. 그리고 절대 '아니'라고 하지 않는 새로운 플레이어, AI 동반자다.",
-        "이 영상은 둘 다 24살인 댄과 마야를 금요일 밤 문자 한 통에서 시작해, 연구가 실제로 보여 주는 것과 아무도 말해 주지 않는 부분, 그리고 보내기 두려운 메시지까지 따라갑니다.",
-        "댄과 마야는 가상의 성인 캐릭터입니다. 애니메이션은 오리지널입니다. 내레이터 목소리는 AI로 만들었습니다. 연구 데이터를 다룬 교육 영상이며 노골적인 내용은 없습니다. 데이터는 대부분 미국 자료이며 2026년 12월 기준입니다. 일부 최신 조사는 주제에 이해관계가 있는 회사와 함께 진행됐습니다. 연구는 인과가 아니라 함께 나타나는 것을 보여 줍니다."],
-  "chapters": ["금요일, 오후 9시", "1. 신화", "2. 돈", "3. 한 번도 떠나지 못한 방", "4. 두려움", "5. 아무도 말해 주지 않는 부분", "솔직한 이야기", "6. 다시 금요일"], "labels": ["챕터", "출처"]}
+ "ro": {
+  "lang": "Romanian",
+  "title": "De ce Generația Z nu face sex (nu e ce credeți)",
+  "p": [
+   "De ce nu face Generația Z sex? Răspunsul preferat al internetului e pornografia, dar datele nu-l susțin: în cel mai mare sondaj american de lungă durată, tinerii care se uitau la pornografie treceau mai rar printr-o perioadă fără sex, nu mai des. Iar Generația Z își dorește încă apropiere: aproape opt din zece tineri dintr-un sondaj din 2026 spun că dorința lor e de la moderată la foarte mare. Ce le stă în cale? Banii. Camera din copilărie în care mulți încă locuiesc. Frica de respingere. Și un jucător nou care nu spune niciodată nu: companionii AI.",
+   "Videoul îi urmărește pe Dan și Maya, amândoi de 24 de ani, de la un mesaj de vineri seara, prin ce arată de fapt cercetările, partea pe care n-o spune nimeni, până la mesajul pe care ți-e frică să-l trimiți.",
+   "Dan și Maya sunt personaje adulte inventate. Animația e originală. Vocea naratorului e generată de AI. E un video educativ despre date de cercetare, fără conținut explicit. Datele sunt în mare parte din SUA, la decembrie 2026. Unele sondaje noi au fost făcute cu companii interesate de subiect; studiile arată ce merge împreună, nu ce cauzează ce."
+  ],
+  "chapters": [
+   "Vineri, ora 21",
+   "1. Mitul",
+   "2. Banii",
+   "3. Camera din care nu te-ai mutat",
+   "4. Frica",
+   "5. Partea pe care n-o spune nimeni",
+   "Partea cinstită",
+   "6. Din nou vineri"
+  ],
+  "labels": [
+   "CAPITOLE",
+   "SURSE"
+  ]
+ },
+ "es": {
+  "lang": "Spanish",
+  "title": "Por qué la Generación Z no tiene sexo (no es lo que crees)",
+  "p": [
+   "¿Por qué la Generación Z no tiene sexo? La respuesta favorita de internet es el porno, pero los datos no la respaldan: en la mayor encuesta estadounidense de larga duración, los jóvenes que veían porno tenían menos probabilidades de pasar una racha sin sexo, no más. Y la Generación Z sigue queriendo conexión: casi ocho de cada diez jóvenes en una encuesta de 2026 dicen que su deseo es de moderado a muy alto. ¿Qué se interpone? El dinero. El cuarto de la infancia en el que muchos siguen viviendo. El miedo al rechazo. Y un nuevo jugador que nunca dice que no: los compañeros de IA.",
+   "Este vídeo sigue a Dan y Maya, ambos de 24 años, desde un mensaje un viernes por la noche, pasando por lo que muestran de verdad los estudios y la parte que nadie te cuenta, hasta el mensaje que da miedo enviar.",
+   "Dan y Maya son personajes adultos inventados. La animación es original. La voz del narrador está generada por IA. Es un vídeo educativo sobre datos de investigación, sin contenido explícito. Los datos son sobre todo de EE. UU., a diciembre de 2026. Algunas encuestas recientes se hicieron con empresas interesadas en el tema; los estudios muestran lo que va junto, no qué causa qué."
+  ],
+  "chapters": [
+   "Viernes, 21:00",
+   "1. El mito",
+   "2. El dinero",
+   "3. El cuarto del que nunca te fuiste",
+   "4. El miedo",
+   "5. La parte que nadie te cuenta",
+   "La parte honesta",
+   "6. Otra vez viernes"
+  ],
+  "labels": [
+   "CAPÍTULOS",
+   "FUENTES"
+  ]
+ },
+ "pt-BR": {
+  "lang": "Portuguese (Brazil)",
+  "title": "Por que a Geração Z não está fazendo sexo (não é o que você culpa)",
+  "p": [
+   "Por que a Geração Z não está fazendo sexo? A resposta favorita da internet é a pornografia, mas os dados não a sustentam: na maior pesquisa americana de longo prazo, jovens que viam pornografia tinham menos chance de estar numa fase sem sexo, não mais. E a Geração Z ainda quer conexão: quase oito em cada dez jovens de uma pesquisa de 2026 dizem que seu desejo vai de moderado a muito alto. O que está no caminho? Dinheiro. O quarto de infância onde muitos ainda moram. O medo de rejeição. E um novo jogador que nunca diz não: os companheiros de IA.",
+   "Este vídeo acompanha Dan e Maya, ambos com 24 anos, de uma mensagem numa sexta à noite, passando pelo que as pesquisas realmente mostram e pela parte que ninguém conta, até a mensagem que dá medo de enviar.",
+   "Dan e Maya são personagens adultos inventados. A animação é original. A voz do narrador é gerada por IA. Este é um vídeo educativo sobre dados de pesquisa, sem conteúdo explícito. Os dados são em sua maioria dos EUA, até dezembro de 2026. Algumas pesquisas recentes foram feitas com empresas interessadas no tema; os estudos mostram o que anda junto, não o que causa o quê."
+  ],
+  "chapters": [
+   "Sexta, 21h",
+   "1. O mito",
+   "2. O dinheiro",
+   "3. O quarto de onde você nunca saiu",
+   "4. O medo",
+   "5. A parte que ninguém conta",
+   "A parte honesta",
+   "6. Sexta de novo"
+  ],
+  "labels": [
+   "CAPÍTULOS",
+   "FONTES"
+  ]
+ },
+ "de": {
+  "lang": "German",
+  "title": "Warum die Gen Z keinen Sex hat (es ist nicht, was du denkst)",
+  "p": [
+   "Warum hat die Gen Z keinen Sex? Die Lieblingsantwort des Internets sind Pornos, aber die Daten stützen das nicht: In der größten langjährigen US-Umfrage hatten junge Männer, die Pornos schauten, seltener eine Flaute, nicht häufiger. Und die Gen Z wünscht sich weiterhin Nähe: Fast acht von zehn jungen Erwachsenen sagen in einer Umfrage von 2026, ihr Verlangen sei mittel bis sehr hoch. Was steht im Weg? Geld. Das Kinderzimmer, in dem viele noch wohnen. Die Angst vor Zurückweisung. Und ein neuer Mitspieler, der nie Nein sagt: KI-Begleiter.",
+   "Dieses Video begleitet Dan und Maya, beide 24, von einer Nachricht am Freitagabend über das, was die Forschung wirklich zeigt, und den Teil, den dir niemand sagt, bis zu der einen Nachricht, vor der man Angst hat.",
+   "Dan und Maya sind erfundene erwachsene Figuren. Die Animation ist original. Die Stimme des Erzählers ist KI-generiert. Ein Bildungsvideo über Forschungsdaten, ohne explizite Inhalte. Die Daten stammen überwiegend aus den USA, Stand Dezember 2026. Einige neue Umfragen entstanden mit Firmen, die ein Interesse am Thema haben; die Studien zeigen Zusammenhänge, keine Ursachen."
+  ],
+  "chapters": [
+   "Freitag, 21 Uhr",
+   "1. Der Mythos",
+   "2. Das Geld",
+   "3. Das Zimmer, aus dem du nie ausgezogen bist",
+   "4. Die Angst",
+   "5. Der Teil, den dir niemand sagt",
+   "Der ehrliche Teil",
+   "6. Wieder Freitag"
+  ],
+  "labels": [
+   "KAPITEL",
+   "QUELLEN"
+  ]
+ },
+ "fr": {
+  "lang": "French",
+  "title": "Pourquoi la génération Z n'a pas de rapports (ce n'est pas ce que vous croyez)",
+  "p": [
+   "Pourquoi la génération Z a-t-elle si peu de rapports ? La réponse préférée d'Internet, c'est le porno, mais les données ne la confirment pas : dans la plus grande enquête américaine de long terme, les jeunes hommes qui regardaient du porno étaient moins susceptibles de traverser une période sans rapports, pas plus. Et la génération Z veut toujours du lien : près de huit jeunes adultes sur dix dans une enquête de 2026 disent avoir un désir modéré à très élevé. Qu'est-ce qui bloque ? L'argent. La chambre d'enfant où beaucoup vivent encore. La peur du rejet. Et un nouveau joueur qui ne dit jamais non : les compagnons IA.",
+   "Cette vidéo suit Dan et Maya, 24 ans tous les deux, d'un message un vendredi soir à ce que montre vraiment la recherche, la partie que personne ne vous dit, et le message qu'on a peur d'envoyer.",
+   "Dan et Maya sont des personnages adultes inventés. L'animation est originale. La voix du narrateur est générée par IA. Vidéo éducative sur des données de recherche, sans contenu explicite. Les données sont surtout américaines, à décembre 2026. Certaines enquêtes récentes ont été menées avec des entreprises intéressées par le sujet ; les études montrent ce qui va ensemble, pas ce qui cause quoi."
+  ],
+  "chapters": [
+   "Vendredi, 21 h",
+   "1. Le mythe",
+   "2. L'argent",
+   "3. La chambre que vous n'avez jamais quittée",
+   "4. La peur",
+   "5. La partie que personne ne vous dit",
+   "La partie honnête",
+   "6. Vendredi, encore"
+  ],
+  "labels": [
+   "CHAPITRES",
+   "SOURCES"
+  ]
+ },
+ "it": {
+  "lang": "Italian",
+  "title": "Perché la Gen Z non fa sesso (non è quello che pensi)",
+  "p": [
+   "Perché la Gen Z non fa sesso? La risposta preferita di internet è il porno, ma i dati non la confermano: nel più grande sondaggio americano di lungo periodo, i giovani che guardavano porno avevano meno probabilità di attraversare un periodo senza sesso, non di più. E la Gen Z vuole ancora legami: quasi otto giovani adulti su dieci in un sondaggio del 2026 dicono che il loro desiderio va da moderato a molto alto. Cosa si mette in mezzo? I soldi. La cameretta in cui molti vivono ancora. La paura del rifiuto. E un nuovo giocatore che non dice mai di no: i compagni IA.",
+   "Questo video segue Dan e Maya, entrambi di 24 anni, da un messaggio di venerdì sera a ciò che la ricerca mostra davvero, alla parte che nessuno ti dice, fino al messaggio che hai paura di mandare.",
+   "Dan e Maya sono personaggi adulti inventati. L'animazione è originale. La voce del narratore è generata dall'IA. Video educativo su dati di ricerca, senza contenuti espliciti. I dati sono per lo più statunitensi, a dicembre 2026. Alcuni sondaggi recenti sono stati fatti con aziende interessate al tema; gli studi mostrano cosa va insieme, non cosa causa cosa."
+  ],
+  "chapters": [
+   "Venerdì, ore 21",
+   "1. Il mito",
+   "2. I soldi",
+   "3. La camera da cui non sei mai andato via",
+   "4. La paura",
+   "5. La parte che nessuno ti dice",
+   "La parte onesta",
+   "6. Di nuovo venerdì"
+  ],
+  "labels": [
+   "CAPITOLI",
+   "FONTI"
+  ]
+ },
+ "pl": {
+  "lang": "Polish",
+  "title": "Dlaczego pokolenie Z nie uprawia seksu (to nie to, o co je obwiniasz)",
+  "p": [
+   "Dlaczego pokolenie Z nie uprawia seksu? Ulubiona odpowiedź internetu to porno, ale dane jej nie potwierdzają: w największym długoterminowym badaniu w USA młodzi, którzy oglądali porno, rzadziej mieli okres bez seksu, a nie częściej. A pokolenie Z wciąż chce bliskości: prawie ośmioro na dziesięcioro młodych dorosłych w badaniu z 2026 roku mówi, że ich pożądanie jest od umiarkowanego do bardzo wysokiego. Co stoi na drodze? Pieniądze. Pokój z dzieciństwa, w którym wielu wciąż mieszka. Strach przed odrzuceniem. I nowy gracz, który nigdy nie mówi nie: towarzysze AI.",
+   "Ten film śledzi Dana i Mayę, oboje po 24 lata, od jednej piątkowej wiadomości, przez to, co naprawdę pokazują badania, i część, o której nikt nie mówi, aż po wiadomość, którą strach wysłać.",
+   "Dan i Maya to wymyślone, dorosłe postacie. Animacja jest oryginalna. Głos narratora jest generowany przez AI. To film edukacyjny o danych z badań, bez treści dosłownych. Dane pochodzą głównie z USA, stan na grudzień 2026. Część nowych badań przeprowadzono z firmami zainteresowanymi tematem; badania pokazują, co idzie w parze, a nie co jest przyczyną."
+  ],
+  "chapters": [
+   "Piątek, 21:00",
+   "1. Mit",
+   "2. Pieniądze",
+   "3. Pokój, z którego nigdy się nie wyprowadziłeś",
+   "4. Strach",
+   "5. Część, o której nikt nie mówi",
+   "Uczciwa część",
+   "6. Znowu piątek"
+  ],
+  "labels": [
+   "ROZDZIAŁY",
+   "ŹRÓDŁA"
+  ]
+ },
+ "tr": {
+  "lang": "Turkish",
+  "title": "Z Kuşağı Neden Seks Yapmıyor (Suçladığınız Şey Değil)",
+  "p": [
+   "Z kuşağı neden seks yapmıyor? İnternetin en sevdiği cevap porno, ama veriler bunu desteklemiyor: ABD'nin en büyük uzun soluklu anketinde porno izleyen gençlerin ilişkisiz bir dönem yaşama ihtimali daha düşüktü, daha yüksek değil. Ve Z kuşağı hâlâ bağ kurmak istiyor: 2026'daki bir ankette genç yetişkinlerin neredeyse onda sekizi arzularının orta ile çok yüksek arasında olduğunu söylüyor. Peki önlerinde ne var? Para. Pek çoğunun hâlâ yaşadığı çocukluk odası. Reddedilme korkusu. Ve asla hayır demeyen yeni bir oyuncu: yapay zekâ arkadaşları.",
+   "Bu video, ikisi de 24 yaşındaki Dan ve Maya'yı bir cuma gecesi mesajından, araştırmaların gerçekte ne gösterdiğine, kimsenin söylemediği kısma ve göndermeye korkulan o mesaja kadar takip ediyor.",
+   "Dan ve Maya kurgusal yetişkin karakterlerdir. Animasyon özgündür. Anlatıcının sesi yapay zekâ ile üretilmiştir. Bu, araştırma verileri hakkında eğitici bir videodur ve müstehcen içerik barındırmaz. Veriler çoğunlukla ABD'den, Aralık 2026 itibarıyladır. Bazı yeni anketler konuyla çıkarı olan şirketlerle yapılmıştır; çalışmalar neden-sonuç değil, birlikte görülenleri gösterir."
+  ],
+  "chapters": [
+   "Cuma, 21.00",
+   "1. Efsane",
+   "2. Para",
+   "3. Hiç taşınmadığın oda",
+   "4. Korku",
+   "5. Kimsenin söylemediği kısım",
+   "Dürüst kısım",
+   "6. Yine cuma"
+  ],
+  "labels": [
+   "BÖLÜMLER",
+   "KAYNAKLAR"
+  ]
+ },
+ "ru": {
+  "lang": "Russian",
+  "title": "Почему поколение Z не занимается сексом (дело не в том, кого вы вините)",
+  "p": [
+   "Почему поколение Z не занимается сексом? Любимый ответ интернета — порно, но данные его не подтверждают: в крупнейшем многолетнем американском опросе молодые люди, смотревшие порно, реже проходили через период без секса, а не чаще. И поколение Z по-прежнему хочет близости: почти восемь из десяти молодых взрослых в опросе 2026 года говорят, что их влечение от умеренного до очень сильного. Что мешает? Деньги. Детская комната, в которой многие до сих пор живут. Страх отказа. И новый игрок, который никогда не говорит «нет»: ИИ-компаньоны.",
+   "Это видео следует за Дэном и Майей, обоим по 24, от одного сообщения в пятницу вечером через то, что на самом деле показывают исследования, и то, о чём никто не говорит, к сообщению, которое страшно отправить.",
+   "Дэн и Майя — вымышленные взрослые персонажи. Анимация оригинальная. Голос рассказчика создан ИИ. Это образовательное видео о данных исследований, без откровенного контента. Данные в основном американские, на декабрь 2026 года. Некоторые новые опросы проводились с компаниями, заинтересованными в теме; исследования показывают, что связано, а не что чем вызвано."
+  ],
+  "chapters": [
+   "Пятница, 21:00",
+   "1. Миф",
+   "2. Деньги",
+   "3. Комната, из которой вы не съехали",
+   "4. Страх",
+   "5. То, о чём никто не говорит",
+   "Честная часть",
+   "6. Снова пятница"
+  ],
+  "labels": [
+   "ГЛАВЫ",
+   "ИСТОЧНИКИ"
+  ]
+ },
+ "id": {
+  "lang": "Indonesian",
+  "title": "Kenapa Gen Z Tidak Berhubungan Seks (Bukan yang Kamu Salahkan)",
+  "p": [
+   "Kenapa Gen Z jarang berhubungan seks? Jawaban favorit internet adalah pornografi, tapi datanya tidak mendukung: dalam survei jangka panjang terbesar di AS, anak muda yang menonton pornografi justru lebih kecil kemungkinannya mengalami masa tanpa seks, bukan lebih besar. Dan Gen Z masih menginginkan kedekatan: hampir delapan dari sepuluh orang dewasa muda dalam survei 2026 mengatakan hasrat mereka sedang hingga sangat tinggi. Lalu apa yang menghalangi? Uang. Kamar masa kecil yang masih ditinggali banyak dari mereka. Takut ditolak. Dan pemain baru yang tak pernah bilang tidak: pendamping AI.",
+   "Video ini mengikuti Dan dan Maya, keduanya 24 tahun, dari satu pesan di Jumat malam, melalui apa yang sebenarnya ditunjukkan riset dan bagian yang tak pernah diceritakan, hingga pesan yang menakutkan untuk dikirim.",
+   "Dan dan Maya adalah tokoh dewasa rekaan. Animasinya orisinal. Suara narator dibuat dengan AI. Ini video edukasi tentang data riset, tanpa konten eksplisit. Data sebagian besar dari AS, per Desember 2026. Beberapa survei terbaru dibuat bersama perusahaan yang berkepentingan; studi menunjukkan apa yang muncul bersamaan, bukan sebab-akibat."
+  ],
+  "chapters": [
+   "Jumat, pukul 21.00",
+   "1. Mitos",
+   "2. Uang",
+   "3. Kamar yang tak pernah kamu tinggalkan",
+   "4. Rasa takut",
+   "5. Bagian yang tak pernah diceritakan",
+   "Bagian yang jujur",
+   "6. Jumat lagi"
+  ],
+  "labels": [
+   "BAB",
+   "SUMBER"
+  ]
+ },
+ "vi": {
+  "lang": "Vietnamese",
+  "title": "Vì sao Gen Z không quan hệ (không phải điều bạn đổ lỗi)",
+  "p": [
+   "Vì sao Gen Z ít quan hệ? Câu trả lời yêu thích của internet là phim khiêu dâm, nhưng dữ liệu không ủng hộ: trong khảo sát dài hạn lớn nhất nước Mỹ, người trẻ xem phim khiêu dâm lại ít có khả năng rơi vào giai đoạn không quan hệ hơn. Và Gen Z vẫn muốn kết nối: gần tám trên mười người trẻ trong một khảo sát năm 2026 nói ham muốn của họ từ vừa phải đến rất cao. Vậy điều gì đang cản đường? Tiền bạc. Căn phòng thời thơ ấu mà nhiều người vẫn đang sống. Nỗi sợ bị từ chối. Và một người chơi mới không bao giờ nói không: bạn đồng hành AI.",
+   "Video theo chân Dan và Maya, cùng 24 tuổi, từ một tin nhắn tối thứ Sáu, qua những gì nghiên cứu thực sự cho thấy và phần không ai nói với bạn, đến tin nhắn khiến bạn sợ phải gửi.",
+   "Dan và Maya là nhân vật người lớn hư cấu. Hoạt hình là nguyên bản. Giọng người dẫn chuyện do AI tạo ra. Đây là video giáo dục về dữ liệu nghiên cứu, không có nội dung nhạy cảm. Dữ liệu chủ yếu từ Mỹ, tính đến tháng 12/2026. Một số khảo sát mới được thực hiện cùng các công ty có lợi ích liên quan; nghiên cứu cho thấy những gì đi cùng nhau, không phải nguyên nhân."
+  ],
+  "chapters": [
+   "Thứ Sáu, 21 giờ",
+   "1. Huyền thoại",
+   "2. Tiền bạc",
+   "3. Căn phòng bạn chưa từng rời đi",
+   "4. Nỗi sợ",
+   "5. Phần không ai nói với bạn",
+   "Phần trung thực",
+   "6. Lại là thứ Sáu"
+  ],
+  "labels": [
+   "CHƯƠNG",
+   "NGUỒN"
+  ]
+ },
+ "hi": {
+  "lang": "Hindi",
+  "title": "जेन ज़ी सेक्स क्यों नहीं कर रही (वजह वो नहीं जो आप सोचते हैं)",
+  "p": [
+   "जेन ज़ी कम सेक्स क्यों कर रही है? इंटरनेट का पसंदीदा जवाब पोर्न है, लेकिन आँकड़े इसका साथ नहीं देते: अमेरिका के सबसे बड़े लंबे सर्वे में पोर्न देखने वाले युवाओं के लंबे समय तक बिना सेक्स रहने की संभावना कम थी, ज़्यादा नहीं। और जेन ज़ी अब भी जुड़ाव चाहती है: 2026 के एक सर्वे में लगभग दस में से आठ युवा वयस्कों ने कहा कि उनकी इच्छा मध्यम से बहुत ज़्यादा है। तो रास्ते में क्या है? पैसा। बचपन का वो कमरा जिसमें कई अब भी रहते हैं। ठुकराए जाने का डर। और एक नया खिलाड़ी जो कभी ना नहीं कहता: एआई साथी।",
+   "यह वीडियो 24 साल के डैन और माया को शुक्रवार रात के एक मैसेज से लेकर, शोध असल में क्या दिखाता है, वो हिस्सा जो कोई नहीं बताता, और वो मैसेज जिसे भेजने से डर लगता है, तक फ़ॉलो करता है।",
+   "डैन और माया काल्पनिक वयस्क किरदार हैं। एनिमेशन मौलिक है। नैरेटर की आवाज़ एआई से बनी है। यह शोध आँकड़ों पर एक शैक्षिक वीडियो है, इसमें कोई स्पष्ट सामग्री नहीं है। आँकड़े ज़्यादातर अमेरिका के हैं, दिसंबर 2026 तक। कुछ नए सर्वे विषय में हित रखने वाली कंपनियों के साथ हुए; अध्ययन बताते हैं कि क्या साथ चलता है, यह नहीं कि किससे क्या होता है।"
+  ],
+  "chapters": [
+   "शुक्रवार, रात 9 बजे",
+   "1. मिथक",
+   "2. पैसा",
+   "3. वो कमरा जिससे आप कभी नहीं गए",
+   "4. डर",
+   "5. वो हिस्सा जो कोई नहीं बताता",
+   "ईमानदार हिस्सा",
+   "6. फिर शुक्रवार"
+  ],
+  "labels": [
+   "अध्याय",
+   "स्रोत"
+  ]
+ },
+ "ja": {
+  "lang": "Japanese",
+  "title": "Z世代がセックスしない本当の理由（犯人はあれじゃない）",
+  "p": [
+   "なぜZ世代は性行為が少ないのか？ネットで一番よく聞く答えはポルノだが、データはそれを裏づけていない。アメリカ最大の長期調査では、ポルノを見る若者の方が、性行為のない時期にある可能性が低かった。そしてZ世代は今もつながりを求めている。2026年の調査では、若い大人のほぼ10人に8人が、欲求は中程度からとても高いと答えた。では何が妨げているのか？お金。多くの人がまだ暮らす子ども部屋。拒絶への恐れ。そして決して「ノー」と言わない新しいプレイヤー、AIコンパニオンだ。",
+   "この動画は、ともに24歳のダンとマヤを、金曜の夜の一通のメッセージから、研究が実際に示すこと、誰も教えてくれない部分、そして送るのが怖いメッセージまで追いかけます。",
+   "ダンとマヤは架空の大人のキャラクターです。アニメーションはオリジナル。ナレーションの声はAIで生成しています。研究データに関する教育動画で、露骨な内容は含みません。データは主にアメリカのもので、2026年12月時点です。最新の調査の一部はこのテーマに利害を持つ企業と実施されました。研究が示すのは相関であり、因果ではありません。"
+  ],
+  "chapters": [
+   "金曜、午後9時",
+   "1. 神話",
+   "2. お金",
+   "3. 出ていかなかった部屋",
+   "4. 恐れ",
+   "5. 誰も教えてくれない部分",
+   "正直な話",
+   "6. また金曜日"
+  ],
+  "labels": [
+   "チャプター",
+   "出典"
+  ]
+ },
+ "ko": {
+  "lang": "Korean",
+  "title": "Z세대가 성관계를 하지 않는 진짜 이유 (당신이 탓하는 그게 아니다)",
+  "p": [
+   "Z세대는 왜 성관계가 적을까? 인터넷이 가장 좋아하는 답은 포르노지만, 데이터는 그걸 뒷받침하지 않는다. 미국 최대의 장기 조사에서 포르노를 보는 젊은이가 오히려 성관계 공백기에 있을 가능성이 더 낮았다. 그리고 Z세대는 여전히 연결을 원한다. 2026년 조사에서 젊은 성인 10명 중 거의 8명이 자신의 욕구가 보통에서 매우 높다고 답했다. 그렇다면 무엇이 가로막고 있을까? 돈. 많은 이들이 아직 사는 어린 시절 방. 거절에 대한 두려움. 그리고 절대 '아니'라고 하지 않는 새로운 플레이어, AI 동반자다.",
+   "이 영상은 둘 다 24살인 댄과 마야를 금요일 밤 문자 한 통에서 시작해, 연구가 실제로 보여 주는 것과 아무도 말해 주지 않는 부분, 그리고 보내기 두려운 메시지까지 따라갑니다.",
+   "댄과 마야는 가상의 성인 캐릭터입니다. 애니메이션은 오리지널입니다. 내레이터 목소리는 AI로 만들었습니다. 연구 데이터를 다룬 교육 영상이며 노골적인 내용은 없습니다. 데이터는 대부분 미국 자료이며 2026년 12월 기준입니다. 일부 최신 조사는 주제에 이해관계가 있는 회사와 함께 진행됐습니다. 연구는 인과가 아니라 함께 나타나는 것을 보여 줍니다."
+  ],
+  "chapters": [
+   "금요일, 오후 9시",
+   "1. 신화",
+   "2. 돈",
+   "3. 한 번도 떠나지 못한 방",
+   "4. 두려움",
+   "5. 아무도 말해 주지 않는 부분",
+   "솔직한 이야기",
+   "6. 다시 금요일"
+  ],
+  "labels": [
+   "챕터",
+   "출처"
+  ]
+ },
+ "nl": {
+  "lang": "Dutch",
+  "title": "Waarom Gen Z geen seks heeft (het is niet wat je denkt)",
+  "p": [
+   "Waarom heeft Gen Z geen seks? Het favoriete antwoord van internet is porno, maar de data steunen dat niet: in het grootste langlopende Amerikaanse onderzoek hadden jongeren die porno keken juist minder vaak een periode zonder seks, niet vaker. En Gen Z wil nog steeds nabijheid: bijna acht op de tien jongeren in een onderzoek uit 2026 zeggen dat hun verlangen gemiddeld tot heel hoog is. Wat staat ze in de weg? Geld. De kinderkamer waar velen nog wonen. Angst voor afwijzing. En een nieuwe speler die nooit nee zegt: AI-companions.",
+   "De video volgt Dan en Maya, allebei 24, van één appje op vrijdagavond, via wat het onderzoek echt laat zien en het deel dat niemand je vertelt, tot het bericht dat je bang bent om te sturen.",
+   "Dan en Maya zijn verzonnen volwassen personages. De animatie is origineel. De stem van de verteller is door AI gegenereerd. Dit is een educatieve video over onderzoeksdata, zonder expliciete inhoud. De data komen grotendeels uit de VS, stand december 2026. Sommige nieuwe onderzoeken zijn uitgevoerd met bedrijven die belang hebben bij het onderwerp; de studies laten zien wat samengaat, niet wat wat veroorzaakt."
+  ],
+  "chapters": [
+   "Vrijdag, 21.00 uur",
+   "1. De mythe",
+   "2. Het geld",
+   "3. De kamer waar je nooit uit bent verhuisd",
+   "4. De angst",
+   "5. Het deel dat niemand je vertelt",
+   "Het eerlijke deel",
+   "6. Weer vrijdag"
+  ],
+  "labels": [
+   "HOOFDSTUKKEN",
+   "BRONNEN"
+  ]
+ },
+ "uk": {
+  "lang": "Ukrainian",
+  "title": "Чому покоління Z не займається сексом (і справа не в тому, що ви думаєте)",
+  "p": [
+   "Чому покоління Z не займається сексом? Улюблена відповідь інтернету — порнографія, але дані її не підтверджують: у найбільшому довготривалому американському опитуванні молоді люди, які дивилися порно, рідше, а не частіше, мали періоди без сексу. І покоління Z досі прагне близькості: майже вісім із десяти молодих людей в опитуванні 2026 року кажуть, що їхнє бажання від помірного до дуже сильного. Що ж стоїть на заваді? Гроші. Дитяча кімната, в якій багато хто досі живе. Страх відмови. І новий гравець, який ніколи не каже «ні»: ШІ-компаньйони.",
+   "Відео стежить за Деном і Маєю, обом по 24, від одного повідомлення в п'ятницю ввечері, через те, що насправді показують дослідження, і частину, про яку ніхто не говорить, до повідомлення, яке страшно надіслати.",
+   "Ден і Мая — вигадані дорослі персонажі. Анімація оригінальна. Голос оповідача згенеровано ШІ. Це освітнє відео про дані досліджень, без відвертого контенту. Дані здебільшого зі США, станом на грудень 2026 року. Деякі нові опитування проведено разом із компаніями, зацікавленими в темі; дослідження показують, що відбувається разом, а не що чим спричинено."
+  ],
+  "chapters": [
+   "П'ятниця, 21:00",
+   "1. Міф",
+   "2. Гроші",
+   "3. Кімната, з якої ти так і не переїхав",
+   "4. Страх",
+   "5. Частина, про яку ніхто не говорить",
+   "Чесна частина",
+   "6. Знову п'ятниця"
+  ],
+  "labels": [
+   "РОЗДІЛИ",
+   "ДЖЕРЕЛА"
+  ]
+ },
+ "zh-Hans": {
+  "lang": "Chinese (Simplified)",
+  "title": "为什么Z世代不再有性生活（原因并非你所想）",
+  "p": [
+   "为什么Z世代没有性生活？网上最流行的答案是色情内容，但数据并不支持：在美国历时最长的大型社会调查中，看色情内容的年轻人反而更少经历“空窗期”，而不是更多。而且Z世代依然渴望亲密：2026年的一项调查中，近八成年轻人表示自己的欲望处于中等到非常强烈之间。那么，是什么挡住了他们？钱。很多人仍住在儿时的卧室里。对被拒绝的恐惧。还有一个从不说“不”的新玩家：AI伴侣。",
+   "本片跟随丹和玛雅，两人都是24岁，从周五晚上的一条消息开始，走过研究真正揭示的内容，以及没人告诉你的那部分，直到那条你不敢发出的消息。",
+   "丹和玛雅是虚构的成年角色。动画为原创。旁白声音由AI生成。这是一部关于研究数据的科普视频，不含露骨内容。数据主要来自美国，截至2026年12月。部分新调查是与对该话题有利益关系的公司合作完成的；这些研究显示的是哪些现象同时出现，而不是因果关系。"
+  ],
+  "chapters": [
+   "周五，晚上9点",
+   "1. 迷思",
+   "2. 钱",
+   "3. 你从未搬出的房间",
+   "4. 恐惧",
+   "5. 没人告诉你的部分",
+   "坦诚的部分",
+   "6. 又是周五"
+  ],
+  "labels": [
+   "章节",
+   "资料来源"
+  ]
+ },
+ "ar": {
+  "lang": "Arabic",
+  "title": "لماذا لا يمارس جيل زد الجنس؟ (السبب ليس ما تظنه)",
+  "p": [
+   "لماذا لا يمارس جيل زد الجنس؟ الإجابة المفضلة على الإنترنت هي الإباحية، لكن البيانات لا تؤيدها: في أكبر مسح أمريكي طويل الأمد، كان الشباب الذين يشاهدون المواد الإباحية أقل عرضة لفترات الانقطاع، لا أكثر. وما زال جيل زد يرغب في القرب: قال نحو ثمانية من كل عشرة شباب في مسح أُجري عام 2026 إن رغبتهم تتراوح بين المعتدلة والعالية جدًا. فما الذي يقف في طريقهم؟ المال. غرفة الطفولة التي ما زال كثيرون يعيشون فيها. الخوف من الرفض. ولاعب جديد لا يقول «لا» أبدًا: رفقاء الذكاء الاصطناعي.",
+   "يتابع الفيديو دان ومايا، وكلاهما في الرابعة والعشرين، من رسالة واحدة مساء الجمعة، مرورًا بما تكشفه الأبحاث فعلًا والجزء الذي لا يخبرك به أحد، وصولًا إلى الرسالة التي تخاف أن ترسلها.",
+   "دان ومايا شخصيتان بالغتان من وحي الخيال. الرسوم المتحركة أصلية. صوت الراوي مولَّد بالذكاء الاصطناعي. هذا فيديو تعليمي عن بيانات بحثية، بلا أي محتوى صريح. البيانات أمريكية في معظمها، حتى ديسمبر 2026. أُجريت بعض المسوح الحديثة مع شركات لها مصلحة في الموضوع؛ والدراسات تُظهر ما يترافق معًا، لا ما الذي يسبب ماذا."
+  ],
+  "chapters": [
+   "الجمعة، الساعة 9 مساءً",
+   "1. الخرافة",
+   "2. المال",
+   "3. الغرفة التي لم تغادرها قط",
+   "4. الخوف",
+   "5. الجزء الذي لا يخبرك به أحد",
+   "الجزء الصريح",
+   "6. الجمعة من جديد"
+  ],
+  "labels": [
+   "الفصول",
+   "المصادر"
+  ]
+ },
+ "th": {
+  "lang": "Thai",
+  "title": "ทำไม Gen Z ถึงไม่มีเซ็กซ์ (ไม่ใช่อย่างที่คุณคิด)",
+  "p": [
+   "ทำไม Gen Z ถึงไม่มีเซ็กซ์? คำตอบยอดฮิตบนอินเทอร์เน็ตคือหนังโป๊ แต่ข้อมูลไม่สนับสนุน: ในการสำรวจระยะยาวที่ใหญ่ที่สุดของอเมริกา คนหนุ่มสาวที่ดูหนังโป๊กลับห่างหายเรื่องนี้น้อยกว่า ไม่ใช่มากกว่า และ Gen Z ก็ยังต้องการความใกล้ชิด: เกือบแปดในสิบของคนหนุ่มสาวในการสำรวจปี 2026 บอกว่าความต้องการของพวกเขาอยู่ในระดับปานกลางถึงสูงมาก แล้วอะไรขวางทางอยู่? เงิน ห้องนอนวัยเด็กที่หลายคนยังอาศัยอยู่ ความกลัวการถูกปฏิเสธ และผู้เล่นหน้าใหม่ที่ไม่เคยปฏิเสธ: AI เพื่อนคู่ใจ",
+   "คลิปนี้ติดตามแดนและมายา ทั้งคู่อายุ 24 ปี จากข้อความเดียวในคืนวันศุกร์ ผ่านสิ่งที่งานวิจัยแสดงจริง ๆ และส่วนที่ไม่มีใครบอกคุณ ไปจนถึงข้อความที่คุณกลัวจะส่ง",
+   "แดนและมายาเป็นตัวละครผู้ใหญ่ที่สมมติขึ้น แอนิเมชันเป็นผลงานต้นฉบับ เสียงผู้บรรยายสร้างด้วย AI นี่คือคลิปให้ความรู้เกี่ยวกับข้อมูลงานวิจัย ไม่มีเนื้อหาโจ่งแจ้ง ข้อมูลส่วนใหญ่มาจากสหรัฐอเมริกา ณ เดือนธันวาคม 2026 การสำรวจใหม่บางชิ้นทำร่วมกับบริษัทที่มีส่วนได้ส่วนเสียในหัวข้อนี้ งานศึกษาแสดงว่าอะไรเกิดขึ้นควบคู่กัน ไม่ใช่อะไรเป็นสาเหตุของอะไร"
+  ],
+  "chapters": [
+   "คืนวันศุกร์ สามทุ่ม",
+   "1. ความเชื่อผิด ๆ",
+   "2. เงิน",
+   "3. ห้องที่คุณไม่เคยย้ายออก",
+   "4. ความกลัว",
+   "5. ส่วนที่ไม่มีใครบอกคุณ",
+   "ส่วนที่ต้องพูดตรง ๆ",
+   "6. วันศุกร์อีกครั้ง"
+  ],
+  "labels": [
+   "บท",
+   "แหล่งข้อมูล"
+  ]
+ },
+ "fil": {
+  "lang": "Filipino",
+  "title": "Bakit Hindi Nagse-sex ang Gen Z (Hindi Ito ang Inaakala Mo)",
+  "p": [
+   "Bakit hindi nagse-sex ang Gen Z? Porn ang paboritong sagot ng internet, pero hindi ito sinusuportahan ng datos: sa pinakamalaki at pinakamatagal na survey sa Amerika, ang mga kabataang nanonood ng porn ay mas bihira pang dumaan sa dry spell, hindi mas madalas. At gusto pa rin ng Gen Z ang pagiging malapit: halos walo sa bawat sampung kabataan sa isang survey noong 2026 ang nagsabing katamtaman hanggang napakataas ang kanilang pagnanais. Ano ang humaharang? Pera. Ang kuwarto noong bata pa na tinitirhan pa rin ng marami. Takot na ma-reject. At isang bagong manlalarong hindi kailanman tumatanggi: mga AI companion.",
+   "Sinusundan ng video sina Dan at Maya, parehong 24, mula sa isang message noong Biyernes ng gabi, sa kung ano talaga ang ipinapakita ng pananaliksik at sa bahaging walang nagsasabi sa iyo, hanggang sa message na takot kang ipadala.",
+   "Sina Dan at Maya ay mga gawa-gawang karakter na adult. Orihinal ang animation. AI ang gumawa ng boses ng narrator. Isa itong pang-edukasyong video tungkol sa datos ng pananaliksik, walang tahasang nilalaman. Karamihan ng datos ay mula sa US, hanggang Disyembre 2026. Ang ilang bagong survey ay ginawa kasama ang mga kompanyang may interes sa paksa; ipinapakita ng mga pag-aaral kung ano ang magkasabay, hindi kung ano ang sanhi ng ano."
+  ],
+  "chapters": [
+   "Biyernes, alas-9 ng gabi",
+   "1. Ang mito",
+   "2. Ang pera",
+   "3. Ang kuwartong hindi mo nilipatan",
+   "4. Ang takot",
+   "5. Ang bahaging walang nagsasabi sa iyo",
+   "Ang tapat na bahagi",
+   "6. Biyernes ulit"
+  ],
+  "labels": [
+   "MGA KABANATA",
+   "MGA PINAGKUNAN"
+  ]
+ }
 }

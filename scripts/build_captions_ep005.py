@@ -38,7 +38,7 @@ if cur:
 
 NAMES = ["Dan", "Maya", "Pew", "Gallup"]
 TIME_MAP = {}
-NON_LATIN = {"ru", "ja", "ko", "hi"}
+NON_LATIN = {"ru", "ja", "ko", "hi", "ar", "zh-Hans", "uk", "th"}
 
 def nums(text):
     out = []
