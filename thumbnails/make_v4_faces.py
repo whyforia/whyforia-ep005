@@ -132,3 +132,93 @@ if __name__ == "__main__":
     for name, fn in (("A_not_tonight", v1_not_tonight), ("B_replaced_by_ai", v2_replaced), ("C_alone_again", v3_dry_spell)):
         s, c = canvas(); fn(c)
         p = os.path.join(out, f"ep005_thumb_v4_{name}.png"); s.write_to_png(p); print(p)
+
+
+# ---------------------------------------------------------------- v5: a chart that crashes (owner, 18 Dec 2026, 13:27)
+def crash_line(c, pts, w=34, col="FF2E4D"):
+    c.new_path(); c.move_to(*pts[0])
+    for p in pts[1:]:
+        c.line_to(*p)
+    c.set_line_join(1); c.set_line_cap(1); stroke(c, w + 16, INK); c.new_path(); c.move_to(*pts[0])
+    for p in pts[1:]:
+        c.line_to(*p)
+    stroke(c, w, hx(col))
+    (x0, y0), (x1, y1) = pts[-2], pts[-1]
+    a = math.atan2(y1 - y0, x1 - x0)
+    c.save(); c.translate(x1, y1); c.rotate(a)
+    c.new_path(); c.move_to(40, 0); c.line_to(-50, -55); c.line_to(-50, 55); c.close_path(); fs(c, hx(col), 10)
+    c.restore()
+
+
+def grid(c, col=(1, 1, 1), a=0.18):
+    for k in range(1, 12):
+        c.new_path(); c.move_to(k * 170, 0); c.line_to(k * 170, H); stroke(c, 2, col, a)
+    for k in range(1, 7):
+        c.new_path(); c.move_to(0, k * 160); c.line_to(W, k * 160); stroke(c, 2, col, a)
+
+
+def broken_heart(c, x, y, r):
+    for side, dx, rot in ((-1, -14, -0.25), (1, 14, 0.25)):
+        c.save(); c.translate(x + dx, y); c.rotate(rot)
+        c.rectangle(-r * 2 if side < 0 else 0, -r * 2, r * 2, r * 4); c.clip()
+        heart(c, 0, 0, r, hx("FF2E4D"))
+        c.restore()
+    c.new_path(); c.move_to(x - 4, y - r * 0.55); c.line_to(x + 10, y - r * 0.1); c.line_to(x - 8, y + r * 0.3)
+    c.line_to(x + 4, y + r * 0.9); stroke(c, 8)
+
+
+def bust(c, key, x, head_top, s, **kw):
+    """Whole head inside the frame: the feet are placed so the top of the hair sits at head_top."""
+    Hh = P.CAST[key]["h"]
+    P.person(c, key, x, head_top + (Hh + 40) * s, s, **kw)
+
+
+def tri(c, x, y, r, col):
+    c.new_path(); c.move_to(x - r, y - r * 0.6); c.line_to(x + r, y - r * 0.6); c.line_to(x, y + r * 0.8); c.close_path()
+    fs(c, col, 8)
+
+
+def v5_d_crash_between(c):
+    """Dan and Maya, each lost in a phone; between them a red line crashes down into a broken heart."""
+    grad(c, "FFB23F", "FF4F7A"); grid(c)
+    bust(c, "dan24", 420, 120, 1.5, pose="phone", mood="flat", look=(0.3, 1.0), glow=SCREEN)
+    bust(c, "maya24", 1500, 150, 1.5, pose="phone", mood="sad", look=(-0.3, 1.0), glow=SCREEN)
+    crash_line(c, [(780, 140), (900, 230), (990, 190), (1040, 470), (1110, 420), (1000, 740)])
+    broken_heart(c, 990, 840, 70)
+    quote(c, [("IT", WHITE), ("CRASHED.", YEL)], 960, 1045, 150, maxw=900)
+
+
+def v5_e_love_market(c):
+    """A trading screen called LOVE, candles falling off a cliff; Dan's face huge and stunned."""
+    grad(c, "0E1A2B", "1B2E4A")
+    c.new_path(); c.rectangle(760, 70, 1100, 780); fs(c, hx("0B121E"), 10)
+    for k in range(1, 8):
+        c.new_path(); c.move_to(760, 70 + k * 97); c.line_to(1860, 70 + k * 97); stroke(c, 2, (0.3, 0.9, 0.6), 0.15)
+    y = 300
+    steps = [-25, 20, -30, 15, -20, 10, 60, 80, 70, 110, 90, 120]
+    for k, dy in enumerate(steps):
+        x = 830 + k * 84
+        o, cl = y, y + dy
+        col = hx("3DDC97") if cl < o else hx("FF2E4D")
+        c.new_path(); c.move_to(x, min(o, cl) - 26); c.line_to(x, max(o, cl) + 26); stroke(c, 6, col)
+        c.new_path(); c.rectangle(x - 26, min(o, cl), 52, max(abs(cl - o), 10)); fs(c, col, 4)
+        y = cl
+    ink_text(c, "LOVE", 880, 175, 100, WHITE)
+    tri(c, 1040, 140, 34, hx("FF2E4D"))
+    bust(c, "dan24", 400, 200, 1.95, pose="stand", mood="oh", look=(1.0, -0.2), glow=SCREEN)
+    quote(c, [("LOVE", WHITE), ("CRASHED.", YEL)], 1290, 1010, 170, maxw=1100)
+
+
+def v5_f_big_drop(c):
+    """Maya alone, big and sad; behind her a red chart falls from the top of the frame to the floor."""
+    grad(c, "4FC3FF", "8A5CFF"); grid(c)
+    crash_line(c, [(700, 170), (980, 240), (1150, 200), (1400, 620), (1520, 560), (1800, 940)], w=44)
+    bust(c, "maya24", 520, 130, 1.75, pose="phone", mood="sad", look=(0.6, 0.6), glow=SCREEN)
+    quote(c, [("THE BIG", WHITE), ("DROP.", YEL)], 1380, 1030, 170, maxw=1000)
+
+
+if __name__ == "__main__" and os.environ.get("V5"):
+    out = os.path.join(os.path.dirname(__file__), "v5"); os.makedirs(out, exist_ok=True)
+    for name, fn in (("D_it_crashed", v5_d_crash_between), ("E_love_crashed", v5_e_love_market), ("F_big_drop", v5_f_big_drop)):
+        s, c = canvas(); fn(c)
+        p = os.path.join(out, f"ep005_thumb_v5_{name}.png"); s.write_to_png(p); print(p)
