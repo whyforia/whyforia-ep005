@@ -189,24 +189,25 @@ def v5_d_crash_between(c):
 
 
 def v5_e_love_market(c):
-    """A trading screen called LOVE, candles falling off a cliff; Dan's face huge and stunned."""
+    """A trading screen called LOVE, candles falling off a cliff; Dan's face huge and stunned.
+    Built for the phone: few fat candles, big label, big words (owner chose it, 18 Dec 2026, 13:30)."""
     grad(c, "0E1A2B", "1B2E4A")
-    c.new_path(); c.rectangle(760, 70, 1100, 780); fs(c, hx("0B121E"), 10)
-    for k in range(1, 8):
-        c.new_path(); c.move_to(760, 70 + k * 97); c.line_to(1860, 70 + k * 97); stroke(c, 2, (0.3, 0.9, 0.6), 0.15)
-    y = 300
-    steps = [-25, 20, -30, 15, -20, 10, 60, 80, 70, 110, 90, 120]
+    c.new_path(); c.rectangle(760, 40, 1120, 760); fs(c, hx("0B121E"), 12)
+    for k in range(1, 7):
+        c.new_path(); c.move_to(760, 40 + k * 108); c.line_to(1880, 40 + k * 108); stroke(c, 3, (0.3, 0.9, 0.6), 0.15)
+    y = 290
+    steps = [-30, 25, -35, 20, 90, 110, 120, 140]
     for k, dy in enumerate(steps):
-        x = 830 + k * 84
+        x = 860 + k * 128
         o, cl = y, y + dy
         col = hx("3DDC97") if cl < o else hx("FF2E4D")
-        c.new_path(); c.move_to(x, min(o, cl) - 26); c.line_to(x, max(o, cl) + 26); stroke(c, 6, col)
-        c.new_path(); c.rectangle(x - 26, min(o, cl), 52, max(abs(cl - o), 10)); fs(c, col, 4)
+        c.new_path(); c.move_to(x, min(o, cl) - 34); c.line_to(x, max(o, cl) + 34); stroke(c, 10, col)
+        c.new_path(); c.rectangle(x - 42, min(o, cl), 84, max(abs(cl - o), 14)); fs(c, col, 6)
         y = cl
-    ink_text(c, "LOVE", 880, 175, 100, WHITE)
-    tri(c, 1040, 140, 34, hx("FF2E4D"))
-    bust(c, "dan24", 400, 200, 1.95, pose="stand", mood="oh", look=(1.0, -0.2), glow=SCREEN)
-    quote(c, [("LOVE", WHITE), ("CRASHED.", YEL)], 1290, 1010, 170, maxw=1100)
+    ink_text(c, "LOVE", 930, 190, 150, WHITE)
+    tri(c, 1140, 140, 46, hx("FF2E4D"))
+    bust(c, "dan24", 400, 190, 1.95, pose="stand", mood="oh", look=(1.0, -0.2), glow=SCREEN)
+    quote(c, [("LOVE", WHITE), ("CRASHED.", YEL)], 1320, 1010, 220, maxw=1150)
 
 
 def v5_f_big_drop(c):
